@@ -24,23 +24,23 @@
         "url": "https://arxiv.org/pdf/2611.31078v1"
       }
     ],
-    "score": 73,
+    "score": 68,
     "infographic": {
-      "key_insight": "PIF-MIONet combines physics-informed operator learning with FEM through IFENN to model coupled poroelasticity across varying inputs and scenarios.",
-      "engineering_relevance": "The framework targets costly poroelastic simulations by pairing learned fluid-flow predictions with mechanical equilibrium solved in GEOS.",
+      "key_insight": "PIF-MIONet couples physics-informed fluid-flow predictions with FEM mechanics through IFENN to generalize across poroelastic loading scenarios.",
+      "engineering_relevance": "Integration with the open-source GEOS simulator offers a path toward efficient, industrial-scale coupled poroelastic simulations.",
       "method": [
-        "Stagger FEM mechanical equilibrium and neural fluid-flow predictions within IFENN.",
+        "Use a staggered IFENN scheme coupling FEM mechanical equilibrium with neural fluid-flow predictions.",
         "Fuse MIONet branch outputs to enable early interaction among input functions.",
-        "Use physics-and-data training and extend PIF-MIONet with domain decomposition for localized flow phenomena."
+        "Combine physics and data losses, with domain decomposition for complex geometries and localized flow."
       ],
-      "evidence_signal": "Tests span 2D/3D domains, variable material properties and time discretizations, and unseen loading histories; for complex geometries and boundary conditions, physics-and-data training used only 0.1% of the training increments used in pure data-driven training.",
-      "watch_item": "The abstract does not quantify end-to-end speedup or establish industrial-scale performance, so these benefits require further validation.",
+      "evidence_signal": "Tests span 2D and 3D domains, variable material properties and time discretizations, and unseen loading histories; for complex cases, physics-plus-data training used only 0.1% of the training increments required by pure data-driven training.",
+      "watch_item": "Industrial-scale performance remains to be established; the abstract provides no quantified end-to-end speedup or staggered-coupling convergence results.",
       "hashtags": [
-        "#Poroelasticity",
         "#PhysicsInformedML",
         "#NeuralOperators",
+        "#Poroelasticity",
         "#FiniteElementMethod",
-        "#ComputationalMechanics"
+        "#ScientificMachineLearning"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -48,7 +48,7 @@
       "paper_title": "Physics-Informed Fusion-MIONet with IFENN: A Generalized Framework for Coupled Poroelasticity Problems",
       "paper_date": "2026-11-23",
       "paper_category": "FEM Surrogates",
-      "generated_at": "2026-11-28T17:15:57",
+      "generated_at": "2026-11-29T17:20:17",
       "generator": "openai"
     }
   },
@@ -77,23 +77,23 @@
         "url": "https://arxiv.org/pdf/2611.33220v1"
       }
     ],
-    "score": 69,
+    "score": 64,
     "infographic": {
-      "key_insight": "The density-dependent continuum bounds near-tip deformation while sustaining static equilibrium through localized stress amplification, with parameter effects governed by crack geometry and load distribution.",
-      "engineering_relevance": "The framework supports numerical assessment of how density-dependent constitutive behavior and loading patterns shape stress, strain, and energy concentration around stationary cracks.",
+      "key_insight": "Density-dependent, strain-limiting elasticity bounds local deformation near static crack tips while sustaining equilibrium through intense localized stresses, with parameter effects governed by crack geometry and load distribution.",
+      "engineering_relevance": "The model offers a way to study how density–deformation coupling alters crack-tip fields under different loading patterns without allowing unbounded local strains.",
       "method": [
-        "Formulate nonlinear hyperelasticity with material moduli coupled to volumetric strain.",
+        "Formulate nonlinear hyperelastic equilibrium with material moduli coupled to volumetric strain.",
         "Establish weak-solution existence and uniqueness using the Minty–Browder theorem.",
-        "Solve using PDE-level damped Newton–Raphson linearization and conforming hp-adaptive finite elements."
+        "Solve using damped Newton–Raphson linearization and conforming hp-adaptive finite elements."
       ],
-      "evidence_signal": "Numerical comparisons span five boundary-loading profiles and constitutive-parameter variations, tracking near-tip normal stress, normal strain, and strain energy density.",
-      "watch_item": "The abstract reports stationary-crack simulations, not experimental validation or crack-growth prediction.",
+      "evidence_signal": "Numerical comparisons span five boundary loading profiles and variations of the density-dependent parameter, tracking near-tip normal stress, normal strain, and strain energy density.",
+      "watch_item": "The abstract reports stationary-crack simulations, not experimental validation or predictive testing of crack propagation.",
       "hashtags": [
         "#ComputationalMechanics",
         "#FractureMechanics",
-        "#AdaptiveFEM",
-        "#NonlinearElasticity",
-        "#DensityDependentMaterials"
+        "#FiniteElementMethod",
+        "#hpAdaptivity",
+        "#NonlinearElasticity"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -101,7 +101,7 @@
       "paper_title": "hp-Adaptive Finite Element Modeling of Static Cracks in Density-Dependent Media",
       "paper_date": "2026-11-24",
       "paper_category": "Fracture and Damage",
-      "generated_at": "2026-11-28T17:15:59",
+      "generated_at": "2026-11-29T17:20:19",
       "generator": "openai"
     }
   },
@@ -131,23 +131,23 @@
         "url": "https://arxiv.org/pdf/2611.33416v1"
       }
     ],
-    "score": 68,
+    "score": 63,
     "infographic": {
-      "key_insight": "A large-deformation viscoelastic model captures the rate-sensitive response and volumetric–distortional coupling of an open-cell elastomeric foam.",
-      "engineering_relevance": "The model supports finite-element predictions for foam cushioning and impact-protection design.",
+      "key_insight": "A large-deformation viscoelastic model captures rate sensitivity and volumetric–distortional coupling in open-cell elastomeric foam.",
+      "engineering_relevance": "The model supports predictive simulation of foam components used for impact protection and cushioning.",
       "method": [
-        "Calibrate equilibrium hyperelastic and nonlinear Maxwell-like contributions using compression and tension tests at decadal strain rates.",
-        "Use logarithmic-strain invariants to represent large deformations and volumetric–distortional coupling.",
-        "Screen calibration tests for compaction bands with a new strain-localization detection algorithm."
+        "Calibrate using compression, tension, and lateral–axial strain data at decadal strain rates.",
+        "Combine equilibrium hyperelasticity with nonlinear Maxwell-like contributions using logarithmic-strain invariants.",
+        "Check calibration experiments for compaction bands with a new strain-localization detection algorithm."
       ],
       "evidence_signal": "Finite-element predictions for intentionally inhomogeneous validation tests across strain rates and deformation types largely agreed with measurements within experimental uncertainty.",
-      "watch_item": "Compaction bands can invalidate the homogeneous-deformation assumptions used for calibration, so localization must be checked.",
+      "watch_item": "Compaction-band formation would invalidate the homogeneous-deformation assumptions used for calibration.",
       "hashtags": [
+        "#SolidMechanics",
         "#ConstitutiveModeling",
         "#Viscoelasticity",
-        "#OpenCellFoams",
-        "#FiniteElementAnalysis",
-        "#SolidMechanics"
+        "#OpenCellFoam",
+        "#FiniteElementAnalysis"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -155,7 +155,7 @@
       "paper_title": "Large-deformation constitutive modeling of viscoelastic foams: Application to an open-cell foam material",
       "paper_date": "2026-11-24",
       "paper_category": "Constitutive Modeling",
-      "generated_at": "2026-11-28T17:16:01",
+      "generated_at": "2026-11-29T17:20:21",
       "generator": "openai"
     }
   },
@@ -184,23 +184,23 @@
         "url": "https://arxiv.org/pdf/2611.32293v1"
       }
     ],
-    "score": 65,
+    "score": 60,
     "infographic": {
-      "key_insight": "Enforcing linear completeness in PIML removes a barrier to mesh-refinement convergence and enables rigorous H1- and L2-norm error estimates.",
-      "engineering_relevance": "The approach supports efficient substructure-based finite element analysis while preserving conformity and improving convergence reliability.",
+      "key_insight": "Enforcing linear completeness makes PIML finite element surrogates convergent, addressing a learning-induced error that rigid-body invariance alone may not eliminate under mesh refinement.",
+      "engineering_relevance": "Learning substructure shape functions can reduce repeated finite element computations while preserving conformity and supporting reliable mesh refinement.",
       "method": [
         "Train neural networks to map material distributions or element geometries to substructure numerical shape functions.",
-        "Bound numerical error using finite element discretization error and network generalization error.",
-        "Reconstruct transition-matrix columns using linear displacement constraints so the approximation space contains linear polynomials."
+        "Reconstruct transition-matrix columns using linear displacement constraints to ensure linear completeness.",
+        "Bound errors through finite element discretization and network generalization terms, establishing H1 and L2 convergence."
       ],
-      "evidence_signal": "Numerical experiments verify the theoretical results and demonstrate optimal convergence rates, good generalization performance, and numerical stability.",
-      "watch_item": "Rigid-body invariance alone does not ensure convergence; implementation must preserve linear completeness while controlling network generalization error.",
+      "evidence_signal": "Numerical experiments verify the theory and demonstrate optimal convergence rates, good generalization, and numerical stability; the abstract provides no quantitative metrics.",
+      "watch_item": "Rigid-body invariance alone does not guarantee convergence; implementation must enforce linear completeness, and accuracy remains affected by network generalization error.",
       "hashtags": [
-        "#AISolidMechanics",
+        "#ComputationalMechanics",
         "#FiniteElementMethod",
-        "#PIML",
+        "#MachineLearning",
         "#ErrorAnalysis",
-        "#ScientificMachineLearning"
+        "#LinearCompleteness"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -208,7 +208,7 @@
       "paper_title": "Convergence and error analysis of problem-independent machine learning (PIML) with linear completeness",
       "paper_date": "2026-11-24",
       "paper_category": "FEM Surrogates",
-      "generated_at": "2026-11-28T17:16:04",
+      "generated_at": "2026-11-29T17:20:24",
       "generator": "openai"
     }
   },
@@ -237,23 +237,23 @@
         "url": "https://arxiv.org/pdf/2611.34078v1"
       }
     ],
-    "score": 64,
+    "score": 59,
     "infographic": {
-      "key_insight": "PROUD reduces forgetting in multimodal continual instruction tuning by constraining updates to an optimized subspace of the final vision-language projector layer.",
-      "engineering_relevance": "The method could support efficient sequential adaptation of engineering vision-language assistants, but the abstract reports no solid-mechanics or constitutive-modeling validation.",
+      "key_insight": "PROUD targets the final vision-language projector layer to learn sequential multimodal tasks while limiting drift in historical visual-token representations.",
+      "engineering_relevance": "The method could support efficient continual adaptation of engineering vision-language assistants, but the abstract reports no solid-mechanics or constitutive-modeling validation.",
       "method": [
-        "Combine retained input statistics and initial task gradients to select a metric-orthonormal subspace balancing task gain and interface drift.",
-        "Train within the fixed subspace using an exact Frobenius penalty to control accumulated drift.",
-        "Merge updates losslessly into the projector with no added inference or routing overhead."
+        "Combine retained input statistics and initial task gradients to select a metric-orthonormal update subspace under a drift budget.",
+        "Train within the fixed subspace using an exact Frobenius penalty to constrain accumulated drift.",
+        "Merge updates losslessly into the projector, adding no inference or routing overhead."
       ],
-      "evidence_signal": "Experiments on UCIT and CoIN across MLLM backbones report higher continual accuracy and less forgetting than recent replay-free baselines using a fraction of trainable parameters; the abstract provides no numerical results.",
-      "watch_item": "A subspace fixed at task onset may become less suitable as training gradients evolve.",
+      "evidence_signal": "Experiments on UCIT and CoIN across MLLM backbones report higher continual accuracy and reduced forgetting versus recent replay-free baselines, with fewer trainable parameters; the abstract provides no numerical results.",
+      "watch_item": "A subspace fixed at task onset may constrain adaptation if useful update directions change substantially during training.",
       "hashtags": [
         "#ContinualLearning",
         "#MultimodalAI",
-        "#SubspaceOptimization",
-        "#ParameterEfficientTuning",
-        "#CatastrophicForgetting"
+        "#InstructionTuning",
+        "#ParameterEfficientLearning",
+        "#SubspaceOptimization"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -261,60 +261,7 @@
       "paper_title": "Projector Subspace Optimization for Multimodal Continual Instruction Tuning",
       "paper_date": "2026-11-25",
       "paper_category": "Constitutive Modeling",
-      "generated_at": "2026-11-28T17:16:07",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-11-22-arxiv-oat3d_a_generative_model_for_3d_shape_and_resolution_free_structural_topology_optimization",
-    "arxiv_id": "2611.29253v1",
-    "date": "2026-11-22",
-    "title": "OAT3D: A Generative Model for 3D Shape- and Resolution-Free Structural Topology Optimization",
-    "authors": "Hongrui Chen, Kittipong Thiamchaiboonthawee, Zhen Wei, Amin Heyrani Nobari, Faez Ahmed",
-    "abstract": "Topology optimization determines how material should be distributed within a design domain to optimize structural performance under prescribed loads, supports, and constraints. The problems are highly nonconvex, and conventional solvers require repeated finite element analyses, making high-resolution 3D topology optimization computationally expensive. Data-driven approaches face an additional bottleneck: generating training datasets requires solving large numbers of these costly problems, so existing work in data-driven topology optimization primarily focuses on 2D problems. Large-scale 3D datasets remain scarce, and existing models remain limited in problem scale and boundary-condition diversity. Here, we introduce Optimize Any Topology-3D (OAT3D), a generative model for high-resolution 3D structural topology optimization. OAT3D introduces a novel sparse problem encoding to represent load and fixity conditions and combines a sparse volumetric variational autoencoder with a conditional diffusion transformer. We construct a dataset of 501,865 optimized topologies, generated using 51,800 GPU-hours and encompassing structures with up to one million elements and substantially more complex loading and support configurations than any existing structural topology optimization dataset. To our knowledge, this is the largest dataset for 3D topology optimization structures. Trained on this dataset, OAT3D generates structures at 512$^3$ resolution and achieves a $44.9\\times$ speedup for raw candidate structure generation or $3.65\\times$ speedup to reach similar compliance over conventional topology optimization. These contributions expand the scale and diversity of data-driven topology optimization for three-dimensional structural design.",
-    "category": "FEM Surrogates",
-    "source": "arXiv",
-    "published": "2026-11-22T05:46:09Z",
-    "updated": "2026-11-22T05:46:09Z",
-    "primary_category": "cs.LG",
-    "categories": [
-      "cs.LG"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2611.29253v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2611.29253v1"
-      }
-    ],
-    "score": 63,
-    "infographic": {
-      "key_insight": "OAT3D generates high-resolution 3D structural topologies with diverse loading and support conditions, accelerating candidate generation and optimization toward comparable compliance.",
-      "engineering_relevance": "The approach could accelerate exploration of material-efficient 3D structures that are expensive to design using repeated finite element analyses.",
-      "method": [
-        "Encodes load and fixity conditions using a sparse problem representation.",
-        "Combines a sparse volumetric variational autoencoder with a conditional diffusion transformer.",
-        "Generates structural candidates at resolutions up to 512³."
-      ],
-      "evidence_signal": "The abstract reports 501,865 optimized training topologies generated using 51,800 GPU-hours, with 44.9× faster raw candidate generation and 3.65× speedup to similar compliance versus conventional topology optimization.",
-      "watch_item": "The raw generation speedup is not equivalent to validated design speedup; deployment should include finite element verification under the intended loads and supports.",
-      "hashtags": [
-        "#TopologyOptimization",
-        "#SolidMechanics",
-        "#GenerativeAI",
-        "#FiniteElementAnalysis",
-        "#ComputationalDesign"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-11-22-arxiv-oat3d_a_generative_model_for_3d_shape_and_resolution_free_structural_topology_optimization",
-      "paper_title": "OAT3D: A Generative Model for 3D Shape- and Resolution-Free Structural Topology Optimization",
-      "paper_date": "2026-11-22",
-      "paper_category": "FEM Surrogates",
-      "generated_at": "2026-11-28T17:16:10",
+      "generated_at": "2026-11-29T17:20:26",
       "generator": "openai"
     }
   },
@@ -344,22 +291,22 @@
         "url": "https://arxiv.org/pdf/2611.30330v1"
       }
     ],
-    "score": 62,
+    "score": 57,
     "infographic": {
-      "key_insight": "Boron redistributes toward defects in TiAl alloys, locally pinning dislocations and suppressing deformation twinning to increase high-temperature strength.",
-      "engineering_relevance": "Controlling boron content and defect structure could improve high-temperature TiAl strength, while brittle borides and interface-dependent adhesion require careful management.",
+      "key_insight": "Boron redistributes to defects in TiAl and strengthens the alloy by locally pinning dislocations and suppressing deformation twinning.",
+      "engineering_relevance": "Controlling boron content and defect structures could improve high-temperature TiAl strength, while accounting for brittle borides and interface-dependent adhesion.",
       "method": [
         "Developed a high-fidelity machine-learning interatomic potential.",
         "Combined grand-canonical Monte Carlo and molecular dynamics simulations.",
         "Analyzed boron partitioning, defect interactions, and deformation mechanisms."
       ],
-      "evidence_signal": "Simulated polycrystalline TiAl with 1 at.% B showed a 9.4% increase in average flow stress at 900 K, accompanied by reduced shear strain accumulation.",
+      "evidence_signal": "Polycrystalline TiAl simulations showed a 9.4% increase in average flow stress at 1 at.% B and 900 K, accompanied by reduced shear strain accumulation.",
       "watch_item": "The reported strengthening is simulation-based; experimental validation is needed before extrapolating to service conditions.",
       "hashtags": [
         "#AISolidMechanics",
         "#TiAlAlloys",
         "#BoronMicroalloying",
-        "#AtomisticSimulation",
+        "#MachineLearningPotentials",
         "#HighTemperatureStrength"
       ],
       "model": "gpt-6.1-sol",
@@ -368,7 +315,7 @@
       "paper_title": "Atomistic insight into defect-mediated boron redistribution and high-temperature strengthening in TiAl alloys",
       "paper_date": "2026-11-23",
       "paper_category": "Composites and Metamaterials",
-      "generated_at": "2026-11-28T17:16:12",
+      "generated_at": "2026-11-29T17:20:28",
       "generator": "openai"
     }
   },
@@ -397,17 +344,17 @@
         "url": "https://arxiv.org/pdf/2611.32620v1"
       }
     ],
-    "score": 61,
+    "score": 56,
     "infographic": {
-      "key_insight": "Constrained phase-field topology optimization boosts flexoelectric sensor voltage mainly by increasing mechanically induced source charge, with additional gains from reduced capacitance.",
+      "key_insight": "Constrained phase-field topology optimization boosts flexoelectric sensor voltage primarily by increasing mechanically induced source charge, with additional gains from reduced capacitance.",
       "engineering_relevance": "The framework supports performance-driven design of microscale flexoelectric devices while accounting for manufacturing variations and structural connectivity.",
       "method": [
-        "Optimize material distribution using a constrained Allen–Cahn phase-field framework and infinitesimal-deformation continuum mechanics.",
-        "Maximize output voltage using a worst-case objective over prescribed geometric realizations.",
-        "Impose spectral constraints to preserve structural connectivity."
+        "Optimize material distribution using a constrained Allen–Cahn phase-field framework and an infinitesimal-deformation continuum model.",
+        "Maximize output voltage, with support for capacitance or stored-electrostatic-energy objectives.",
+        "Address geometric variations through worst-case optimization and impose spectral constraints to preserve connectivity."
       ],
-      "evidence_signal": "Numerical studies of 2D pressure and bending sensors and a 3D thin-film device report nominal voltage gains of about 4.8× for the pressure sensor and 2.5–3.4× for bending sensors; representative erosion tests preserve connectivity and near-nominal voltage.",
-      "watch_item": "Results are numerical and assume infinitesimal deformations; fabrication-specific constraints and experimental validation remain important for prototype development.",
+      "evidence_signal": "Numerical studies cover 2D pressure and bending sensors and a 3D thin-film device; nominal voltage reaches approximately 4.8× the initial value for the pressure sensor and 2.5–3.4× for bending sensors.",
+      "watch_item": "Results are numerical and assume infinitesimal deformations; fabrication-specific validation is needed before prototype performance can be established.",
       "hashtags": [
         "#TopologyOptimization",
         "#Flexoelectricity",
@@ -421,7 +368,7 @@
       "paper_title": "Constrained Allen-Cahn phase-field topology optimization of flexoelectric devices",
       "paper_date": "2026-11-24",
       "paper_category": "Topology Optimization",
-      "generated_at": "2026-11-28T17:16:14",
+      "generated_at": "2026-11-29T17:20:30",
       "generator": "openai"
     }
   },
@@ -451,23 +398,23 @@
         "url": "https://arxiv.org/pdf/2611.31722v1"
       }
     ],
-    "score": 61,
+    "score": 56,
     "infographic": {
-      "key_insight": "A mixed-primal finite element formulation couples fourth-order solvent electrostatics with a second-order solute model while providing parameter-robust stability and error estimates.",
-      "engineering_relevance": "Accurate electrostatic fields and postprocessed Maxwell stress support force calculations at solute–electrolyte interfaces.",
+      "key_insight": "A mixed-primal finite element method couples fourth-order solvent electrostatics with a second-order solute model while providing parameter-robust stability and error estimates.",
+      "engineering_relevance": "The method supports accurate electrostatic stress and interaction-force calculations in ionic solutions with solute–solvent interfaces.",
       "method": [
-        "Recast the fourth-order solvent equation using independent potential-gradient, divergence, and gradient-of-divergence variables.",
-        "Keep the solute equation in primal form, avoiding Lagrange multipliers for transmission conditions.",
-        "Discretise vector fields with Raviart–Thomas elements and scalar fields with piecewise polynomials."
+        "Introduce potential-gradient, divergence, and gradient-of-divergence variables in the solvent.",
+        "Retain a primal solute formulation to enforce interface coupling without Lagrange multipliers.",
+        "Use Raviart–Thomas vector elements and piecewise polynomial scalar elements, then postprocess the Maxwell stress."
       ],
-      "evidence_signal": "Numerical experiments in 2D and 3D validate theoretical convergence rates, alongside proofs of well-posedness and parameter-weighted error bounds.",
-      "watch_item": "Unresolved parameter-dependent length scales can cost up to half an order of convergence, and optimal Maxwell-stress convergence excludes the lowest-order 3D scheme.",
+      "evidence_signal": "The analysis establishes optimal field and Maxwell-stress error estimates under suitable regularity assumptions, with numerical experiments in 2D and 3D validating predicted convergence rates.",
+      "watch_item": "Unresolved parameter-dependent length scales can reduce convergence by up to half an order; lowest-order Maxwell-stress convergence in 3D is also an exception to the optimal-order result.",
       "hashtags": [
         "#FiniteElementMethod",
         "#PoissonFermi",
         "#InterfaceProblems",
-        "#ComputationalElectrostatics",
-        "#MaxwellStress"
+        "#ElectrostaticStress",
+        "#ComputationalMechanics"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -475,7 +422,7 @@
       "paper_title": "A mixed-primal FEM for Poisson-Fermi interfacial problems",
       "paper_date": "2026-11-24",
       "paper_category": "FEM Surrogates",
-      "generated_at": "2026-11-28T17:16:16",
+      "generated_at": "2026-11-29T17:20:32",
       "generator": "openai"
     }
   },
@@ -506,23 +453,23 @@
         "url": "https://arxiv.org/pdf/2611.34894v1"
       }
     ],
-    "score": 57,
+    "score": 52,
     "infographic": {
-      "key_insight": "Short 2D motion tracklets transfer better than explicit 3D tracklets for estimating deformable-object materials from real drop videos, reversing their ranking in simulation.",
-      "engineering_relevance": "A single drop video can estimate density-normalized stiffness and, when plastic deformation occurs, yield stress without requiring material-labeled real training videos.",
+      "key_insight": "Short 2D motion tracklets transfer better than explicit 3D tracklets for estimating material properties from real drop videos, reversing their ranking in simulation.",
+      "engineering_relevance": "A single drop video can provide density-normalized stiffness and, when plastic deformation occurs, yield stress estimates for deformable objects.",
       "method": [
-        "Train PhysReader only in simulation using video and short 2D optical-flow tracklets.",
-        "Learn an implicit 3D lift by matching a teacher with access to exact 3D deformation.",
-        "Predict E/ρ and, for plastic impacts, σY/ρ in a feed-forward pass."
+        "Train PhysReader entirely in simulation using video and short 2D optical-flow tracklets.",
+        "Learn a lift to 3D by matching a teacher with access to exact 3D deformation.",
+        "Predict E/ρ and, for plastic impacts, σY/ρ with a feed-forward model."
       ],
-      "evidence_signal": "On PhysReader-Real—16 objects dropped five times each, with jointly fitted references checked against tensile tests—PhysReader outperformed other inputs and baselines except an optimizer initialized from its predictions, which took 49 minutes per video versus 12 seconds.",
-      "watch_item": "Validation covers only 16 everyday objects, so transfer to broader geometries, materials, and impact conditions remains uncertain.",
+      "evidence_signal": "On PhysReader-Real—16 objects dropped five times each, with jointly fitted references checked against tensile tests—PhysReader outperformed other inputs and baselines except an optimizer initialized from its predictions, taking 12 seconds rather than 49 minutes per video.",
+      "watch_item": "Synthetic validation can misrank real-world performance, and transfer evidence is limited to the 16-object benchmark.",
       "hashtags": [
         "#SolidMechanics",
-        "#SimToReal",
         "#MaterialEstimation",
+        "#SimToReal",
         "#DeformableObjects",
-        "#PhysicsInformedAI"
+        "#PhysicsAI"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -530,7 +477,7 @@
       "paper_title": "What a Drop Reveals: Sim-to-Real Material Estimation for Deformable Objects from Video",
       "paper_date": "2026-11-25",
       "paper_category": "Fracture and Damage",
-      "generated_at": "2026-11-28T17:16:18",
+      "generated_at": "2026-11-29T17:20:34",
       "generator": "openai"
     }
   },
@@ -561,22 +508,22 @@
         "url": "https://arxiv.org/pdf/2611.32113v1"
       }
     ],
-    "score": 57,
+    "score": 52,
     "infographic": {
-      "key_insight": "Separating physical-state prediction from radar–language alignment improves retrieval without degrading continuous physical estimates.",
-      "engineering_relevance": "Privacy-preserving mmWave sensing could support motion and safety monitoring through darkness, smoke, and walls, although fracture or damage detection is not evaluated.",
+      "key_insight": "Decoupling radar-state prediction from language alignment improves radar-to-text retrieval without degrading the learned physical-state readouts.",
+      "engineering_relevance": "The approach supports privacy-preserving motion and scene monitoring during sensor blackouts and in cluttered or behind-wall settings, though fracture and damage mechanics are not evaluated.",
       "method": [
-        "Dual-scale RF encoding and a clock anchor feed an LLM adapted with approximately 3% LoRA parameters.",
-        "Two-step EMA-JEPA training and Batch-VICReg learn continuous physical states up to 3 seconds ahead.",
-        "A stop-gradient alignment head maps frozen physical representations to text embeddings with false-negative masking."
+        "Combine a clock anchor and dual-scale RF encoder with a parameter-efficient LoRA-adapted LLM.",
+        "Train continuous-state prediction using two-step EMA-JEPA and Batch-VICReg for +3.0 s forecasts.",
+        "Freeze the physical backbone and train a separate language-alignment head with stop-gradient isolation and false-negative masking."
       ],
-      "evidence_signal": "On 4,541 windows across three radar domains, evaluated against 10 baselines, head-only alignment raised radar-to-text R@10 from 5.95% to 15.01% while preserving physical readouts, including 3.37° blackout torso-tilt error at +3 seconds.",
-      "watch_item": "Retrieval remains modest, and blackout-prediction gains vary by LLM family and representation, so deployment requires sensor- and task-specific validation.",
+      "evidence_signal": "On 4,541 radar windows across three domains against 10 baselines, the decoupled head raises radar-to-text R@10 from 5.95% to 15.01% while preserving physical readouts, including 3.37° blackout torso-tilt error at +3.0 s.",
+      "watch_item": "Retrieval remains modest at 15.01% R@10, and blackout-prediction gains vary by backbone and evaluation variant.",
       "hashtags": [
-        "#mmWaveRadar",
+        "#RadarSensing",
         "#WorldModels",
         "#JEPA",
-        "#PhysicalStatePrediction",
+        "#PhysicsAwareAI",
         "#MultimodalLearning"
       ],
       "model": "gpt-6.1-sol",
@@ -585,7 +532,7 @@
       "paper_title": "PhysRF-WorldJEPA: Transforming Heterogeneous Large Language Models into Manifold-Decoupled Millimeter-Wave Radar World Models",
       "paper_date": "2026-11-24",
       "paper_category": "Fracture and Damage",
-      "generated_at": "2026-11-28T17:16:21",
+      "generated_at": "2026-11-29T17:20:37",
       "generator": "openai"
     }
   },
@@ -614,20 +561,20 @@
         "url": "https://arxiv.org/pdf/2611.31884v1"
       }
     ],
-    "score": 57,
+    "score": 52,
     "infographic": {
-      "key_insight": "NeuTNN-AV achieves competitive audio-visual classification with 4-bit weights, sparse temporal spikes, and far fewer synapses than leading spiking neural networks.",
-      "engineering_relevance": "Comparison-and-addition inference and local learning make this approach promising for resource-constrained multimodal sensing, though solid-mechanics applications are not evaluated.",
+      "key_insight": "NeuTNN-AV delivers competitive audio-visual classification using 4-bit synapses, local learning, and inference based only on comparisons and additions.",
+      "engineering_relevance": "The architecture could support memory- and energy-constrained multimodal sensing, though the abstract does not evaluate solid mechanics applications.",
       "method": [
-        "Use neurons with multiple active dendritic segments and at most one spike per input line.",
-        "Learn 4-bit integer weights through local reward-modulated spike-timing-dependent plasticity.",
-        "Support single-pass training and online adaptation to unseen actors."
+        "Encode inputs temporally, with each input line spiking at most once.",
+        "Use neurons with multiple active dendritic segments and local reward-modulated STDP learning.",
+        "Store weights as 4-bit integers and support single-pass online adaptation."
       ],
-      "evidence_signal": "The abstract reports 78.6% accuracy on CREMA-D with 2.34M synapses and 98.82% on UrbanSound8K-AV with 1.38M, alongside 23–106× smaller weight memory and 100–1,000× lower measured synaptic energy than spiking baselines.",
-      "watch_item": "Reported synaptic-energy savings should not be equated with end-to-end hardware savings without accounting for preprocessing, memory access, and system overhead.",
+      "evidence_signal": "NeuTNN-AV achieves 78.6% on CREMA-D with 2.34M synapses and 98.82% on UrbanSound8K-AV with 1.38M synapses, reporting 23–106× smaller weight memory than spiking baselines.",
+      "watch_item": "Reported energy savings concern synaptic computation; end-to-end deployment costs and generalization beyond the evaluated audio-visual datasets need validation.",
       "hashtags": [
-        "#SpikingNeuralNetworks",
         "#NeuromorphicComputing",
+        "#SpikingNeuralNetworks",
         "#MultimodalLearning",
         "#LowPrecisionAI",
         "#OnlineLearning"
@@ -638,7 +585,7 @@
       "paper_title": "HEAR, SEE, SPIKE ONCE: Highly Efficient NeuroAI Temporal Neural Networks for Low-Precision Multimodal Audio-Visual Classification and Online Learning",
       "paper_date": "2026-11-24",
       "paper_category": "Constitutive Modeling",
-      "generated_at": "2026-11-28T17:16:23",
+      "generated_at": "2026-11-29T17:20:39",
       "generator": "openai"
     }
   },
@@ -669,23 +616,23 @@
         "url": "https://arxiv.org/pdf/2611.31211v1"
       }
     ],
-    "score": 57,
+    "score": 52,
     "infographic": {
-      "key_insight": "An independent certificate checker can guarantee error bounds for PDE solver outputs, including finite elements, LLM-written code, and neural surrogates, without trusting the solver.",
-      "engineering_relevance": "Physics-based certification helps engineers detect plausible but incorrect simulation results that convergence studies can miss.",
+      "key_insight": "An independent certificate checker provides guaranteed error bounds for PDE solver outputs, from finite elements to neural surrogates, without trusting how the outputs were produced.",
+      "engineering_relevance": "Physics-based certification can expose incorrect simulations that pass grid-convergence tests, supporting safer use of automated and learned solvers in engineering workflows.",
       "method": [
-        "Return an admissible potential and an exactly charge-conserving current alongside each prediction.",
-        "Use a small independent checker to bound errors against the specified physics.",
-        "Evaluate conventional solvers, deliberately bugged code, LLM-written solvers, and neural surrogates."
+        "Return an admissible potential and an exactly charge-conserving current with each prediction.",
+        "Use a small independent checker to bound error against a written physics specification.",
+        "Evaluate finite-element solvers, deliberately buggy and LLM-written programs, and neural surrogates on the same problem."
       ],
-      "evidence_signal": "The checker rejected or refuted all five convergent bugged solvers, while reduced-basis neural predictions received valid bounds at most 0.0021% wide in-range and 0.3–25% wide out-of-range.",
-      "watch_item": "Guarantees apply only to the stated model; informative bounds require energy-accurate outputs on a grid that resolves the problem.",
+      "evidence_signal": "The checker rejected or refuted all five convergent buggy solvers; reduced-basis neural predictions received certified intervals at most 0.0021% wide in-range and 0.3–25% wide out-of-range.",
+      "watch_item": "Bounds certify only the stated model and can be uninformative unless outputs are accurate in energy on a grid that resolves the problem.",
       "hashtags": [
-        "#ScientificMachineLearning",
+        "#VerifiedComputing",
         "#PDESolvers",
-        "#FiniteElementMethod",
+        "#FiniteElements",
         "#NeuralSurrogates",
-        "#VerifiedComputing"
+        "#ScientificMachineLearning"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -693,7 +640,7 @@
       "paper_title": "Verifying the Outputs of PDE Solvers: From Finite Elements to Neural Surrogates",
       "paper_date": "2026-11-23",
       "paper_category": "FEM Surrogates",
-      "generated_at": "2026-11-28T17:16:25",
+      "generated_at": "2026-11-29T17:20:41",
       "generator": "openai"
     }
   },
@@ -722,23 +669,23 @@
         "url": "https://arxiv.org/pdf/2611.30293v1"
       }
     ],
-    "score": 54,
+    "score": 49,
     "infographic": {
-      "key_insight": "Topology-guided regional latent dynamics enable full-field transient structural response prediction while preserving spatial structure and learning history-dependent behavior.",
-      "engineering_relevance": "TPLD offers a surrogate approach for nonlinear impact and crash analysis on complex finite element meshes, including a roughly 1.49-million-node vehicle model.",
+      "key_insight": "Topology-guided regional latent dynamics enable accurate full-field transient response prediction for complex nonlinear structures.",
+      "engineering_relevance": "TPLD offers a surrogate approach for predicting structural impact and crash responses on large finite element meshes.",
       "method": [
-        "Encode responses into regional latent variables using mesh topology, engineering priors, and topology-constrained interactions.",
-        "Use auxiliary one-step prediction to improve latent dynamics learning.",
-        "Predict load-conditioned latent trajectories with spatiotemporal Mamba, then reconstruct nodal responses with a shared coordinate-conditioned decoder."
+        "Encode responses into coupled regional latent variables using mesh topology and engineering priors.",
+        "Improve latent dynamics with auxiliary one-step prediction and forecast trajectories using load-conditioned spatiotemporal Mamba.",
+        "Reconstruct full-field nodal responses with a shared coordinate-conditioned decoder."
       ],
-      "evidence_signal": "Evaluated on three FE datasets, TPLD reports displacement-component relative L2 errors of 4.00–8.21% for a stiffened panel and 1.41–12.22% for a vehicle, plus 0.620% position error on the BIW benchmark—30.7% below the best-performing GeoTransolver configuration.",
-      "watch_item": "Region construction relies on mesh topology and engineering priors; robustness to unseen structural layouts and loading regimes is not established by the abstract.",
+      "evidence_signal": "Evaluated on three finite element datasets, including an approximately 1.49-million-node vehicle model; TPLD achieves 0.620% relative L2 position error on the BIW crash benchmark, 30.7% below the best GeoTransolver configuration.",
+      "watch_item": "Reliance on topology- and engineering-informed regions may require structure-specific preprocessing; generalization beyond the evaluated configurations remains unestablished.",
       "hashtags": [
         "#AISolidMechanics",
         "#FEMSurrogates",
+        "#StructuralDynamics",
         "#LatentDynamics",
-        "#CrashSimulation",
-        "#ScientificMachineLearning"
+        "#CrashSimulation"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -746,7 +693,7 @@
       "paper_title": "Topology-Prior-Guided Regional Latent Dynamics for Transient Structural Response Prediction",
       "paper_date": "2026-11-23",
       "paper_category": "FEM Surrogates",
-      "generated_at": "2026-11-28T17:16:27",
+      "generated_at": "2026-11-29T17:20:43",
       "generator": "openai"
     }
   },
@@ -776,23 +723,23 @@
         "url": "https://arxiv.org/pdf/2611.34805v1"
       }
     ],
-    "score": 53,
+    "score": 48,
     "infographic": {
-      "key_insight": "Layer-wise generalizations of Barron norms characterize expected discretization error when converting infinite-width layers into finite deep networks.",
-      "engineering_relevance": "The theory may inform layer sizing for solid-mechanics surrogates, with an error-balancing principle analogous to adaptive finite element approximation.",
+      "key_insight": "Layer-wise generalizations of Barron norms characterize expected discretization error when converting infinite-width layers into finite neural networks.",
+      "engineering_relevance": "The theory may inform network sizing for solid-mechanics surrogates, with an error-allocation principle analogous to adaptive finite element approximation.",
       "method": [
-        "Separate optimal infinite-width layer selection from finite-network discretization.",
+        "Separate approximation into selecting infinite-width layers and discretizing them into finite networks.",
         "Characterize expected discretization error using layer-wise Barron norms.",
         "Analyze local minima through an equidistribution principle."
       ],
-      "evidence_signal": "The abstract reports theoretical characterizations and optimization analysis, but no datasets, numerical benchmarks, or mechanics-specific validation.",
-      "watch_item": "Practical computation of the layer-wise norms and translation into a reliable network-sizing algorithm remain unclear from the abstract.",
+      "evidence_signal": "The abstract reports theoretical characterization and optimization analysis, but no datasets, numerical benchmarks, or solid-mechanics validation.",
+      "watch_item": "Practical estimation of the layer-wise norms and benefits for FEM surrogates remain unestablished in the abstract.",
       "hashtags": [
         "#BarronNorms",
         "#DeepLearningTheory",
-        "#NeuralApproximation",
-        "#AdaptiveDiscretization",
-        "#SolidMechanicsSurrogates"
+        "#ApproximationTheory",
+        "#FEMSurrogates",
+        "#ComputationalMechanics"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -800,7 +747,7 @@
       "paper_title": "Barron Smoothness for Layers in Deep Neural Networks",
       "paper_date": "2026-11-25",
       "paper_category": "FEM Surrogates",
-      "generated_at": "2026-11-28T17:16:29",
+      "generated_at": "2026-11-29T17:20:46",
       "generator": "openai"
     }
   },
@@ -829,22 +776,22 @@
         "url": "https://arxiv.org/pdf/2611.30832v1"
       }
     ],
-    "score": 51,
+    "score": 46,
     "infographic": {
-      "key_insight": "A geometric invariant energy quadratization (IEQ) formulation enables curvature-driven surface flow schemes with unconditional discrete energy decay, independent of the chosen tangential motion.",
-      "engineering_relevance": "The approach supports stable finite element simulation of curvature-driven interface evolution, including anisotropic Willmore and H⁻¹-gradient flows.",
+      "key_insight": "A geometric invariant energy quadratization (IEQ) formulation enables curvature-driven surface evolution with unconditional discrete energy decay, independent of the chosen tangential motion.",
+      "engineering_relevance": "The approach supports stable finite element simulation of curvature-governed interface evolution, including anisotropic Willmore flow.",
       "method": [
-        "Introduce a square-root auxiliary variable to express the geometric energy as a quadratic functional.",
-        "Use skew-symmetric surface transport to make the energy law depend only on normal velocity.",
-        "Couple IEQ with BGN or minimal-deformation-rate tangential motion in monolithic nonlinear parametric FEM schemes."
+        "Introduce a square-root auxiliary variable to rewrite the curvature-dependent energy as a quadratic functional.",
+        "Use skew-symmetric surface transport so the energy law depends only on normal velocity.",
+        "Construct monolithic nonlinear parametric FEM schemes with BGN or minimal-deformation-rate tangential motion."
       ],
-      "evidence_signal": "The abstract reports unconditional discrete energy decay for both schemes and numerical experiments demonstrating robustness and accuracy, without quantitative results.",
-      "watch_item": "Unconditional energy decay does not guarantee accuracy at large time steps; the monolithic nonlinear schemes also require nonlinear solves.",
+      "evidence_signal": "The abstract reports unconditional discrete energy-decay estimates for both schemes and numerical experiments demonstrating robustness and accuracy, but gives no quantitative results.",
+      "watch_item": "Unconditional energy decay does not remove the need to assess nonlinear solver convergence and accuracy at large time steps.",
       "hashtags": [
+        "#GeometricFlows",
         "#FiniteElementMethods",
-        "#CurvatureDrivenFlows",
         "#EnergyStableSchemes",
-        "#GeometricIEQ",
+        "#WillmoreFlow",
         "#ComputationalMechanics"
       ],
       "model": "gpt-6.1-sol",
@@ -853,7 +800,7 @@
       "paper_title": "A geometric-IEQ approach for curvature-driven flows",
       "paper_date": "2026-11-23",
       "paper_category": "FEM Surrogates",
-      "generated_at": "2026-11-28T17:16:31",
+      "generated_at": "2026-11-29T17:20:48",
       "generator": "openai"
     }
   },
@@ -882,23 +829,23 @@
         "url": "https://arxiv.org/pdf/2611.30378v1"
       }
     ],
-    "score": 51,
+    "score": 46,
     "infographic": {
-      "key_insight": "Sparse neural networks identify compact hyperelastic strain-energy models while exposing individual invariant contributions and their interactions.",
-      "engineering_relevance": "The approach supports interpretable material-model identification without sacrificing the expressive flexibility of neural networks.",
+      "key_insight": "Sparse neural networks identify compact hyperelastic strain-energy models that expose individual invariant contributions and their interactions.",
+      "engineering_relevance": "The approach supports interpretable constitutive model identification while retaining neural-network flexibility for describing nonlinear elastic material behavior.",
       "method": [
-        "Represent strain-energy density as a sum of products of univariate functions of invariants.",
+        "Express strain-energy density as a sum of products of univariate functions of invariants.",
         "Apply sparsity-promoting constraints and regularization to retain few active modes.",
-        "Identify constitutive models in supervised and unsupervised learning settings."
+        "Identify models in supervised and unsupervised learning settings."
       ],
-      "evidence_signal": "Synthetic-data demonstrations in supervised and unsupervised settings show accurate identification of interpretable models with few active modes.",
-      "watch_item": "The abstract reports synthetic-data validation only; performance on noisy experimental data remains to be established.",
+      "evidence_signal": "Synthetic-data demonstrations in supervised and unsupervised settings show accurate identification of interpretable constitutive models with few active modes.",
+      "watch_item": "The abstract reports synthetic-data validation only, leaving robustness to noisy experimental measurements unestablished.",
       "hashtags": [
-        "#SolidMechanics",
-        "#Hyperelasticity",
         "#ConstitutiveModeling",
+        "#Hyperelasticity",
         "#SparseNeuralNetworks",
-        "#ScientificMachineLearning"
+        "#InterpretableAI",
+        "#ComputationalMechanics"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -906,7 +853,7 @@
       "paper_title": "Sparse Constitutive Neural Networks for Hyperelasticity",
       "paper_date": "2026-11-23",
       "paper_category": "Constitutive Modeling",
-      "generated_at": "2026-11-28T17:16:33",
+      "generated_at": "2026-11-29T17:20:50",
       "generator": "openai"
     }
   },
@@ -935,22 +882,22 @@
         "url": "https://arxiv.org/pdf/2611.34071v1"
       }
     ],
-    "score": 50,
+    "score": 45,
     "infographic": {
-      "key_insight": "Surrogate-based Bayesian calibration predicts stator differential-mode impedance accurately, but requires effective material parameters that deviate from datasheet values.",
-      "engineering_relevance": "The approach supports early electric-vehicle EMC assessment by reducing reliance on costly full-wave finite element simulations and uncertain material properties.",
+      "key_insight": "Surrogate-based Bayesian calibration matches stator impedance measurements, but successful fits require effective material parameters that deviate from datasheet values.",
+      "engineering_relevance": "Calibrated stator impedance models can support early system-level electromagnetic compatibility assessment of electric vehicle powertrains.",
       "method": [
-        "Replace 3D full-wave stator simulations with a multi-output surrogate.",
+        "Replace costly 3D full-wave finite element simulations with a multi-output surrogate.",
         "Calibrate effective material parameters using Hamiltonian Markov Chain Monte Carlo.",
-        "Assess material-model completeness with an orthogonal, surrogate-compliant discrepancy term."
+        "Use an orthogonal, surrogate-compliant discrepancy term to assess material-model completeness."
       ],
-      "evidence_signal": "Against broadband impedance measurements up to 30 MHz, two of three parameter-range scenarios achieved good agreement; datasheet-aligned calibration was deficient.",
-      "watch_item": "Calibrated parameters are effective rather than necessarily physical material properties, and validation does not yet cover the rotor or common-mode impedance.",
+      "evidence_signal": "Against broadband differential-mode impedance measurements up to 30 MHz, two of three parameter-range scenarios achieved good agreement; datasheet-aligned calibration was deficient.",
+      "watch_item": "Calibrated parameters should not be interpreted as intrinsic material properties; validation here covers stator differential-mode impedance, not rotor or common-mode behavior.",
       "hashtags": [
         "#BayesianCalibration",
         "#FEMSurrogates",
-        "#ElectromagneticCompatibility",
         "#ElectricMachines",
+        "#ElectromagneticCompatibility",
         "#UncertaintyQuantification"
       ],
       "model": "gpt-6.1-sol",
@@ -959,7 +906,7 @@
       "paper_title": "Bayesian Calibration of Effective Material Parameters in Electric Machine Stators",
       "paper_date": "2026-11-25",
       "paper_category": "FEM Surrogates",
-      "generated_at": "2026-11-28T17:16:35",
+      "generated_at": "2026-11-29T17:20:53",
       "generator": "openai"
     }
   },
@@ -990,17 +937,17 @@
         "url": "https://arxiv.org/pdf/2611.33399v1"
       }
     ],
-    "score": 50,
+    "score": 45,
     "infographic": {
-      "key_insight": "SACK improves continual learning by prioritizing incoming samples according to semantic relationships between new concepts and previously learned knowledge.",
-      "engineering_relevance": "SACK could support models that adapt to evolving engineering data while retaining prior knowledge, although solid-mechanics applications are not demonstrated in the abstract.",
+      "key_insight": "SACK prioritizes incoming samples by their semantic relationships to previously learned concepts, improving continual learning while reducing forgetting.",
+      "engineering_relevance": "SACK could help engineering AI models adapt to sequential datasets while retaining prior knowledge, though solid mechanics applications are not demonstrated in the abstract.",
       "method": [
-        "Decompose learned categorical knowledge into fine-grained concepts.",
+        "Decompose learned category knowledge into fine-grained concepts.",
         "Compute relationships between previously learned and incoming concepts.",
-        "Use these relationships to prioritize samples within existing continual-learning methods."
+        "Use these relationships to prioritize new samples within existing continual learning methods."
       ],
-      "evidence_signal": "Across regularization, replay, and prompt-based methods in class- and task-incremental settings, experiments report improved accuracy, reduced forgetting, and benefits for long-tail learning, calibration, and robustness.",
-      "watch_item": "The abstract does not quantify gains or computational overhead, and applicability to constitutive modeling remains unverified.",
+      "evidence_signal": "Experiments with regularization-, replay-, and prompt-based methods in class- and task-incremental settings report improved accuracy, reduced forgetting, and benefits for long-tail data, calibration, and robustness.",
+      "watch_item": "The abstract does not quantify gains or the computational overhead of concept extraction and sample prioritization.",
       "hashtags": [
         "#ContinualLearning",
         "#ConceptLearning",
@@ -1014,7 +961,7 @@
       "paper_title": "Sequentially Acquiring Concept Knowledge to Guide Continual Learning",
       "paper_date": "2026-11-24",
       "paper_category": "Constitutive Modeling",
-      "generated_at": "2026-11-28T17:16:37",
+      "generated_at": "2026-11-29T17:20:55",
       "generator": "openai"
     }
   },
@@ -1043,23 +990,23 @@
         "url": "https://arxiv.org/pdf/2611.34834v1"
       }
     ],
-    "score": 49,
+    "score": 44,
     "infographic": {
       "key_insight": "Combining thermally switched VO₂ with hydrogen-responsive Pd enables four simulated optical states for a reconfigurable refractive-index sensor.",
-      "engineering_relevance": "Independent thermal and chemical controls could support tunable optical sensing for industrial safety monitoring and optical logic gates.",
+      "engineering_relevance": "Independent thermal and chemical controls could enable tunable optical sensing for industrial safety monitoring and optical logic gates.",
       "method": [
-        "Use two-dimensional FEM simulations to evaluate four combinations of Pd/PdHₓ and low-/high-temperature VO₂.",
-        "Introduce tungsten doping in VO₂ to reduce thermal crosstalk with Pd.",
-        "Quantify state-transition optical contrast using conditional state sensitivity (CSS)."
+        "Model optical sensor response using two-dimensional finite-element simulations.",
+        "Combine two VO₂ phases with two Pd/PdHₓ phases to realize four operational states.",
+        "Use W-doped VO₂ to reduce thermal crosstalk and conditional state sensitivity (CSS) to quantify transition contrast."
       ],
-      "evidence_signal": "Simulations report peak sensitivities of 2871 nm/RIU for the undoped reference and 2798 nm/RIU for the W-doped device, plus a peak CSS of 16,872 nm/RIU.",
-      "watch_item": "Results are simulation-only; experimental validation is needed to confirm switching behavior, thermal isolation, and sensing performance.",
+      "evidence_signal": "Simulations report peak sensitivities of 2871 nm/RIU for the undoped reference and 2798 nm/RIU for the W-doped design, plus peak CSS of 16,872 nm/RIU.",
+      "watch_item": "The study is simulation-only; experimental validation is needed to establish achievable sensitivity and independent thermal–chemical switching.",
       "hashtags": [
         "#FiniteElementMethod",
-        "#ReconfigurableSensors",
+        "#OpticalSensors",
+        "#ReconfigurablePhotonics",
         "#PhaseChangeMaterials",
-        "#OpticalSensing",
-        "#Multiphysics"
+        "#HydrogenSensing"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -1067,7 +1014,60 @@
       "paper_title": "A Reconfigurable Four-State Sensor Based on Orthogonal Thermal and Chemical Stimuli",
       "paper_date": "2026-11-25",
       "paper_category": "FEM Surrogates",
-      "generated_at": "2026-11-28T17:16:40",
+      "generated_at": "2026-11-29T17:20:58",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-11-23-arxiv-a_decoupled_bdf2_type_integrator_for_the_spin_diffusion_landau_lifshitz_gilbert_system_in",
+    "arxiv_id": "2611.31567v1",
+    "date": "2026-11-23",
+    "title": "A decoupled BDF2-type integrator for the spin-diffusion Landau--Lifshitz--Gilbert system in ferromagnetic multilayers",
+    "authors": "Michele Aldé, Dirk Praetorius, Agus L. Soenjaya",
+    "abstract": "We propose and analyze a fully discrete, linear, decoupled BDF2-type finite element integrator for the spin-diffusion Landau--Lifshitz--Gilbert (SDLLG) system arising in spintronics. The SDLLG equations couple the magnetization dynamics with a diffusion equation for spin accumulation. The proposed numerical method combines a projection-free BDF2-type tangent-plane discretization of the magnetization dynamics with BDF2 time-stepping for the spin accumulation. By treating the coupling terms explicitly through extrapolation, each time step requires only two independent linear solves that can be performed in parallel. The analysis accommodates the usual exchange field and a general, possibly nonlinear, lower-order effective field. Unconditional weak convergence towards a global weak solution is shown. We also establish bounds on the deviation from the unit-length constraint. Under additional assumptions on the associated energy functional, an energy inequality for the limiting solution is obtained. Numerical experiments support the theoretical findings.",
+    "category": "FEM Surrogates",
+    "source": "arXiv",
+    "published": "2026-11-23T21:10:57Z",
+    "updated": "2026-11-23T21:10:57Z",
+    "primary_category": "math.NA",
+    "categories": [
+      "math.NA"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2611.31567v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2611.31567v1"
+      }
+    ],
+    "score": 44,
+    "infographic": {
+      "key_insight": "A linear, decoupled BDF2-type finite element integrator advances coupled magnetization and spin diffusion using two independent linear solves per time step.",
+      "engineering_relevance": "The method supports parallelizable simulation of spin dynamics in ferromagnetic multilayers relevant to spintronic devices.",
+      "method": [
+        "Use projection-free BDF2-type tangent-plane discretization for magnetization.",
+        "Apply BDF2 time-stepping to spin accumulation.",
+        "Extrapolate coupling terms explicitly to decouple the two linear solves."
+      ],
+      "evidence_signal": "The paper proves unconditional weak convergence and bounds on unit-length constraint deviations, with numerical experiments supporting the theoretical findings.",
+      "watch_item": "Magnetization unit length is not enforced exactly, and the limiting energy inequality requires additional assumptions on the energy functional.",
+      "hashtags": [
+        "#FiniteElementMethod",
+        "#Spintronics",
+        "#Micromagnetics",
+        "#BDF2",
+        "#NumericalAnalysis"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-11-23-arxiv-a_decoupled_bdf2_type_integrator_for_the_spin_diffusion_landau_lifshitz_gilbert_system_in",
+      "paper_title": "A decoupled BDF2-type integrator for the spin-diffusion Landau--Lifshitz--Gilbert system in ferromagnetic multilayers",
+      "paper_date": "2026-11-23",
+      "paper_category": "FEM Surrogates",
+      "generated_at": "2026-11-29T17:21:00",
       "generator": "openai"
     }
   }

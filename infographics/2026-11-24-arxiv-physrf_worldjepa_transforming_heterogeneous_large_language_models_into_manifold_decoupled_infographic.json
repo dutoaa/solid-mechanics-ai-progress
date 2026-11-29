@@ -1,18 +1,18 @@
 {
-  "key_insight": "Separating physical-state prediction from radar–language alignment improves retrieval without degrading continuous physical estimates.",
-  "engineering_relevance": "Privacy-preserving mmWave sensing could support motion and safety monitoring through darkness, smoke, and walls, although fracture or damage detection is not evaluated.",
+  "key_insight": "Decoupling radar-state prediction from language alignment improves radar-to-text retrieval without degrading the learned physical-state readouts.",
+  "engineering_relevance": "The approach supports privacy-preserving motion and scene monitoring during sensor blackouts and in cluttered or behind-wall settings, though fracture and damage mechanics are not evaluated.",
   "method": [
-    "Dual-scale RF encoding and a clock anchor feed an LLM adapted with approximately 3% LoRA parameters.",
-    "Two-step EMA-JEPA training and Batch-VICReg learn continuous physical states up to 3 seconds ahead.",
-    "A stop-gradient alignment head maps frozen physical representations to text embeddings with false-negative masking."
+    "Combine a clock anchor and dual-scale RF encoder with a parameter-efficient LoRA-adapted LLM.",
+    "Train continuous-state prediction using two-step EMA-JEPA and Batch-VICReg for +3.0 s forecasts.",
+    "Freeze the physical backbone and train a separate language-alignment head with stop-gradient isolation and false-negative masking."
   ],
-  "evidence_signal": "On 4,541 windows across three radar domains, evaluated against 10 baselines, head-only alignment raised radar-to-text R@10 from 5.95% to 15.01% while preserving physical readouts, including 3.37° blackout torso-tilt error at +3 seconds.",
-  "watch_item": "Retrieval remains modest, and blackout-prediction gains vary by LLM family and representation, so deployment requires sensor- and task-specific validation.",
+  "evidence_signal": "On 4,541 radar windows across three domains against 10 baselines, the decoupled head raises radar-to-text R@10 from 5.95% to 15.01% while preserving physical readouts, including 3.37° blackout torso-tilt error at +3.0 s.",
+  "watch_item": "Retrieval remains modest at 15.01% R@10, and blackout-prediction gains vary by backbone and evaluation variant.",
   "hashtags": [
-    "#mmWaveRadar",
+    "#RadarSensing",
     "#WorldModels",
     "#JEPA",
-    "#PhysicalStatePrediction",
+    "#PhysicsAwareAI",
     "#MultimodalLearning"
   ],
   "model": "gpt-6.1-sol",
@@ -21,6 +21,6 @@
   "paper_title": "PhysRF-WorldJEPA: Transforming Heterogeneous Large Language Models into Manifold-Decoupled Millimeter-Wave Radar World Models",
   "paper_date": "2026-11-24",
   "paper_category": "Fracture and Damage",
-  "generated_at": "2026-11-28T17:16:21",
+  "generated_at": "2026-11-29T17:20:37",
   "generator": "openai"
 }

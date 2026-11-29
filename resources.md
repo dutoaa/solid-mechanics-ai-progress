@@ -1,6 +1,6 @@
 # AI Solid Mechanics Progress Public Resources
 
-Generated: 2026-11-28
+Generated: 2026-11-29
 Public site: https://dutoaa.github.io/solid-mechanics-ai-progress/
 
 ## 1. Physics-Informed Fusion-MIONet with IFENN: A Generalized Framework for Coupled Poroelasticity Problems
@@ -43,15 +43,7 @@ Public site: https://dutoaa.github.io/solid-mechanics-ai-progress/
 - PDF: https://arxiv.org/pdf/2611.34078v1
 - Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-11-25-arxiv-projector_subspace_optimization_for_multimodal_continual_instruction_tuning_infographic.json
 
-## 6. OAT3D: A Generative Model for 3D Shape- and Resolution-Free Structural Topology Optimization
-
-- Date: 2026-11-22
-- Category: FEM Surrogates
-- arXiv: https://arxiv.org/abs/2611.29253v1
-- PDF: https://arxiv.org/pdf/2611.29253v1
-- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-11-22-arxiv-oat3d_a_generative_model_for_3d_shape_and_resolution_free_structural_topology_optimization_infographic.json
-
-## 7. Atomistic insight into defect-mediated boron redistribution and high-temperature strengthening in TiAl alloys
+## 6. Atomistic insight into defect-mediated boron redistribution and high-temperature strengthening in TiAl alloys
 
 - Date: 2026-11-23
 - Category: Composites and Metamaterials
@@ -59,7 +51,7 @@ Public site: https://dutoaa.github.io/solid-mechanics-ai-progress/
 - PDF: https://arxiv.org/pdf/2611.30330v1
 - Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-11-23-arxiv-atomistic_insight_into_defect_mediated_boron_redistribution_and_high_temperature_strengthe_infographic.json
 
-## 8. Constrained Allen-Cahn phase-field topology optimization of flexoelectric devices
+## 7. Constrained Allen-Cahn phase-field topology optimization of flexoelectric devices
 
 - Date: 2026-11-24
 - Category: Topology Optimization
@@ -67,7 +59,7 @@ Public site: https://dutoaa.github.io/solid-mechanics-ai-progress/
 - PDF: https://arxiv.org/pdf/2611.32620v1
 - Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-11-24-arxiv-constrained_allen_cahn_phase_field_topology_optimization_of_flexoelectric_devices_infographic.json
 
-## 9. A mixed-primal FEM for Poisson-Fermi interfacial problems
+## 8. A mixed-primal FEM for Poisson-Fermi interfacial problems
 
 - Date: 2026-11-24
 - Category: FEM Surrogates
@@ -75,7 +67,7 @@ Public site: https://dutoaa.github.io/solid-mechanics-ai-progress/
 - PDF: https://arxiv.org/pdf/2611.31722v1
 - Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-11-24-arxiv-a_mixed_primal_fem_for_poisson_fermi_interfacial_problems_infographic.json
 
-## 10. What a Drop Reveals: Sim-to-Real Material Estimation for Deformable Objects from Video
+## 9. What a Drop Reveals: Sim-to-Real Material Estimation for Deformable Objects from Video
 
 - Date: 2026-11-25
 - Category: Fracture and Damage
@@ -83,7 +75,7 @@ Public site: https://dutoaa.github.io/solid-mechanics-ai-progress/
 - PDF: https://arxiv.org/pdf/2611.34894v1
 - Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-11-25-arxiv-what_a_drop_reveals_sim_to_real_material_estimation_for_deformable_objects_from_video_infographic.json
 
-## 11. PhysRF-WorldJEPA: Transforming Heterogeneous Large Language Models into Manifold-Decoupled Millimeter-Wave Radar World Models
+## 10. PhysRF-WorldJEPA: Transforming Heterogeneous Large Language Models into Manifold-Decoupled Millimeter-Wave Radar World Models
 
 - Date: 2026-11-24
 - Category: Fracture and Damage
@@ -91,7 +83,7 @@ Public site: https://dutoaa.github.io/solid-mechanics-ai-progress/
 - PDF: https://arxiv.org/pdf/2611.32113v1
 - Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-11-24-arxiv-physrf_worldjepa_transforming_heterogeneous_large_language_models_into_manifold_decoupled_infographic.json
 
-## 12. HEAR, SEE, SPIKE ONCE: Highly Efficient NeuroAI Temporal Neural Networks for Low-Precision Multimodal Audio-Visual Classification and Online Learning
+## 11. HEAR, SEE, SPIKE ONCE: Highly Efficient NeuroAI Temporal Neural Networks for Low-Precision Multimodal Audio-Visual Classification and Online Learning
 
 - Date: 2026-11-24
 - Category: Constitutive Modeling
@@ -99,7 +91,7 @@ Public site: https://dutoaa.github.io/solid-mechanics-ai-progress/
 - PDF: https://arxiv.org/pdf/2611.31884v1
 - Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-11-24-arxiv-hear_see_spike_once_highly_efficient_neuroai_temporal_neural_networks_for_low_precision_mu_infographic.json
 
-## 13. Verifying the Outputs of PDE Solvers: From Finite Elements to Neural Surrogates
+## 12. Verifying the Outputs of PDE Solvers: From Finite Elements to Neural Surrogates
 
 - Date: 2026-11-23
 - Category: FEM Surrogates
@@ -107,7 +99,7 @@ Public site: https://dutoaa.github.io/solid-mechanics-ai-progress/
 - PDF: https://arxiv.org/pdf/2611.31211v1
 - Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-11-23-arxiv-verifying_the_outputs_of_pde_solvers_from_finite_elements_to_neural_surrogates_infographic.json
 
-## 14. Topology-Prior-Guided Regional Latent Dynamics for Transient Structural Response Prediction
+## 13. Topology-Prior-Guided Regional Latent Dynamics for Transient Structural Response Prediction
 
 - Date: 2026-11-23
 - Category: FEM Surrogates
@@ -115,7 +107,7 @@ Public site: https://dutoaa.github.io/solid-mechanics-ai-progress/
 - PDF: https://arxiv.org/pdf/2611.30293v1
 - Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-11-23-arxiv-topology_prior_guided_regional_latent_dynamics_for_transient_structural_response_predictio_infographic.json
 
-## 15. Barron Smoothness for Layers in Deep Neural Networks
+## 14. Barron Smoothness for Layers in Deep Neural Networks
 
 - Date: 2026-11-25
 - Category: FEM Surrogates
@@ -123,7 +115,7 @@ Public site: https://dutoaa.github.io/solid-mechanics-ai-progress/
 - PDF: https://arxiv.org/pdf/2611.34805v1
 - Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-11-25-arxiv-barron_smoothness_for_layers_in_deep_neural_networks_infographic.json
 
-## 16. A geometric-IEQ approach for curvature-driven flows
+## 15. A geometric-IEQ approach for curvature-driven flows
 
 - Date: 2026-11-23
 - Category: FEM Surrogates
@@ -131,7 +123,7 @@ Public site: https://dutoaa.github.io/solid-mechanics-ai-progress/
 - PDF: https://arxiv.org/pdf/2611.30832v1
 - Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-11-23-arxiv-a_geometric_ieq_approach_for_curvature_driven_flows_infographic.json
 
-## 17. Sparse Constitutive Neural Networks for Hyperelasticity
+## 16. Sparse Constitutive Neural Networks for Hyperelasticity
 
 - Date: 2026-11-23
 - Category: Constitutive Modeling
@@ -139,7 +131,7 @@ Public site: https://dutoaa.github.io/solid-mechanics-ai-progress/
 - PDF: https://arxiv.org/pdf/2611.30378v1
 - Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-11-23-arxiv-sparse_constitutive_neural_networks_for_hyperelasticity_infographic.json
 
-## 18. Bayesian Calibration of Effective Material Parameters in Electric Machine Stators
+## 17. Bayesian Calibration of Effective Material Parameters in Electric Machine Stators
 
 - Date: 2026-11-25
 - Category: FEM Surrogates
@@ -147,7 +139,7 @@ Public site: https://dutoaa.github.io/solid-mechanics-ai-progress/
 - PDF: https://arxiv.org/pdf/2611.34071v1
 - Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-11-25-arxiv-bayesian_calibration_of_effective_material_parameters_in_electric_machine_stators_infographic.json
 
-## 19. Sequentially Acquiring Concept Knowledge to Guide Continual Learning
+## 18. Sequentially Acquiring Concept Knowledge to Guide Continual Learning
 
 - Date: 2026-11-24
 - Category: Constitutive Modeling
@@ -155,10 +147,18 @@ Public site: https://dutoaa.github.io/solid-mechanics-ai-progress/
 - PDF: https://arxiv.org/pdf/2611.33399v1
 - Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-11-24-arxiv-sequentially_acquiring_concept_knowledge_to_guide_continual_learning_infographic.json
 
-## 20. A Reconfigurable Four-State Sensor Based on Orthogonal Thermal and Chemical Stimuli
+## 19. A Reconfigurable Four-State Sensor Based on Orthogonal Thermal and Chemical Stimuli
 
 - Date: 2026-11-25
 - Category: FEM Surrogates
 - arXiv: https://arxiv.org/abs/2611.34834v1
 - PDF: https://arxiv.org/pdf/2611.34834v1
 - Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-11-25-arxiv-a_reconfigurable_four_state_sensor_based_on_orthogonal_thermal_and_chemical_stimuli_infographic.json
+
+## 20. A decoupled BDF2-type integrator for the spin-diffusion Landau--Lifshitz--Gilbert system in ferromagnetic multilayers
+
+- Date: 2026-11-23
+- Category: FEM Surrogates
+- arXiv: https://arxiv.org/abs/2611.31567v1
+- PDF: https://arxiv.org/pdf/2611.31567v1
+- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-11-23-arxiv-a_decoupled_bdf2_type_integrator_for_the_spin_diffusion_landau_lifshitz_gilbert_system_in_infographic.json

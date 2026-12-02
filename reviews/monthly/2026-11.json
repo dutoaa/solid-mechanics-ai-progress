@@ -1,0 +1,84 @@
+{
+  "repo_title": "AI Solid Mechanics",
+  "period": "month",
+  "label": "2026-11",
+  "author": "William Sun with help from OpenAI",
+  "paper_count": 198,
+  "analysis": {
+    "author": "William Sun with help from OpenAI",
+    "period": "2026-11",
+    "executive_summary": "The supplied November 2026 papers suggest progress toward AI solid-mechanics methods that integrate learned representations with constitutive structure, finite-element workflows, and numerical verification. Major developments include thermodynamically constrained elastoplastic models, interpretable hyperelastic identification, approximation theory for history-dependent homogenization, and neural discretizations with stability or error guarantees. Application-oriented work targets mesh-aware stress prediction, coupled poroelasticity, multiscale fracture, structural dynamics, and automated design. A complementary thread examines the reliability of machine-learned interatomic potentials and LLM-generated simulation code, emphasizing that predictive accuracy or solver convergence alone does not establish physical correctness. This review is based solely on the supplied metadata and often-truncated abstracts; duplicate entries are consolidated, unrelated AI papers are excluded, and conventional mechanics studies are treated as supporting context rather than AI advances.",
+    "major_themes": [
+      "Structure-preserving constitutive learning: thermodynamics, isotropy, convexity, and interpretable strain-energy representations increasingly shape model architectures.",
+      "Hybrid FEM–AI workflows: learned components are embedded within mechanical solvers, inverse identification, and coupled-physics calculations rather than replacing entire simulations.",
+      "Mathematical reliability: approximation theorems, residual–error equivalence, locking-free guarantees, and computable error decompositions strengthen the foundations of neural mechanics.",
+      "History dependence and multiscale transfer: recurrent operators, internal variables, and nonlocal constitutive models address inelastic homogenization and atomistic-to-continuum fracture.",
+      "Geometry- and topology-aware prediction: mesh graphs, regional latent dynamics, and sparse design encodings target complex structural domains.",
+      "Agentic engineering with verification: LLM-based coding and redesign expand automation while highlighting numerical correctness and computational-resource risks.",
+      "Mechanism-sensitive validation: fatigue and damage studies show why equilibrium agreement and aggregate prediction metrics are insufficient for assessing failure behavior."
+    ],
+    "notable_papers": [
+      {
+        "title": "Thermodynamically consistent neural constitutive models for elastoplasticity via eigen-representations",
+        "why_it_matters": "Combines learned yield and evolution laws with spectral representations that enforce isotropy and convexity. Its treatment of non-associative flow and training through an implicit return map addresses important obstacles to deploying neural plasticity models in mechanics solvers."
+      },
+      {
+        "title": "Operator Learning of Microstructure-Dependent Internal-Variable Models for Inelastic Homogenization: Approximation and Complexity",
+        "why_it_matters": "Provides theoretical support for recurrent neural operators with internal variables. For periodic Kelvin–Voigt viscoelasticity, the abstract reports uniform-in-time approximation across admissible loading trajectories and microstructural property fields in two and three dimensions; this guarantee should not be generalized to arbitrary inelastic materials."
+      },
+      {
+        "title": "Constitutive Kolmogorov-Arnold Networks in Finite Element Model Updating: Closed-Form Hyperelastic Strain Energies from Heterogeneous Experiments",
+        "why_it_matters": "Embeds a constitutive Kolmogorov–Arnold network in finite-element model updating using measured kinematic fields and reaction forces. It targets flexible identification from a heterogeneous experiment with interpretable strain-energy expressions, although the truncated abstract limits assessment of the final symbolic models and validation."
+      },
+      {
+        "title": "Variationally correct physics-informed operator learning for nonlinear partial differential equations",
+        "why_it_matters": "Establishes conditions under which a first-order least-squares residual measures solution error in a PDE-appropriate norm near a solution branch. Verification of these conditions for compressible Neo-Hookean hyperelasticity makes the analysis directly relevant to nonlinear solid mechanics."
+      },
+      {
+        "title": "A locking-free enriched linearized neural network for linear elasticity",
+        "why_it_matters": "Addresses volumetric locking through structure-preserving enrichment and divergence-free corrections. The reported error estimates are uniform in the Lamé parameter under stated approximation and mesh-resolution assumptions, providing a meaningful reliability target for neural Galerkin methods."
+      },
+      {
+        "title": "Mesoscale Neural Operators: Learning Nonlinear Constitutive Laws from Molecular Dynamics for Scalable Fracture Predictions",
+        "why_it_matters": "Learns a nonlocal constitutive response from molecular-dynamics loading and displacement data, using the interaction horizon as a bridge to larger continuum simulations. The supplied abstract motivates physical consistency across scales but does not fully specify the construction or its validation."
+      },
+      {
+        "title": "Physics-Informed Fusion-MIONet with IFENN: A Generalized Framework for Coupled Poroelasticity Problems",
+        "why_it_matters": "Uses a staggered workflow that retains FEM for mechanical equilibrium while assigning fluid-flow prediction to a physics-informed multi-input operator network. It illustrates a modular route to accelerating coupled mechanics, though the available abstract does not establish quantitative speedups or coupling stability."
+      },
+      {
+        "title": "Emergent Fatigue Dynamics from Foundational Interatomic Potentials",
+        "why_it_matters": "Shows that agreement on many near-equilibrium properties can coexist with substantially different fatigue behavior. The reported low stacking-fault energy and increased plastic deformation predicted by NequIP highlight the need to validate learned potentials against mechanisms governing driven, rare-event failure."
+      },
+      {
+        "title": "Scientific Coding with Large Language Models: Evidence from Finite Element Analysis",
+        "why_it_matters": "Evaluates 15 models on 17 finite-element tasks involving nonlinear mechanics, history dependence, and structural dynamics. The reported gap between implementation and test-generation performance, together with variable gains from execution-enabled agents, makes it a useful assessment of automation limits."
+      },
+      {
+        "title": "Verifying the Outputs of PDE Solvers: From Finite Elements to Neural Surrogates",
+        "why_it_matters": "Demonstrates independent, certificate-based checking for a specified electrostatic application. Five plausible solver bugs pass grid-convergence studies yet are rejected or refuted by the certificate, illustrating why convergence checks alone cannot guarantee correctness; broader solid-mechanics applicability remains to be established."
+      }
+    ],
+    "field_progress": [
+      "The collection strengthens the connection between neural approximation and numerical analysis: residual-based guarantees, PIML error analysis, and staggered discontinuous Galerkin error decomposition help distinguish training error from discretization and representation errors.",
+      "Constitutive identification increasingly combines expressiveness with physical structure and interpretability. Spectral elastoplastic models, CKAN-based model updating, and sparse hyperelastic networks offer complementary approaches, with different levels of experimental and theoretical support.",
+      "Surrogate architectures better reflect structural organization. Femoral mesh graphs and topology-guided regional dynamics explicitly encode spatial relationships, while recurrent internal-variable models address loading-history dependence.",
+      "AI-assisted design extends beyond response prediction. OAT3D targets high-resolution three-dimensional topology optimization, and LLM-agent work investigates redesign in large CAD parameter spaces; the supplied abstracts do not establish comparative gains.",
+      "Reliability is becoming a broader workflow concern, spanning constitutive admissibility, fatigue mechanisms, generated-code testing, independent output verification, and resource-exhaustion testing. Conventional fracture and solver papers supply relevant benchmarks and infrastructure, but are not themselves evidence of AI progress."
+    ],
+    "open_questions": [
+      "Can thermodynamic, convexity, and stability guarantees be retained for anisotropic materials, finite-strain plasticity, damage, and strongly non-associative behavior without unduly restricting model expressiveness?",
+      "How identifiable are learned strain-energy functions from a single heterogeneous experiment when measurement noise, boundary-condition uncertainty, and limited strain coverage are included?",
+      "Can local residual–error equivalence and computable error decompositions support practical certification near buckling, localization, contact transitions, and fracture, where solution stability may deteriorate?",
+      "How reliably do history-dependent and nonlocal surrogates transfer across microstructures, loading paths, discretizations, and length scales beyond those represented during training?",
+      "Which validation protocols can detect incorrect rare-event mechanisms in learned interatomic potentials before those errors propagate into fatigue-life or fracture predictions?",
+      "Can agentic FEM coding and engineering redesign achieve dependable end-to-end gains when budgets include failed simulations, verification, constraint enforcement, and protection against excessive resource use?"
+    ],
+    "outlook": "The most promising direction is selective integration: use learning for expensive constitutive responses, reusable representations, inverse identification, and design exploration while retaining numerical structures and independent checks that make simulations trustworthy. Near-term evaluations should report accuracy alongside stability, conservation, out-of-distribution behavior, and complete computational cost. Shared benchmarks combining heterogeneous experiments, history-dependent loading, failure-sensitive validation, and verified solver outputs would help determine whether the reported theoretical and architectural advances translate into dependable engineering tools. The supplied papers support this direction, but do not yet establish general-purpose, certified AI simulation of nonlinear solids.",
+    "model": "gpt-6.1-sol",
+    "service_tier": "ultrafast",
+    "generator": "openai"
+  },
+  "markdown_file": "2026-11.md",
+  "generated_at": "2026-12-02T22:09:44"
+}

@@ -1,19 +1,19 @@
 {
-  "key_insight": "Fast surrogate inference does not guarantee cheaper optimization: after physics revisions, retraining requires 3.6 to more than 45 re-optimizations to break even on the tested 0.8-second FEM model.",
-  "engineering_relevance": "For composite cure-cycle optimization, surrogate value depends on how often material or autoclave conditions change, how much reuse follows, and how expensive each FEM solve is.",
+  "key_insight": "Physics-informed surrogate speedups depend on reuse after physics revisions: repair costs can require 3.6 to more than 45 re-optimizations to break even against FEM.",
+  "engineering_relevance": "Composite cure-cycle optimization should budget for surrogate retraining when material parameters, tooling, or autoclave boundary conditions change.",
   "method": [
-    "Train a physics-informed neural operator on 20 FEM solves of a 1D, 38 mm AS4/8552 laminate cure model.",
-    "Test five parameter revisions and one boundary-operator revision, using 10 revised-problem FEM solves per repair.",
-    "Compare repair and optimization wall times in FEM-equivalent solves (FES) and estimate break-even reuse."
+    "Train a PINO using 20 FEM solves for a 1D autoclave-cure model of a 38 mm AS4/8552 laminate.",
+    "Test five parameter revisions and one boundary-operator revision, repairing each with 10 revised-problem FEM solves.",
+    "Compare repair and optimization wall times in FEM-equivalent solves and estimate break-even reuse."
   ],
-  "evidence_signal": "A full FEM optimization cost 31–34 FES versus 117 to more than 1,533 FES per repair; 22 of 24 revision–strategy pairs succeeded in every seed or none.",
-  "watch_item": "Results come from a fast 1D FEM model; break-even reuse depends strongly on solve cost, and revision magnitude did not reliably predict repair cost.",
+  "evidence_signal": "Across 24 revision-strategy pairs, repair cost 117 to more than 1,533 FEM-equivalent solves versus 31–34 for one FEM optimization; 22 pairs succeeded in every seed or none.",
+  "watch_item": "Results come from a 1D model with a 0.8-second FEM solve; break-even reuse depends strongly on FEM cost, and repair cost is not ordered by revision magnitude.",
   "hashtags": [
-    "#PhysicsInformedLearning",
+    "#PhysicsInformedAI",
     "#NeuralOperators",
     "#CompositeManufacturing",
-    "#CureCycleOptimization",
-    "#FEMSurrogates"
+    "#FiniteElementMethod",
+    "#SurrogateModeling"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "What Parameter and Boundary-Operator Revisions Cost a Physics-Informed Surrogate: Break-Even Reuse in Composite Cure-Cycle Optimization",
   "paper_date": "2026-12-02",
   "paper_category": "FEM Surrogates",
-  "generated_at": "2026-12-06T17:34:50",
+  "generated_at": "2026-12-07T22:19:50",
   "generator": "openai"
 }

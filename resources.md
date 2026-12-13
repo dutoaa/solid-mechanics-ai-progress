@@ -1,6 +1,6 @@
 # AI Solid Mechanics Progress Public Resources
 
-Generated: 2026-12-12
+Generated: 2026-12-13
 Public site: https://dutoaa.github.io/solid-mechanics-ai-progress/
 
 ## 1. Graph-Based Deep Learning for Compressive Behavior of 3D-Printed Concrete Columns across Layers

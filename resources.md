@@ -1,17 +1,129 @@
 # AI Solid Mechanics Progress Public Resources
 
-Generated: 2026-12-14
+Generated: 2026-12-15
 Public site: https://dutoaa.github.io/solid-mechanics-ai-progress/
 
-## 1. Graph-Based Deep Learning for Compressive Behavior of 3D-Printed Concrete Columns across Layers
+## 1. A magneto-elastoplastic constitutive framework for ferromagnetic materials: Coupled evolution of dislocations and magnetic domains
 
-- Date: 2026-12-07
+- Date: 2026-12-12
+- Category: Constitutive Modeling
+- arXiv: https://arxiv.org/abs/2612.20073v1
+- PDF: https://arxiv.org/pdf/2612.20073v1
+- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-12-arxiv-a_magneto_elastoplastic_constitutive_framework_for_ferromagnetic_materials_coupled_evoluti_infographic.json
+
+## 2. ForgeNet: A Deep Learning-Based Surrogate Model for Cold Forging Simulation With Adaptive Remeshing
+
+- Date: 2026-12-11
 - Category: FEM Surrogates
-- arXiv: https://arxiv.org/abs/2612.11428v1
-- PDF: https://arxiv.org/pdf/2612.11428v1
-- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-07-arxiv-graph_based_deep_learning_for_compressive_behavior_of_3d_printed_concrete_columns_across_l_infographic.json
+- arXiv: https://arxiv.org/abs/2612.19214v1
+- PDF: https://arxiv.org/pdf/2612.19214v1
+- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-11-arxiv-forgenet_a_deep_learning_based_surrogate_model_for_cold_forging_simulation_with_adaptive_r_infographic.json
 
-## 2. Geomechanical Behavior of Low-Modulus Epoxy Mortar for Wellbore Sealing: Extreme Plastic Flow and Constitutive Modeling
+## 3. Management-Driven AI Agent Teams for Accelerating Computational Engineering Research
+
+- Date: 2026-12-11
+- Category: FEM Surrogates
+- arXiv: https://arxiv.org/abs/2612.18238v1
+- PDF: https://arxiv.org/pdf/2612.18238v1
+- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-11-arxiv-management_driven_ai_agent_teams_for_accelerating_computational_engineering_research_infographic.json
+
+## 4. CrashDefNet: Autoregressive Crash Prediction on Finite Element Meshes with Contact and Material State in the Loop
+
+- Date: 2026-12-11
+- Category: FEM Surrogates
+- arXiv: https://arxiv.org/abs/2612.18233v1
+- PDF: https://arxiv.org/pdf/2612.18233v1
+- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-11-arxiv-crashdefnet_autoregressive_crash_prediction_on_finite_element_meshes_with_contact_and_mate_infographic.json
+
+## 5. Critical phase-field fracture dynamics learnt by fine-tuning vision transformers with crack driving forces
+
+- Date: 2026-12-11
+- Category: Fracture and Damage
+- arXiv: https://arxiv.org/abs/2612.17808v1
+- PDF: https://arxiv.org/pdf/2612.17808v1
+- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-11-arxiv-critical_phase_field_fracture_dynamics_learnt_by_fine_tuning_vision_transformers_with_crac_infographic.json
+
+## 6. Differential Seismogenic Models of Moderate-to-Strong Earthquakes in the Southwestern South China Block: Evidence from Deep Electrical Structure Imaging of Three Typical Earthquakes in Guangxi
+
+- Date: 2026-12-13
+- Category: Fracture and Damage
+- arXiv: https://arxiv.org/abs/2612.20792v1
+- PDF: https://arxiv.org/pdf/2612.20792v1
+- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-13-arxiv-differential_seismogenic_models_of_moderate_to_strong_earthquakes_in_the_southwestern_sout_infographic.json
+
+## 7. Learning Local Solution Maps for Nonlinear Finite Element Static Condensation
+
+- Date: 2026-12-14
+- Category: FEM Surrogates
+- arXiv: https://arxiv.org/abs/2612.21304v1
+- PDF: https://arxiv.org/pdf/2612.21304v1
+- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-14-arxiv-learning_local_solution_maps_for_nonlinear_finite_element_static_condensation_infographic.json
+
+## 8. A Numerical-oriented Approximation for Integrated Solid Mechanics in Solid State Battery Modeling
+
+- Date: 2026-12-11
+- Category: Topology Optimization
+- arXiv: https://arxiv.org/abs/2612.19339v1
+- PDF: https://arxiv.org/pdf/2612.19339v1
+- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-11-arxiv-a_numerical_oriented_approximation_for_integrated_solid_mechanics_in_solid_state_battery_m_infographic.json
+
+## 9. Adaptive Manifold Localized Orthogonal Decomposition for Multiscale Problems in Finite-Strain Hyperelasticity without Scale Separation
+
+- Date: 2026-12-11
+- Category: Constitutive Modeling
+- arXiv: https://arxiv.org/abs/2612.18181v1
+- PDF: https://arxiv.org/pdf/2612.18181v1
+- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-11-arxiv-adaptive_manifold_localized_orthogonal_decomposition_for_multiscale_problems_in_finite_str_infographic.json
+
+## 10. A Conservative Flux Optimization Virtual Element Method for Darcy Flow in Fractured Porous Media
+
+- Date: 2026-12-12
+- Category: Fracture and Damage
+- arXiv: https://arxiv.org/abs/2612.19672v1
+- PDF: https://arxiv.org/pdf/2612.19672v1
+- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-12-arxiv-a_conservative_flux_optimization_virtual_element_method_for_darcy_flow_in_fractured_porous_infographic.json
+
+## 11. Fully Physics-Informed Neural Operator Learning for Inverse Helmholtz Scattering with Geometry Encoding
+
+- Date: 2026-12-11
+- Category: FEM Surrogates
+- arXiv: https://arxiv.org/abs/2612.18853v1
+- PDF: https://arxiv.org/pdf/2612.18853v1
+- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-11-arxiv-fully_physics_informed_neural_operator_learning_for_inverse_helmholtz_scattering_with_geom_infographic.json
+
+## 12. Solving inverse problems in solid mechanics using isogeometric and immersed discretizations by optimizing a discrete loss
+
+- Date: 2026-12-11
+- Category: Constitutive Modeling
+- arXiv: https://arxiv.org/abs/2612.18800v1
+- PDF: https://arxiv.org/pdf/2612.18800v1
+- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-11-arxiv-solving_inverse_problems_in_solid_mechanics_using_isogeometric_and_immersed_discretization_infographic.json
+
+## 13. A physics-informed neural network solver for isentropic Navier-Stokes flows
+
+- Date: 2026-12-10
+- Category: FEM Surrogates
+- arXiv: https://arxiv.org/abs/2612.17511v1
+- PDF: https://arxiv.org/pdf/2612.17511v1
+- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-10-arxiv-a_physics_informed_neural_network_solver_for_isentropic_navier_stokes_flows_infographic.json
+
+## 14. What Makes a Good Activation Function for Continual Learning?
+
+- Date: 2026-12-13
+- Category: Constitutive Modeling
+- arXiv: https://arxiv.org/abs/2612.20868v1
+- PDF: https://arxiv.org/pdf/2612.20868v1
+- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-13-arxiv-what_makes_a_good_activation_function_for_continual_learning_infographic.json
+
+## 15. Embedding structures in continua: nonlinear models and finite element discretizations
+
+- Date: 2026-12-11
+- Category: FEM Surrogates
+- arXiv: https://arxiv.org/abs/2612.18267v1
+- PDF: https://arxiv.org/pdf/2612.18267v1
+- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-11-arxiv-embedding_structures_in_continua_nonlinear_models_and_finite_element_discretizations_infographic.json
+
+## 16. Geomechanical Behavior of Low-Modulus Epoxy Mortar for Wellbore Sealing: Extreme Plastic Flow and Constitutive Modeling
 
 - Date: 2026-12-10
 - Category: Constitutive Modeling
@@ -19,7 +131,7 @@ Public site: https://dutoaa.github.io/solid-mechanics-ai-progress/
 - PDF: https://arxiv.org/pdf/2612.17130v1
 - Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-10-arxiv-geomechanical_behavior_of_low_modulus_epoxy_mortar_for_wellbore_sealing_extreme_plastic_fl_infographic.json
 
-## 3. Plasticity in heat affected zones of additively manufactured metallic glasses
+## 17. Plasticity in heat affected zones of additively manufactured metallic glasses
 
 - Date: 2026-12-10
 - Category: Constitutive Modeling
@@ -27,138 +139,26 @@ Public site: https://dutoaa.github.io/solid-mechanics-ai-progress/
 - PDF: https://arxiv.org/pdf/2612.17012v1
 - Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-10-arxiv-plasticity_in_heat_affected_zones_of_additively_manufactured_metallic_glasses_infographic.json
 
-## 4. Contributions to Numerical Treatment of Thermodynamic Admissibility in Data-Driven Computational Mechanics
+## 18. Finding self-consistent solutions by physics-informed neural network
 
-- Date: 2026-12-07
-- Category: Constitutive Modeling
-- arXiv: https://arxiv.org/abs/2612.11538v1
-- PDF: https://arxiv.org/pdf/2612.11538v1
-- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-07-arxiv-contributions_to_numerical_treatment_of_thermodynamic_admissibility_in_data_driven_computa_infographic.json
+- Date: 2026-12-12
+- Category: Physics-Informed ML
+- arXiv: https://arxiv.org/abs/2612.19933v1
+- PDF: https://arxiv.org/pdf/2612.19933v1
+- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-12-arxiv-finding_self_consistent_solutions_by_physics_informed_neural_network_infographic.json
 
-## 5. Stress Field Reconstruction and Optimal Sensor Placement for Sparse EDXRD Measurements
+## 19. Collocation with singular-weight moving least squares for boundary value problems: parity, stability and resonances
 
-- Date: 2026-12-10
-- Category: AI Solid Mechanics
-- arXiv: https://arxiv.org/abs/2612.16190v1
-- PDF: https://arxiv.org/pdf/2612.16190v1
-- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-10-arxiv-stress_field_reconstruction_and_optimal_sensor_placement_for_sparse_edxrd_measurements_infographic.json
-
-## 6. How much of a simulated obstacle strength is the simulation? Setup bias in molecular dynamics of dislocation defect interactions in tungsten
-
-- Date: 2026-12-09
-- Category: Constitutive Modeling
-- arXiv: https://arxiv.org/abs/2612.15024v1
-- PDF: https://arxiv.org/pdf/2612.15024v1
-- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-09-arxiv-how_much_of_a_simulated_obstacle_strength_is_the_simulation_setup_bias_in_molecular_dynami_infographic.json
-
-## 7. Angular-momentum balance as a nonlinear constraint in data-driven finite elasticity
-
-- Date: 2026-12-08
-- Category: Constitutive Modeling
-- arXiv: https://arxiv.org/abs/2612.13020v1
-- PDF: https://arxiv.org/pdf/2612.13020v1
-- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-08-arxiv-angular_momentum_balance_as_a_nonlinear_constraint_in_data_driven_finite_elasticity_infographic.json
-
-## 8. Dissecting In-Context Continual Learning Under Passive and Active Non-Stationarity
-
-- Date: 2026-12-10
-- Category: Constitutive Modeling
-- arXiv: https://arxiv.org/abs/2612.16519v1
-- PDF: https://arxiv.org/pdf/2612.16519v1
-- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-10-arxiv-dissecting_in_context_continual_learning_under_passive_and_active_non_stationarity_infographic.json
-
-## 9. Reduced order modeling of parameterized problems with discontinuities via spline-based learning
-
-- Date: 2026-12-10
-- Category: Constitutive Modeling
-- arXiv: https://arxiv.org/abs/2612.17053v1
-- PDF: https://arxiv.org/pdf/2612.17053v1
-- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-10-arxiv-reduced_order_modeling_of_parameterized_problems_with_discontinuities_via_spline_based_lea_infographic.json
-
-## 10. Multifunctional Synaptic Learning and Neuromorphic Computing Using Sol-Gel-Derived VO$_2$-Based Memristive Devices
-
-- Date: 2026-12-10
-- Category: Constitutive Modeling
-- arXiv: https://arxiv.org/abs/2612.16514v1
-- PDF: https://arxiv.org/pdf/2612.16514v1
-- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-10-arxiv-multifunctional_synaptic_learning_and_neuromorphic_computing_using_sol_gel_derived_vo_2_ba_infographic.json
-
-## 11. Modeling the salient physics of seismic site response: limits of current idealizations and an alternative prediction paradigm
-
-- Date: 2026-12-09
-- Category: Constitutive Modeling
-- arXiv: https://arxiv.org/abs/2612.15888v1
-- PDF: https://arxiv.org/pdf/2612.15888v1
-- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-09-arxiv-modeling_the_salient_physics_of_seismic_site_response_limits_of_current_idealizations_and_infographic.json
-
-## 12. Geometric Surface Finite Elements
-
-- Date: 2026-12-09
+- Date: 2026-12-14
 - Category: FEM Surrogates
-- arXiv: https://arxiv.org/abs/2612.15052v1
-- PDF: https://arxiv.org/pdf/2612.15052v1
-- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-09-arxiv-geometric_surface_finite_elements_infographic.json
+- arXiv: https://arxiv.org/abs/2612.21274v1
+- PDF: https://arxiv.org/pdf/2612.21274v1
+- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-14-arxiv-collocation_with_singular_weight_moving_least_squares_for_boundary_value_problems_parity_s_infographic.json
 
-## 13. A dual elastic network model of stress transmission in disordered fiber-matrix composites
+## 20. Do Linear Layers Really Remember? Disentangling Recurrent Memory from Softmax Free-Riding in Hybrid LLMs
 
-- Date: 2026-12-10
-- Category: Composites and Metamaterials
-- arXiv: https://arxiv.org/abs/2612.16232v1
-- PDF: https://arxiv.org/pdf/2612.16232v1
-- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-10-arxiv-a_dual_elastic_network_model_of_stress_transmission_in_disordered_fiber_matrix_composites_infographic.json
-
-## 14. Explicit criteria for non-expressivity in invariant-based polyconvex hyperelasticity
-
-- Date: 2026-12-09
+- Date: 2026-12-13
 - Category: Constitutive Modeling
-- arXiv: https://arxiv.org/abs/2612.14419v1
-- PDF: https://arxiv.org/pdf/2612.14419v1
-- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-09-arxiv-explicit_criteria_for_non_expressivity_in_invariant_based_polyconvex_hyperelasticity_infographic.json
-
-## 15. Variance-Restored Associative Right-Whitening for Continual Low-Rank Adaptation of Large Language Models
-
-- Date: 2026-12-08
-- Category: Constitutive Modeling
-- arXiv: https://arxiv.org/abs/2612.12461v1
-- PDF: https://arxiv.org/pdf/2612.12461v1
-- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-08-arxiv-variance_restored_associative_right_whitening_for_continual_low_rank_adaptation_of_large_l_infographic.json
-
-## 16. A Learning-Automated finite element method for electrical interface problems with an unknown flux jump
-
-- Date: 2026-12-08
-- Category: FEM Surrogates
-- arXiv: https://arxiv.org/abs/2612.13393v1
-- PDF: https://arxiv.org/pdf/2612.13393v1
-- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-08-arxiv-a_learning_automated_finite_element_method_for_electrical_interface_problems_with_an_unkno_infographic.json
-
-## 17. The Nodal Energy Conserving Sampling and Weighting: A minimally intrusive hyper-reduction technique for the acceleration of nonlinear solvers
-
-- Date: 2026-12-07
-- Category: FEM Surrogates
-- arXiv: https://arxiv.org/abs/2612.12208v1
-- PDF: https://arxiv.org/pdf/2612.12208v1
-- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-07-arxiv-the_nodal_energy_conserving_sampling_and_weighting_a_minimally_intrusive_hyper_reduction_t_infographic.json
-
-## 18. TrussOrbit: Edge-Orbit Sequence Modeling for Truss Metamaterial Inverse Design
-
-- Date: 2026-12-10
-- Category: Composites and Metamaterials
-- arXiv: https://arxiv.org/abs/2612.16335v1
-- PDF: https://arxiv.org/pdf/2612.16335v1
-- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-10-arxiv-trussorbit_edge_orbit_sequence_modeling_for_truss_metamaterial_inverse_design_infographic.json
-
-## 19. Inverse modeling of thermal expansion coefficients in heterogeneous biological tissue, with application to porcine liver
-
-- Date: 2026-12-08
-- Category: Constitutive Modeling
-- arXiv: https://arxiv.org/abs/2612.14062v1
-- PDF: https://arxiv.org/pdf/2612.14062v1
-- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-08-arxiv-inverse_modeling_of_thermal_expansion_coefficients_in_heterogeneous_biological_tissue_with_infographic.json
-
-## 20. A compressible hyper-Hooke extension of the Carroll energy: retention of the near-perfect Treloar fit and physically realistic extrapolation to extremely large stretches
-
-- Date: 2026-12-08
-- Category: Constitutive Modeling
-- arXiv: https://arxiv.org/abs/2612.13813v1
-- PDF: https://arxiv.org/pdf/2612.13813v1
-- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-08-arxiv-a_compressible_hyper_hooke_extension_of_the_carroll_energy_retention_of_the_near_perfect_t_infographic.json
+- arXiv: https://arxiv.org/abs/2612.20573v1
+- PDF: https://arxiv.org/pdf/2612.20573v1
+- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-13-arxiv-do_linear_layers_really_remember_disentangling_recurrent_memory_from_softmax_free_riding_i_infographic.json

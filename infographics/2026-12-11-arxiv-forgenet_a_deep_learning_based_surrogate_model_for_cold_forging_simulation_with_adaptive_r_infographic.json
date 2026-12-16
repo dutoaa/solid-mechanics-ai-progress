@@ -1,13 +1,13 @@
 {
-  "key_insight": "ForgeNet maps adaptively remeshed FEM simulations onto a fixed grid to learn boundary and stress evolution separately, but stable isolated predictions become unstable when coupled.",
-  "engineering_relevance": "The framework offers a route toward cold-forging simulation surrogates despite changing FEM meshes, although reliable joint rollouts remain unresolved.",
+  "key_insight": "ForgeNet maps adaptively remeshed FEM outputs onto a fixed grid, enabling stable isolated predictions of metal boundaries and stress, but not stable coupled rollouts.",
+  "engineering_relevance": "The framework targets surrogate modeling of cold forging with large plastic deformation and evolving contact, while exposing coupled rollout stability as a barrier to deployment.",
   "method": [
     "Project each FEM timestep onto a fixed 512 × 512 Eulerian grid using Delaunay triangulation, adaptive alpha-shape filtering, and exact barycentric interpolation.",
-    "Train independent Transolver-based models to predict the binary metal/air mask and equivalent von Mises stress.",
+    "Train independent Transolver-based models for the binary metal/air mask and equivalent von Mises stress.",
     "Evaluate isolated autoregressive rollouts and a fully coupled cascade."
   ],
-  "evidence_signal": "On ANSYS-generated cold-forging trajectories, isolated rollouts achieved mask IoU above 0.99 across 2,000 timesteps and stress MAE drift below 2% of peak observed stress, with R² = 0.924.",
-  "watch_item": "The coupled cascade degrades early, so isolated-model stability does not establish reliable end-to-end surrogate performance.",
+  "evidence_signal": "On ANSYS-generated trajectories, isolated rollouts maintained mask IoU above 0.99 across 2,000 timesteps and stress MAE drift below 2% of peak observed stress, with stress R² of 0.924.",
+  "watch_item": "The fully coupled autoregressive cascade degrades in early timesteps despite stable isolated models.",
   "hashtags": [
     "#AISolidMechanics",
     "#ColdForging",
@@ -21,6 +21,6 @@
   "paper_title": "ForgeNet: A Deep Learning-Based Surrogate Model for Cold Forging Simulation With Adaptive Remeshing",
   "paper_date": "2026-12-11",
   "paper_category": "FEM Surrogates",
-  "generated_at": "2026-12-15T05:56:37",
+  "generated_at": "2026-12-16T04:00:26",
   "generator": "openai"
 }

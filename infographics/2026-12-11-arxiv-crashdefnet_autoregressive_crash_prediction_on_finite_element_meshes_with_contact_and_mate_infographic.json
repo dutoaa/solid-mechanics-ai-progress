@@ -1,19 +1,19 @@
 {
-  "key_insight": "CrashDefNet achieves non-diverging 50-step crash rollouts by updating contact from predicted geometry and feeding predicted material state back into the model.",
-  "engineering_relevance": "The surrogate predicts a 100 ms bumper–pole impact in about 8 s per run, supporting rapid crash-response exploration on finite element meshes.",
+  "key_insight": "CrashDefNet maintains non-divergent 50-step crash rollouts by updating contact from predicted geometry and feeding predicted material state back into the model.",
+  "engineering_relevance": "The surrogate predicts a 100 ms bumper–pole impact in about 8 s per run while retaining mesh-level deformation, contact and material-state evolution.",
   "method": [
-    "Use a 0.51 M-parameter MeshGraphNet-Transformer with a rigid-body vehicle representation.",
-    "Rebuild shell-node contact edges each step; include pole distance, stress, plastic strain, thickness and yield stress.",
-    "Train on single steps with input noise, scheduled sampling, and edge-stretch and vehicle-velocity losses."
+    "Use a 0.51 M-parameter MeshGraphNet-Transformer with geometry-dependent contact edges and analytic pole distance.",
+    "Feed back membrane and bending stress plus plastic strain; encode thickness, yield stress and rigid-vehicle motion.",
+    "Train single-step predictions with input noise, scheduled sampling, and edge-stretch and vehicle-velocity losses."
   ],
-  "evidence_signal": "On a 135-run OpenRadioss bumper–pole design, all 14 test rollouts remained non-diverging over 50 steps, and all 9 simulated springback cases reproduced springback.",
-  "watch_item": "Results cover one bumper–pole design; generalization to other crash geometries, materials and contact configurations remains unestablished.",
+  "evidence_signal": "On a 135-run OpenRadioss bumper-impact dataset, all 14 test rollouts remained non-divergent over 50 steps, and rebound was reproduced in all 9 test cases exhibiting it.",
+  "watch_item": "Evidence is limited to one bumper–pole design study; scaling tests used graphs built from state copies, not independently validated larger crash models.",
   "hashtags": [
     "#AISolidMechanics",
     "#CrashSimulation",
     "#FiniteElementAnalysis",
     "#GraphNeuralNetworks",
-    "#SurrogateModeling"
+    "#AutoregressiveSurrogates"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "CrashDefNet: Autoregressive Crash Prediction on Finite Element Meshes with Contact and Material State in the Loop",
   "paper_date": "2026-12-11",
   "paper_category": "FEM Surrogates",
-  "generated_at": "2026-12-15T05:56:41",
+  "generated_at": "2026-12-16T04:00:39",
   "generator": "openai"
 }

@@ -1,19 +1,19 @@
 {
-  "key_insight": "MixedMG accelerates mixed FEM with frictional contact using a GPU multigrid preconditioner whose rotation-updated interpolation preserves infinitesimal rigid motions in the deformed configuration.",
-  "engineering_relevance": "It enables faster large-mesh solid simulations with stiffness contrasts, self-contact, and localized plasticity while retaining the full FEM discretization.",
+  "key_insight": "MixedMG accelerates mixed FEM with frictional contact using a GPU multigrid preconditioner whose interpolation adapts to deformation while preserving infinitesimal rigid motions.",
+  "engineering_relevance": "The method enables faster large-mesh simulations with stiff materials, compliant joints, frictional self-contact, and localized plasticity without replacing the full FEM discretization.",
   "method": [
-    "Locally eliminate stretch variables and Lagrange multipliers at each Newton step to form a displacement system.",
+    "Locally eliminate stretch variables and Lagrange multipliers at each Newton iteration, then precondition the displacement system with multigrid.",
     "Reuse element rotations to update interpolation on fixed coarse vertices and coarsen elastic, contact, and friction terms.",
-    "Augment the preconditioner with stiff-region rigid modes to capture relative motion across compliant joints."
+    "Augment the preconditioner with rigid modes of individual stiff regions to handle material heterogeneity."
   ],
-  "evidence_signal": "The abstract reports nearly mesh-independent PCG iteration counts, robust convergence across material stiffnesses, and substantial speedups over a sparse direct solver even including initialization.",
-  "watch_item": "Implementing rotation-aware interpolation and stiff-region mode augmentation adds complexity; the abstract provides no numerical speedups or hardware details.",
+  "evidence_signal": "The abstract reports nearly mesh-independent PCG iteration counts, robustness across material stiffnesses, and substantial speedups over a sparse direct solver even when initialization is included, but provides no numerical figures.",
+  "watch_item": "Performance depends on implementing deformation-aware interpolation and stiff-region mode augmentation efficiently on the GPU.",
   "hashtags": [
-    "#ComputationalMechanics",
     "#FiniteElementMethod",
     "#GPUSimulation",
     "#Multigrid",
-    "#FrictionalContact"
+    "#FrictionalContact",
+    "#SolidMechanics"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "GPU Multigrid Preconditioning for Mixed Variational FEM with Frictional Contact",
   "paper_date": "2026-12-15",
   "paper_category": "FEM Surrogates",
-  "generated_at": "2026-12-18T15:30:55",
+  "generated_at": "2026-12-19T14:49:38",
   "generator": "openai"
 }

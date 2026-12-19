@@ -1,19 +1,19 @@
 {
-  "key_insight": "gncSolids4Foam combines GPU-native solid mechanics and incompressible fluid–structure interaction with reported bitwise parity to upstream solids4foam and faster benchmark execution.",
-  "engineering_relevance": "The suite supports nonlinear materials, large deformation, contact, and coupled fluid–structure simulations without runtime linkage to OpenFOAM or external solver libraries.",
+  "key_insight": "gncSolids4Foam delivers dependency-free, GPU-native finite volume solid mechanics and incompressible FSI, with reported bitwise parity to upstream solids4foam and faster execution.",
+  "engineering_relevance": "The suite supports nonlinear materials, contact, and coupled fluid–structure simulations on a single GPU with modest reported VRAM requirements.",
   "method": [
-    "Hand-written CUDA implementation spanning seven stages and 217 kernels.",
-    "Bitwise checks against upstream solids4foam, mutation testing, and analytical verification.",
-    "GPU-native AMG acceleration and non-conformal AMI coupling for partitioned FSI."
+    "Hand-written CUDA across seven development stages, with no runtime linkage to OpenFOAM or external solver libraries.",
+    "Reference verification using 0-ULP comparisons, instruction-diff checks, and automated mutation gates.",
+    "Analytical and physical benchmarks spanning elasticity, plasticity, large deformation, contact, and partitioned FSI."
   ],
-  "evidence_signal": "Across 303 one-million-cell benchmarks, all 231 GPU runs passed; a single NVIDIA L40 delivered 1.33×–3.00× speedup over 100 AMD EPYC cores, while verification covered ten analytical and physical test families.",
-  "watch_item": "Distributed multi-GPU AMG still exhibits substantial kernel-launch and host–device transfer bottlenecks, limiting scaling expectations.",
+  "evidence_signal": "Across 303 idle-isolated, million-cell benchmarks, all 231 GPU runs passed; one NVIDIA L40 achieved reported speedups of 1.33–3.00× over 100 CPU cores while using 2.27–3.71 GiB VRAM.",
+  "watch_item": "Distributed multi-GPU AMG retains launch and transfer bottlenecks; fast-mode numerical agreement is tolerance-based rather than bitwise.",
   "hashtags": [
-    "#ComputationalMechanics",
+    "#ComputationalSolidMechanics",
     "#GPUComputing",
-    "#FiniteVolume",
+    "#FiniteVolumeMethod",
     "#FluidStructureInteraction",
-    "#SolverVerification"
+    "#ConstitutiveModeling"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "gncSolids4Foam: A Zero-Dependency, Bitwise-Verified GPU-Native Finite Volume Solid Mechanics and Incompressible FSI Suite",
   "paper_date": "2026-12-16",
   "paper_category": "Constitutive Modeling",
-  "generated_at": "2026-12-17T15:31:06",
+  "generated_at": "2026-12-19T14:49:46",
   "generator": "openai"
 }

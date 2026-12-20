@@ -1,6 +1,6 @@
 # AI Solid Mechanics Progress Public Resources
 
-Generated: 2026-12-19
+Generated: 2026-12-20
 Public site: https://dutoaa.github.io/solid-mechanics-ai-progress/
 
 ## 1. Discovering internal states for multi-scale constitutive modelling of granular materials
@@ -11,15 +11,7 @@ Public site: https://dutoaa.github.io/solid-mechanics-ai-progress/
 - PDF: https://arxiv.org/pdf/2612.28812v1
 - Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-17-arxiv-discovering_internal_states_for_multi_scale_constitutive_modelling_of_granular_materials_infographic.json
 
-## 2. A boundary-based Green-Lagrange strain measure for geometrically nonlinear hybrid virtual elements on polygonal meshes
-
-- Date: 2026-12-16
-- Category: FEM Surrogates
-- arXiv: https://arxiv.org/abs/2612.26714v1
-- PDF: https://arxiv.org/pdf/2612.26714v1
-- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-16-arxiv-a_boundary_based_green_lagrange_strain_measure_for_geometrically_nonlinear_hybrid_virtual_infographic.json
-
-## 3. Resolving Grain-Boundary Migration Kinetics in Nanocrystalline Metals through Machine Learning
+## 2. Resolving Grain-Boundary Migration Kinetics in Nanocrystalline Metals through Machine Learning
 
 - Date: 2026-12-16
 - Category: Constitutive Modeling
@@ -27,13 +19,21 @@ Public site: https://dutoaa.github.io/solid-mechanics-ai-progress/
 - PDF: https://arxiv.org/pdf/2612.26868v1
 - Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-16-arxiv-resolving_grain_boundary_migration_kinetics_in_nanocrystalline_metals_through_machine_lear_infographic.json
 
-## 4. Generative Diffusion Surrogate for Atomistic Cyclic Fracture at SiC-SiC Bonded Interfaces
+## 3. Generative Diffusion Surrogate for Atomistic Cyclic Fracture at SiC-SiC Bonded Interfaces
 
 - Date: 2026-12-16
 - Category: Fracture and Damage
 - arXiv: https://arxiv.org/abs/2612.27316v1
 - PDF: https://arxiv.org/pdf/2612.27316v1
 - Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-16-arxiv-generative_diffusion_surrogate_for_atomistic_cyclic_fracture_at_sic_sic_bonded_interfaces_infographic.json
+
+## 4. A boundary-based Green-Lagrange strain measure for geometrically nonlinear hybrid virtual elements on polygonal meshes
+
+- Date: 2026-12-16
+- Category: FEM Surrogates
+- arXiv: https://arxiv.org/abs/2612.26714v1
+- PDF: https://arxiv.org/pdf/2612.26714v1
+- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-16-arxiv-a_boundary_based_green_lagrange_strain_measure_for_geometrically_nonlinear_hybrid_virtual_infographic.json
 
 ## 5. Estimation of the Stress Concentration Factor and Stress Gradient around Weld Beads Using Machine Learning
 
@@ -139,15 +139,7 @@ Public site: https://dutoaa.github.io/solid-mechanics-ai-progress/
 - PDF: https://arxiv.org/pdf/2612.24716v1
 - Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-15-arxiv-energy_neutral_stabilization_of_deformation_transport_for_viscoelastic_flow_infographic.json
 
-## 18. A magneto-elastoplastic constitutive framework for ferromagnetic materials: Coupled evolution of dislocations and magnetic domains
-
-- Date: 2026-12-12
-- Category: Constitutive Modeling
-- arXiv: https://arxiv.org/abs/2612.20073v1
-- PDF: https://arxiv.org/pdf/2612.20073v1
-- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-12-arxiv-a_magneto_elastoplastic_constitutive_framework_for_ferromagnetic_materials_coupled_evoluti_infographic.json
-
-## 19. Polyconvex quantum constitutive networks: Physics-constrained learning of hyperelastic material behaviour
+## 18. Polyconvex quantum constitutive networks: Physics-constrained learning of hyperelastic material behaviour
 
 - Date: 2026-12-14
 - Category: Constitutive Modeling
@@ -155,10 +147,18 @@ Public site: https://dutoaa.github.io/solid-mechanics-ai-progress/
 - PDF: https://arxiv.org/pdf/2612.22582v1
 - Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-14-arxiv-polyconvex_quantum_constitutive_networks_physics_constrained_learning_of_hyperelastic_mate_infographic.json
 
-## 20. Micromorphic Theory for Wave Propagation in One-Dimensional Chiral Beams Incorporating Higher-Order Inertial Terms
+## 19. Micromorphic Theory for Wave Propagation in One-Dimensional Chiral Beams Incorporating Higher-Order Inertial Terms
 
 - Date: 2026-12-17
 - Category: Composites and Metamaterials
 - arXiv: https://arxiv.org/abs/2612.29094v1
 - PDF: https://arxiv.org/pdf/2612.29094v1
 - Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-17-arxiv-micromorphic_theory_for_wave_propagation_in_one_dimensional_chiral_beams_incorporating_hig_infographic.json
+
+## 20. Higher-order isogeometric phase-field modeling of brittle fatigue fracture: a spatial acceleration complementary to cycle jumping
+
+- Date: 2026-12-16
+- Category: Fracture and Damage
+- arXiv: https://arxiv.org/abs/2612.27003v1
+- PDF: https://arxiv.org/pdf/2612.27003v1
+- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-16-arxiv-higher_order_isogeometric_phase_field_modeling_of_brittle_fatigue_fracture_a_spatial_accel_infographic.json

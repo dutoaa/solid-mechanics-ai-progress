@@ -1,13 +1,13 @@
 {
-  "key_insight": "MixedMG accelerates mixed finite element solves with a GPU multigrid preconditioner whose deformation-aware interpolation preserves infinitesimal rigid motions.",
-  "engineering_relevance": "It enables faster large-mesh simulations with frictional contact and strong stiffness contrasts while retaining the full finite element discretization.",
+  "key_insight": "MixedMG accelerates mixed FEM with frictional contact using a GPU multigrid preconditioner whose rotation-updated interpolation preserves infinitesimal rigid motions during deformation.",
+  "engineering_relevance": "It enables faster large-mesh simulations of heterogeneous solids and frictional contact while retaining the full finite element discretization.",
   "method": [
-    "Locally eliminate stretch variables and Lagrange multipliers at each Newton step.",
+    "Locally eliminate stretch variables and Lagrange multipliers at each Newton iteration.",
     "Reuse element rotations to update interpolation on fixed coarse vertices and coarsen elastic, contact, and friction terms.",
-    "Augment the preconditioner with stiff-region rigid modes to capture motion across compliant joints."
+    "Augment the preconditioner with stiff-region rigid modes to capture relative motion across compliant joints."
   ],
-  "evidence_signal": "The abstract reports nearly mesh-independent PCG iteration counts, robust convergence across material stiffnesses, and substantial speedups over a sparse direct solver even including initialization.",
-  "watch_item": "Performance depends on GPU implementation and hierarchy updates; the abstract provides no numerical speedups or hardware details.",
+  "evidence_signal": "Experiments report nearly mesh-independent PCG iterations, robust convergence across material stiffnesses, and substantial speedups over a sparse direct solver, including initialization costs.",
+  "watch_item": "The abstract provides no numerical speedups or GPU memory requirements, leaving deployment-scale performance to be checked in the full paper.",
   "hashtags": [
     "#ComputationalMechanics",
     "#FiniteElementMethod",
@@ -21,6 +21,6 @@
   "paper_title": "GPU Multigrid Preconditioning for Mixed Variational FEM with Frictional Contact",
   "paper_date": "2026-12-15",
   "paper_category": "FEM Surrogates",
-  "generated_at": "2026-12-20T14:59:35",
+  "generated_at": "2026-12-21T18:27:05",
   "generator": "openai"
 }

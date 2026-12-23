@@ -1,13 +1,13 @@
 {
-  "key_insight": "The hPLMM preconditioner accelerates porous-material simulations, but its coarse space needs load-step updates for hyperelasticity while remaining effective from zero load for elastoplasticity.",
-  "engineering_relevance": "Faster linear solves can reduce the computational cost of predicting large deformations and plastic yielding in porous rocks, bone, and similar materials.",
+  "key_insight": "The hPLMM two-level preconditioner accelerates porous-material simulations, but its coarse space needs load-step rebuilding for hyperelasticity while zero-load reuse can remain effective for elastoplasticity.",
+  "engineering_relevance": "Faster linear solves can reduce the cost of image-based deformation and yielding simulations in porous rocks, trabecular bone, and similar materials.",
   "method": [
-    "Extend the two-level hPLMM preconditioner to finite-strain hyperelasticity and small-strain elastoplasticity.",
-    "Use mortar nodes and domain decomposition that splits the solid at geometric constrictions where deformation concentrates.",
-    "Compare coarse-space update strategies and benchmark against algebraic multigrid and two-level Schwarz preconditioners."
+    "Extend hPLMM to finite-strain hyperelasticity and small-strain elastoplasticity in 2D and 3D.",
+    "Combine a coarse space with a smoother to accelerate Newton-iteration linear solves.",
+    "Use mortar nodes and domain decomposition that splits the solid at geometric constrictions where deformation concentrates."
   ],
-  "evidence_signal": "Across 2D and 3D microstructure benchmarks, the best competing preconditioners took 1.5–4.7 times as long as hPLMM on average.",
-  "watch_item": "Coarse-space reuse is problem-dependent: rebuilding at every load step is necessary for the studied hyperelastic cases and adds setup cost.",
+  "evidence_signal": "In the reported benchmarks, the best competing algebraic multigrid and two-level Schwarz preconditioners took 1.5–4.7 times as long as hPLMM on average.",
+  "watch_item": "Coarse-space construction and updates add cost; reuse strategies must account for how stiffness evolves under each constitutive model.",
   "hashtags": [
     "#ComputationalMechanics",
     "#PorousMaterials",
@@ -21,6 +21,6 @@
   "paper_title": "Preconditioning Hyperelasticity and Elastoplasticity in Porous Microstructures",
   "paper_date": "2026-12-19",
   "paper_category": "Constitutive Modeling",
-  "generated_at": "2026-12-22T16:21:27",
+  "generated_at": "2026-12-23T16:09:21",
   "generator": "openai"
 }

@@ -1,13 +1,13 @@
 {
-  "key_insight": "Feasible primal-dual neural warm starts accelerate TV-minimization with Armijo semi-smooth Newton, mainly by shortening its globalization phase.",
-  "engineering_relevance": "The approach can reduce solution time for finite-element TV-minimization subproblems, with benefits depending on the downstream solver.",
+  "key_insight": "Feasible neural primal-dual warm starts provide an exact discrete energy-error certificate through the TV primal-dual gap and accelerate Armijo-SSN in the reported experiments.",
+  "engineering_relevance": "Learned initialization can reduce TV-minimization runtime in finite-element workflows, but its benefit depends on the downstream solver.",
   "method": [
-    "Predict Crouzeix–Raviart primal fields and Raviart–Thomas dual fluxes using an edge-based graph neural network.",
-    "Enforce dual feasibility while preserving normal continuity.",
-    "Train without reference solutions by minimizing normalized primal-dual gaps."
+    "Predict Crouzeix–Raviart primal fields and Raviart–Thomas dual fluxes with an edge-based graph neural network.",
+    "Enforce dual feasibility while preserving normal continuity, and train without reference solutions by minimizing normalized primal-dual gaps.",
+    "Use discrete strong duality to certify energy errors and bound the initial Huber-regularized SSN residual."
   ],
   "evidence_signal": "Including inference time, median paired Armijo-SSN speedups were 2.19–3.78× on jointly convergent instances, while Chambolle–Pock median iteration counts increased at all three tested resolutions.",
-  "watch_item": "Small primal-dual gaps and SSN residuals do not guarantee that the first SSN update direction exists.",
+  "watch_item": "An arbitrarily small gap and SSN residual do not guarantee that the first SSN update direction exists, as demonstrated by a two-triangle counterexample.",
   "hashtags": [
     "#FiniteElements",
     "#GraphNeuralNetworks",
@@ -21,6 +21,6 @@
   "paper_title": "Duality-Based Neural Warm Starts for TV-Minimization",
   "paper_date": "2026-12-22",
   "paper_category": "FEM Surrogates",
-  "generated_at": "2026-12-23T16:09:18",
+  "generated_at": "2026-12-24T16:01:39",
   "generator": "openai"
 }

@@ -1,6 +1,6 @@
 # AI Solid Mechanics Progress Public Resources
 
-Generated: 2026-12-25
+Generated: 2026-12-26
 Public site: https://dutoaa.github.io/solid-mechanics-ai-progress/
 
 ## 1. FEM simulations of large-strain viscoplastic flow and strain-induced phase transformation under high pressure in a dynamic rotational diamond anvil cell
@@ -99,7 +99,15 @@ Public site: https://dutoaa.github.io/solid-mechanics-ai-progress/
 - PDF: https://arxiv.org/pdf/2612.41230v1
 - Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-24-arxiv-machine_learning_for_analog_ic_design_a_label_free_neural_operator_trained_on_electrostati_infographic.json
 
-## 13. A locking-robust quantum finite element formulation for nearly incompressible elasticity
+## 13. Improving Plasticity in Continual Reinforcement Learning via Orthogonal Equivalence Transformation
+
+- Date: 2026-12-24
+- Category: Constitutive Modeling
+- arXiv: https://arxiv.org/abs/2612.41191v1
+- PDF: https://arxiv.org/pdf/2612.41191v1
+- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-24-arxiv-improving_plasticity_in_continual_reinforcement_learning_via_orthogonal_equivalence_transf_infographic.json
+
+## 14. A locking-robust quantum finite element formulation for nearly incompressible elasticity
 
 - Date: 2026-12-22
 - Category: Constitutive Modeling
@@ -107,7 +115,7 @@ Public site: https://dutoaa.github.io/solid-mechanics-ai-progress/
 - PDF: https://arxiv.org/pdf/2612.37987v1
 - Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-22-arxiv-a_locking_robust_quantum_finite_element_formulation_for_nearly_incompressible_elasticity_infographic.json
 
-## 14. A zoned non-stationary cross-correlated random field for stochastic phase-field fracture of surface-weakened brittle materials
+## 15. A zoned non-stationary cross-correlated random field for stochastic phase-field fracture of surface-weakened brittle materials
 
 - Date: 2026-12-23
 - Category: Fracture and Damage
@@ -115,7 +123,7 @@ Public site: https://dutoaa.github.io/solid-mechanics-ai-progress/
 - PDF: https://arxiv.org/pdf/2612.39246v1
 - Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-23-arxiv-a_zoned_non_stationary_cross_correlated_random_field_for_stochastic_phase_field_fracture_o_infographic.json
 
-## 15. Cut finite element methods for Maxwell's equations and the role of boundary condition treatment
+## 16. Cut finite element methods for Maxwell's equations and the role of boundary condition treatment
 
 - Date: 2026-12-23
 - Category: FEM Surrogates
@@ -123,7 +131,15 @@ Public site: https://dutoaa.github.io/solid-mechanics-ai-progress/
 - PDF: https://arxiv.org/pdf/2612.39212v1
 - Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-23-arxiv-cut_finite_element_methods_for_maxwell_s_equations_and_the_role_of_boundary_condition_trea_infographic.json
 
-## 16. Adapting Strong Receding-Horizon Quadruped Stair Policies: Action Selection, Dynamics Identification, Tracking Compensation, and Capability Retention
+## 17. One-Sided Lipschitz Criteria for Nonlinear Static Aeroelasticity
+
+- Date: 2026-12-22
+- Category: Constitutive Modeling
+- arXiv: https://arxiv.org/abs/2612.37765v1
+- PDF: https://arxiv.org/pdf/2612.37765v1
+- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-22-arxiv-one_sided_lipschitz_criteria_for_nonlinear_static_aeroelasticity_infographic.json
+
+## 18. Adapting Strong Receding-Horizon Quadruped Stair Policies: Action Selection, Dynamics Identification, Tracking Compensation, and Capability Retention
 
 - Date: 2026-12-24
 - Category: Constitutive Modeling
@@ -131,7 +147,7 @@ Public site: https://dutoaa.github.io/solid-mechanics-ai-progress/
 - PDF: https://arxiv.org/pdf/2612.40820v1
 - Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-24-arxiv-adapting_strong_receding_horizon_quadruped_stair_policies_action_selection_dynamics_identi_infographic.json
 
-## 17. Dynamic Stochastic Finite Elements for Multivariate Material and Loading Uncertainty Using Time-Dependent Polynomial Chaos in Tensor-Train Format
+## 19. Dynamic Stochastic Finite Elements for Multivariate Material and Loading Uncertainty Using Time-Dependent Polynomial Chaos in Tensor-Train Format
 
 - Date: 2026-12-24
 - Category: FEM Surrogates
@@ -139,26 +155,10 @@ Public site: https://dutoaa.github.io/solid-mechanics-ai-progress/
 - PDF: https://arxiv.org/pdf/2612.40342v1
 - Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-24-arxiv-dynamic_stochastic_finite_elements_for_multivariate_material_and_loading_uncertainty_using_infographic.json
 
-## 18. A cut finite element method for fourth-order geometric curvature flows
+## 20. A cut finite element method for fourth-order geometric curvature flows
 
 - Date: 2026-12-23
 - Category: FEM Surrogates
 - arXiv: https://arxiv.org/abs/2612.39554v1
 - PDF: https://arxiv.org/pdf/2612.39554v1
 - Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-23-arxiv-a_cut_finite_element_method_for_fourth_order_geometric_curvature_flows_infographic.json
-
-## 19. Elastic and plastic limits of inertialess turbulence
-
-- Date: 2026-12-22
-- Category: Constitutive Modeling
-- arXiv: https://arxiv.org/abs/2612.37924v1
-- PDF: https://arxiv.org/pdf/2612.37924v1
-- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-22-arxiv-elastic_and_plastic_limits_of_inertialess_turbulence_infographic.json
-
-## 20. Neural Subdomain Solvers for Schwarz Methods: A Study of Generalization and Convergence
-
-- Date: 2026-12-21
-- Category: FEM Surrogates
-- arXiv: https://arxiv.org/abs/2612.35305v1
-- PDF: https://arxiv.org/pdf/2612.35305v1
-- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-21-arxiv-neural_subdomain_solvers_for_schwarz_methods_a_study_of_generalization_and_convergence_infographic.json

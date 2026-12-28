@@ -1,19 +1,19 @@
 {
-  "key_insight": "Quadruped stair adaptation is mechanism-specific: structured replanning improves unseen completion, while known-gain tracking compensation succeeds under actuator degradation where tested online RL methods stall.",
-  "engineering_relevance": "Robust legged control should distinguish planning, dynamics estimation, and actuator tracking errors while explicitly protecting nominal capability.",
+  "key_insight": "Quadruped stair adaptation is mechanism-dependent: replanning and tracking-error compensation deliver strong gains in specific settings, while online learning struggles and stronger nominal anchoring trades target performance for retained capability.",
+  "engineering_relevance": "For degraded actuators, tracking-error compensation may be more effective than online policy learning, but deployment must preserve safety guards and nominal stair-climbing capability.",
   "method": [
-    "Evaluate pre-contact action selection and structured short-horizon replanning on a 50 Hz control stack.",
-    "Compare recursive dynamics identification with joint tracking-error lead compensation.",
-    "Test low-rank policy adaptation with nominal anchoring for capability retention."
+    "Evaluate four adaptation mechanisms on a 12-DOF quadruped with a 50 Hz execution-constrained control stack.",
+    "Compare pre-contact action selection, recursive dynamics identification, joint tracking-error lead compensation, and nominal-anchored low-rank weight updates.",
+    "Test unseen stair geometries, switching dynamics, reduced proportional gain, and nominal capability retention."
   ],
-  "evidence_signal": "Across more than 1.8 million simulated rollouts in two disjoint cohorts, replanning increased unseen completion from 59.38% to 89.94%, while post-guard known-gain compensation achieved 95.41% under 0.70× proportional-gain degradation.",
-  "watch_item": "Simulation results do not establish hardware transfer; compensation assumes known gain degradation, and stronger nominal anchoring reduced target-task completion.",
+  "evidence_signal": "Across over 1.8 million simulated rollouts in two disjoint cohorts, replanning raised unseen completion from 59.38% to 89.94%; under 0.70× proportional gain, post-guard known-gain compensation reached 95.41%, while all six online RL arms remained at 0.00% through 200 episodes.",
+  "watch_item": "Results are simulation-based and setting-specific: compensation assumes known gain degradation, stationary identification gains remain uncertain or near zero, and stronger nominal anchoring reduces target completion.",
   "hashtags": [
     "#QuadrupedRobotics",
     "#RecedingHorizonControl",
     "#DynamicsIdentification",
-    "#AdaptiveControl",
-    "#CapabilityRetention"
+    "#SimulatedLocomotion",
+    "#SafeAdaptation"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Adapting Strong Receding-Horizon Quadruped Stair Policies: Action Selection, Dynamics Identification, Tracking Compensation, and Capability Retention",
   "paper_date": "2026-12-24",
   "paper_category": "Constitutive Modeling",
-  "generated_at": "2026-12-27T15:48:19",
+  "generated_at": "2026-12-28T19:38:15",
   "generator": "openai"
 }

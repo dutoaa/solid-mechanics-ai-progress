@@ -1,17 +1,121 @@
 # AI Solid Mechanics Progress Public Resources
 
-Generated: 2026-12-28
+Generated: 2026-12-29
 Public site: https://dutoaa.github.io/solid-mechanics-ai-progress/
 
-## 1. FEM simulations of large-strain viscoplastic flow and strain-induced phase transformation under high pressure in a dynamic rotational diamond anvil cell
+## 1. The enriched spectral discrete element method: a variational framework for deformable particle systems
 
-- Date: 2026-12-22
+- Date: 2026-12-27
 - Category: FEM Surrogates
-- arXiv: https://arxiv.org/abs/2612.36130v1
-- PDF: https://arxiv.org/pdf/2612.36130v1
-- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-22-arxiv-fem_simulations_of_large_strain_viscoplastic_flow_and_strain_induced_phase_transformation_infographic.json
+- arXiv: https://arxiv.org/abs/2612.43844v1
+- PDF: https://arxiv.org/pdf/2612.43844v1
+- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-27-arxiv-the_enriched_spectral_discrete_element_method_a_variational_framework_for_deformable_parti_infographic.json
 
-## 2. Optimization-free high-order three-scale randomized neural network method for dynamic heat conduction simulation of hierarchically composite structures
+## 2. Proximal Galerkin for Poroelastic Phase-Field Fracture
+
+- Date: 2026-12-28
+- Category: Fracture and Damage
+- arXiv: https://arxiv.org/abs/2612.44372v1
+- PDF: https://arxiv.org/pdf/2612.44372v1
+- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-28-arxiv-proximal_galerkin_for_poroelastic_phase_field_fracture_infographic.json
+
+## 3. Unifying seismic measurements reveals computational plasticity in a large language model
+
+- Date: 2026-12-28
+- Category: Constitutive Modeling
+- arXiv: https://arxiv.org/abs/2612.44155v1
+- PDF: https://arxiv.org/pdf/2612.44155v1
+- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-28-arxiv-unifying_seismic_measurements_reveals_computational_plasticity_in_a_large_language_model_infographic.json
+
+## 4. Quantitative Kinetics of Six Simultaneous Plastic Strain-Induced Phase Transformations between Ge-I, II, and III under High Pressures
+
+- Date: 2026-12-27
+- Category: Constitutive Modeling
+- arXiv: https://arxiv.org/abs/2612.43220v1
+- PDF: https://arxiv.org/pdf/2612.43220v1
+- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-27-arxiv-quantitative_kinetics_of_six_simultaneous_plastic_strain_induced_phase_transformations_bet_infographic.json
+
+## 5. Size-dependent hydrogen trapping in mechanism-based strain gradient plasticity: analytical and semi-analytical solutions
+
+- Date: 2026-12-26
+- Category: Constitutive Modeling
+- arXiv: https://arxiv.org/abs/2612.42982v1
+- PDF: https://arxiv.org/pdf/2612.42982v1
+- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-26-arxiv-size_dependent_hydrogen_trapping_in_mechanism_based_strain_gradient_plasticity_analytical_infographic.json
+
+## 6. A simplified primal-dual weak Galerkin finite element method for div-curl systems with tangential boundary conditions
+
+- Date: 2026-12-28
+- Category: FEM Surrogates
+- arXiv: https://arxiv.org/abs/2612.44611v1
+- PDF: https://arxiv.org/pdf/2612.44611v1
+- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-28-arxiv-a_simplified_primal_dual_weak_galerkin_finite_element_method_for_div_curl_systems_with_tan_infographic.json
+
+## 7. LiveTrainBench: Evaluating AI Agents as Online Training Supervisors
+
+- Date: 2026-12-28
+- Category: Constitutive Modeling
+- arXiv: https://arxiv.org/abs/2612.44999v1
+- PDF: https://arxiv.org/pdf/2612.44999v1
+- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-28-arxiv-livetrainbench_evaluating_ai_agents_as_online_training_supervisors_infographic.json
+
+## 8. MagpieBridge: Multi-Topology-Aware Generative Paths for Integer-Step Exploration of Interior Permanent-Magnet Synchronous Motor Designs
+
+- Date: 2026-12-28
+- Category: FEM Surrogates
+- arXiv: https://arxiv.org/abs/2612.44819v1
+- PDF: https://arxiv.org/pdf/2612.44819v1
+- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-28-arxiv-magpiebridge_multi_topology_aware_generative_paths_for_integer_step_exploration_of_interio_infographic.json
+
+## 9. Effects of Positional Descriptors on Data-Driven Time-Series Prediction of Strut Axial Force during Staged Excavation
+
+- Date: 2026-12-28
+- Category: FEM Surrogates
+- arXiv: https://arxiv.org/abs/2612.44358v1
+- PDF: https://arxiv.org/pdf/2612.44358v1
+- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-28-arxiv-effects_of_positional_descriptors_on_data_driven_time_series_prediction_of_strut_axial_for_infographic.json
+
+## 10. Residual-Stress Shielding in Brittle Fracture: A Configurational Phase-Field Framework with Diffuse Virtual Crack Extension
+
+- Date: 2026-12-27
+- Category: Fracture and Damage
+- arXiv: https://arxiv.org/abs/2612.43973v1
+- PDF: https://arxiv.org/pdf/2612.43973v1
+- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-27-arxiv-residual_stress_shielding_in_brittle_fracture_a_configurational_phase_field_framework_with_infographic.json
+
+## 11. Engineering softness and anisotropy in fiber-reinforced composites: From fabrication to modeling
+
+- Date: 2026-12-27
+- Category: Constitutive Modeling
+- arXiv: https://arxiv.org/abs/2612.43657v1
+- PDF: https://arxiv.org/pdf/2612.43657v1
+- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-27-arxiv-engineering_softness_and_anisotropy_in_fiber_reinforced_composites_from_fabrication_to_mod_infographic.json
+
+## 12. Foundation-model knowledge distillation for high-throughput molecular dynamics across materials and interfaces
+
+- Date: 2026-12-28
+- Category: AI Solid Mechanics
+- arXiv: https://arxiv.org/abs/2612.44716v1
+- PDF: https://arxiv.org/pdf/2612.44716v1
+- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-28-arxiv-foundation_model_knowledge_distillation_for_high_throughput_molecular_dynamics_across_mate_infographic.json
+
+## 13. Energy-stable discretisations for viscoelastic Cahn--Hilliard--Navier--Stokes models with unmatched densities and coupled elastic energies
+
+- Date: 2026-12-27
+- Category: FEM Surrogates
+- arXiv: https://arxiv.org/abs/2612.43884v1
+- PDF: https://arxiv.org/pdf/2612.43884v1
+- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-27-arxiv-energy_stable_discretisations_for_viscoelastic_cahn_hilliard_navier_stokes_models_with_unm_infographic.json
+
+## 14. Rapid Prediction of Stiffness, Strength, and Failure Modes for Stretch-Dominated Mechanical Metamaterials
+
+- Date: 2026-12-27
+- Category: Composites and Metamaterials
+- arXiv: https://arxiv.org/abs/2612.43677v1
+- PDF: https://arxiv.org/pdf/2612.43677v1
+- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-27-arxiv-rapid_prediction_of_stiffness_strength_and_failure_modes_for_stretch_dominated_mechanical_infographic.json
+
+## 15. Optimization-free high-order three-scale randomized neural network method for dynamic heat conduction simulation of hierarchically composite structures
 
 - Date: 2026-12-23
 - Category: FEM Surrogates
@@ -19,146 +123,42 @@ Public site: https://dutoaa.github.io/solid-mechanics-ai-progress/
 - PDF: https://arxiv.org/pdf/2612.38299v1
 - Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-23-arxiv-optimization_free_high_order_three_scale_randomized_neural_network_method_for_dynamic_heat_infographic.json
 
-## 3. An adaptive cut finite element method for two-phase flow with surface tension and bending forces
-
-- Date: 2026-12-23
-- Category: FEM Surrogates
-- arXiv: https://arxiv.org/abs/2612.39509v1
-- PDF: https://arxiv.org/pdf/2612.39509v1
-- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-23-arxiv-an_adaptive_cut_finite_element_method_for_two_phase_flow_with_surface_tension_and_bending_infographic.json
-
-## 4. A connectivity-aware multiscale framework for thermal design of TPMS lattice structures
-
-- Date: 2026-12-23
-- Category: Composites and Metamaterials
-- arXiv: https://arxiv.org/abs/2612.39349v1
-- PDF: https://arxiv.org/pdf/2612.39349v1
-- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-23-arxiv-a_connectivity_aware_multiscale_framework_for_thermal_design_of_tpms_lattice_structures_infographic.json
-
-## 5. A unified homogenization framework for cubic-symmetric bio-inspired triply periodic minimal surface (TPMS) metamaterials
-
-- Date: 2026-12-23
-- Category: FEM Surrogates
-- arXiv: https://arxiv.org/abs/2612.39340v1
-- PDF: https://arxiv.org/pdf/2612.39340v1
-- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-23-arxiv-a_unified_homogenization_framework_for_cubic_symmetric_bio_inspired_triply_periodic_minima_infographic.json
-
-## 6. Accelerated Modeling of Elastic Lattice Structures using Discontinuous Galerkin Domain Decomposition Reduced Order Models
+## 16. Energy-preserving material couplings for elastic waves in polycrystalline media
 
 - Date: 2026-12-24
-- Category: Composites and Metamaterials
-- arXiv: https://arxiv.org/abs/2612.40828v1
-- PDF: https://arxiv.org/pdf/2612.40828v1
-- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-24-arxiv-accelerated_modeling_of_elastic_lattice_structures_using_discontinuous_galerkin_domain_dec_infographic.json
+- Category: FEM Surrogates
+- arXiv: https://arxiv.org/abs/2612.41505v1
+- PDF: https://arxiv.org/pdf/2612.41505v1
+- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-24-arxiv-energy_preserving_material_couplings_for_elastic_waves_in_polycrystalline_media_infographic.json
 
-## 7. CoLES: A Continual Learning Evaluation Suite for Forgetting and Plasticity in LLM Post-Training
+## 17. Adhesion-Guided Coordination Growth and High-Resolution Patterning of Wafer-Scale Conductive Metal-Organic Framework Films
 
-- Date: 2026-12-24
+- Date: 2026-12-28
 - Category: Constitutive Modeling
-- arXiv: https://arxiv.org/abs/2612.40958v1
-- PDF: https://arxiv.org/pdf/2612.40958v1
-- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-24-arxiv-coles_a_continual_learning_evaluation_suite_for_forgetting_and_plasticity_in_llm_post_trai_infographic.json
+- arXiv: https://arxiv.org/abs/2612.44480v1
+- PDF: https://arxiv.org/pdf/2612.44480v1
+- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-28-arxiv-adhesion_guided_coordination_growth_and_high_resolution_patterning_of_wafer_scale_conducti_infographic.json
 
-## 8. Elasticity, plasticity, and spatial organization of charge order superstructures
+## 18. Which observables reveal implementation errors in computational solid mechanics? Five reference problems and a fault-injection study
 
-- Date: 2026-12-22
-- Category: Constitutive Modeling
-- arXiv: https://arxiv.org/abs/2612.36777v1
-- PDF: https://arxiv.org/pdf/2612.36777v1
-- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-22-arxiv-elasticity_plasticity_and_spatial_organization_of_charge_order_superstructures_infographic.json
-
-## 9. Ge-I to Ge-II phase transition under large plastic deformation at high pressures : an in situ study
-
-- Date: 2026-12-22
+- Date: 2026-12-27
 - Category: AI Solid Mechanics
-- arXiv: https://arxiv.org/abs/2612.36449v1
-- PDF: https://arxiv.org/pdf/2612.36449v1
-- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-22-arxiv-ge_i_to_ge_ii_phase_transition_under_large_plastic_deformation_at_high_pressures_an_in_sit_infographic.json
+- arXiv: https://arxiv.org/abs/2612.43995v1
+- PDF: https://arxiv.org/pdf/2612.43995v1
+- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-27-arxiv-which_observables_reveal_implementation_errors_in_computational_solid_mechanics_five_refer_infographic.json
 
-## 10. Step-strain relaxation by thermal avalanches in a mesoscale model of an amorphous solid and the Kovacs effect
+## 19. Overlooked Tangential Dilemma in Continual Learning: Stability--Plasticity Dilemma in Projection and Regularization Methods
 
-- Date: 2026-12-23
-- Category: Composites and Metamaterials
-- arXiv: https://arxiv.org/abs/2612.39561v1
-- PDF: https://arxiv.org/pdf/2612.39561v1
-- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-23-arxiv-step_strain_relaxation_by_thermal_avalanches_in_a_mesoscale_model_of_an_amorphous_solid_an_infographic.json
-
-## 11. A locking-robust quantum finite element formulation for nearly incompressible elasticity
-
-- Date: 2026-12-22
+- Date: 2026-12-27
 - Category: Constitutive Modeling
-- arXiv: https://arxiv.org/abs/2612.37987v1
-- PDF: https://arxiv.org/pdf/2612.37987v1
-- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-22-arxiv-a_locking_robust_quantum_finite_element_formulation_for_nearly_incompressible_elasticity_infographic.json
+- arXiv: https://arxiv.org/abs/2612.43795v1
+- PDF: https://arxiv.org/pdf/2612.43795v1
+- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-27-arxiv-overlooked_tangential_dilemma_in_continual_learning_stability_plasticity_dilemma_in_projec_infographic.json
 
-## 12. A zoned non-stationary cross-correlated random field for stochastic phase-field fracture of surface-weakened brittle materials
+## 20. Heterogeneous Precipitation Hardening to Enhance Strength-Ductility Synergy in an Al-Cu Alloy with 1 at% of Copper
 
-- Date: 2026-12-23
-- Category: Fracture and Damage
-- arXiv: https://arxiv.org/abs/2612.39246v1
-- PDF: https://arxiv.org/pdf/2612.39246v1
-- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-23-arxiv-a_zoned_non_stationary_cross_correlated_random_field_for_stochastic_phase_field_fracture_o_infographic.json
-
-## 13. Cut finite element methods for Maxwell's equations and the role of boundary condition treatment
-
-- Date: 2026-12-23
-- Category: FEM Surrogates
-- arXiv: https://arxiv.org/abs/2612.39212v1
-- PDF: https://arxiv.org/pdf/2612.39212v1
-- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-23-arxiv-cut_finite_element_methods_for_maxwell_s_equations_and_the_role_of_boundary_condition_trea_infographic.json
-
-## 14. Adapting Strong Receding-Horizon Quadruped Stair Policies: Action Selection, Dynamics Identification, Tracking Compensation, and Capability Retention
-
-- Date: 2026-12-24
-- Category: Constitutive Modeling
-- arXiv: https://arxiv.org/abs/2612.40820v1
-- PDF: https://arxiv.org/pdf/2612.40820v1
-- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-24-arxiv-adapting_strong_receding_horizon_quadruped_stair_policies_action_selection_dynamics_identi_infographic.json
-
-## 15. Dynamic Stochastic Finite Elements for Multivariate Material and Loading Uncertainty Using Time-Dependent Polynomial Chaos in Tensor-Train Format
-
-- Date: 2026-12-24
-- Category: FEM Surrogates
-- arXiv: https://arxiv.org/abs/2612.40342v1
-- PDF: https://arxiv.org/pdf/2612.40342v1
-- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-24-arxiv-dynamic_stochastic_finite_elements_for_multivariate_material_and_loading_uncertainty_using_infographic.json
-
-## 16. Elastic and plastic limits of inertialess turbulence
-
-- Date: 2026-12-22
-- Category: Constitutive Modeling
-- arXiv: https://arxiv.org/abs/2612.37924v1
-- PDF: https://arxiv.org/pdf/2612.37924v1
-- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-22-arxiv-elastic_and_plastic_limits_of_inertialess_turbulence_infographic.json
-
-## 17. Separable latent evolution DeepONet for temporal extrapolation and efficient training on fine spatial grids
-
-- Date: 2026-12-23
-- Category: Fracture and Damage
-- arXiv: https://arxiv.org/abs/2612.38293v1
-- PDF: https://arxiv.org/pdf/2612.38293v1
-- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-23-arxiv-separable_latent_evolution_deeponet_for_temporal_extrapolation_and_efficient_training_on_f_infographic.json
-
-## 18. PlayForge: Test-Time Training of Multimodal Agents for End-to-End Game Creation
-
-- Date: 2026-12-22
-- Category: Topology Optimization
-- arXiv: https://arxiv.org/abs/2612.40781v1
-- PDF: https://arxiv.org/pdf/2612.40781v1
-- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-22-arxiv-playforge_test_time_training_of_multimodal_agents_for_end_to_end_game_creation_infographic.json
-
-## 19. Machine learning for analog IC design: a label-free neural operator trained on electrostatic energy
-
-- Date: 2026-12-24
-- Category: FEM Surrogates
-- arXiv: https://arxiv.org/abs/2612.41230v1
-- PDF: https://arxiv.org/pdf/2612.41230v1
-- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-24-arxiv-machine_learning_for_analog_ic_design_a_label_free_neural_operator_trained_on_electrostati_infographic.json
-
-## 20. Improving Plasticity in Continual Reinforcement Learning via Orthogonal Equivalence Transformation
-
-- Date: 2026-12-24
-- Category: Constitutive Modeling
-- arXiv: https://arxiv.org/abs/2612.41191v1
-- PDF: https://arxiv.org/pdf/2612.41191v1
-- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-24-arxiv-improving_plasticity_in_continual_reinforcement_learning_via_orthogonal_equivalence_transf_infographic.json
+- Date: 2026-12-26
+- Category: AI Solid Mechanics
+- arXiv: https://arxiv.org/abs/2612.42513v1
+- PDF: https://arxiv.org/pdf/2612.42513v1
+- Infographic JSON: https://dutoaa.github.io/solid-mechanics-ai-progress/infographics/2026-12-26-arxiv-heterogeneous_precipitation_hardening_to_enhance_strength_ductility_synergy_in_an_al_cu_al_infographic.json

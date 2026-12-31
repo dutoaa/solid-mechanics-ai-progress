@@ -1,13 +1,13 @@
 {
-  "key_insight": "Proximal Galerkin enforces phase-field bounds and fracture irreversibility at every iteration while matching an active-set reference’s fracture predictions.",
-  "engineering_relevance": "The method supports constraint-preserving simulation of fluid-driven fracture in poroelastic media, including on adaptively refined meshes.",
+  "key_insight": "A latent-variable proximal Galerkin method keeps phase-field fracture iterates within [0,1] and enforces fracture irreversibility at every iteration.",
+  "engineering_relevance": "The approach supports constraint-consistent simulation of fluid-driven fracture in poroelastic media, including on adaptively refined meshes.",
   "method": [
-    "Use a latent variable to replace phase-field inequalities with smooth saddle-point subproblems.",
-    "Embed the solver in fixed-stress flow–mechanics coupling with continued proximity parameters and update-scaled residual tests.",
-    "Initialize latent variables to allow departure from bounds and exclude hanging-node degrees of freedom from the latent system."
+    "Transform phase-field constraints into smooth saddle-point subproblems using a latent variable.",
+    "Embed the solver in fixed-stress flow–mechanics coupling with proximity-parameter continuation.",
+    "Scale stopping tests by phase-field updates and initialize latent variables to allow release from bounds."
   ],
-  "evidence_signal": "Two 2D examples—single fracture and joining/branching fractures—match active-set results, maintain admissibility throughout, and show mesh-independent proximal iteration counts unchanged for a quadratic phase field.",
-  "watch_item": "Pressure coupling can make the reduced system indefinite, requiring careful solver design; the reported evaluation is limited to two 2D examples.",
+  "evidence_signal": "Two 2D examples matched primal–dual active-set fracture predictions while maintaining admissible iterates; proximal iteration counts were mesh-independent and unchanged for a quadratic phase field.",
+  "watch_item": "Implementation must handle sign-changing crack-driving coefficients and exclude hanging-node-constrained degrees of freedom from the latent system.",
   "hashtags": [
     "#ComputationalMechanics",
     "#PhaseFieldFracture",
@@ -21,6 +21,6 @@
   "paper_title": "Proximal Galerkin for Poroelastic Phase-Field Fracture",
   "paper_date": "2026-12-28",
   "paper_category": "Fracture and Damage",
-  "generated_at": "2026-12-30T16:43:02",
+  "generated_at": "2026-12-31T16:55:02",
   "generator": "openai"
 }

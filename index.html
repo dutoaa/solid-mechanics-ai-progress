@@ -22,7 +22,7 @@
     <header>
       <div>
         <h1>AI Solid Mechanics Research Papers - Daily Top 20</h1>
-        <p class="sub">Collected 2026-12-31. Ranked from recent arXiv AI Solid Mechanics papers, with OpenAI infographic summaries where credentials are available.</p>
+        <p class="sub">Collected 2027-01-01. Ranked from recent arXiv AI Solid Mechanics papers, with OpenAI infographic summaries where credentials are available.</p>
       </div>
       <nav class="actions">
         <a href="papers.json">Data JSON</a>
@@ -31,7 +31,26 @@
     </header>
     <section class="grid">
       <article class="paper">
-        <div class="meta"><span>Constitutive Modeling</span><span>arXiv</span><strong>87</strong></div>
+        <div class="meta"><span>Constitutive Modeling</span><span>arXiv</span><strong>82</strong></div>
+        <p class="date">2026-12-31</p>
+        <h2>Operator Thermomechanical Dissipation: A Continuous-Time Thermodynamically Closed Constitutive Neural Operator with Tetrahedral Directional Memory</h2>
+        <p class="authors">Wenpu Du, Wenzheng Xu</p>
+        <p class="abstract">Constitutive neural networks can fit stress-strain curves, yet most existing models remain fixed-step black-box maps in which thermodynamic consistency relies on penalty terms and retraining is required when the time grid or initial state changes. A continuous-time recurrent constitutive neural operator (RNO) is proposed in this work. Its core structural property is termed **Operator Thermomechanical Dissipation (OTD)**. The strain is projected onto directional internal states on four tetrahedral microplanes; the stress is obtained as the exact gradient of a free energy with respect to strain; plastic, viscous and damage evolutions are constructed through nonnegative gains and nonnegative increments so that nonnegative dissipation is guaranteed by the computational graph rather than by penalties; and the fixed weights can be queried, refined and restarted on arbitrary time grids. The main model contains only 6082 trainable parameters. On a synthetic benchmark of 60 materials by 8 loading paths, three random seeds give family-balanced time-weighted RMS relative errors of E(k=1)=7.750\(\pm\)0.190% on the mixed test set, 5.938\(\pm\)0.259% on the high-rate test set and 9.563\(\pm\)0.156% on the low-rate test set; a parameter-matched prefix DeepONet tuned for 100 epochs reaches 30.035\(\pm\)0.793%. The numerically observed order of continuous-time consistency is approximately 0.99. Across 535,680 audited increments, the constructive dissipation terms show no negative step beyond tolerance, and the trapezoidal work residual is reported separately. In a small-scale closed loop of three-dimensional explicit finite elements, the three-seed errors at two time steps are 2.09% and 1.80%. The framework is further discussed in an engineering application context combining 20 PBX penetration/overload LS-DYNA cases and real penetration experiments.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.49561v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.49561v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> A continuous-time constitutive neural operator enforces nonnegative dissipation by construction while supporting arbitrary time grids and initial-state restarts without retraining.</p>
+          <p><b>Engineering relevance:</b> The compact, 6,082-parameter model offers a thermodynamically structured material surrogate for time-dependent solid-mechanics simulations.</p>
+          <ul><li>Project strain onto directional internal states on four tetrahedral microplanes.</li><li>Compute stress as the exact strain gradient of free energy.</li><li>Construct plastic, viscous and damage evolution using nonnegative gains and increments.</li></ul>
+          <p><b>Evidence signal:</b> On a synthetic benchmark of 60 materials × 8 loading paths, mixed-test error was 7.750±0.190% across three seeds versus 30.035±0.793% for a parameter-matched prefix DeepONet; 535,680 audited increments showed no negative constructive dissipation beyond tolerance.</p>
+          <p><b>Watch item:</b> Validation is primarily synthetic with a small-scale finite-element demonstration; constructive dissipation guarantees should not be conflated with zero discrete work-balance residual.</p>
+          <div class="tags"><span>#SolidMechanics</span> <span>#ConstitutiveModeling</span> <span>#NeuralOperators</span> <span>#ThermodynamicConsistency</span> <span>#ScientificMachineLearning</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>Constitutive Modeling</span><span>arXiv</span><strong>82</strong></div>
         <p class="date">2026-12-28</p>
         <h2>A structure-preserving projected gradient method with explicit energy control for phase-field topology optimization</h2>
         <p class="authors">Guanghua Ji</p>
@@ -39,18 +58,18 @@
         <div class="links"><a href="https://arxiv.org/abs/2612.45689v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.45689v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> A structure-preserving projected-gradient method uses explicit step certification to decrease discrete energy while preserving design bounds and an exact volume constraint.</p>
-          <p><b>Engineering relevance:</b> The approach supports phase-field structural compliance optimization without trial-design elasticity solves or iterative nonlinear energy solves.</p>
-          <ul><li>Use a mass-lumped finite element projection to construct a feasible descent direction.</li><li>Certify an explicit step size using directional compliance bounds and signed potential curvature.</li><li>Handle SIMP and other positive interpolation laws through stiffness or complementary-energy bounds.</li></ul>
-          <p><b>Evidence signal:</b> Small finite element experiments verify structural properties; fixed-mesh analysis establishes vanishing projected-gradient residuals and KKT accumulation points, with whole-sequence convergence under additional polynomial assumptions.</p>
-          <p><b>Watch item:</b> Large-scale efficiency is not established by the reported small experiments, and tighter certification may require an additional sensitivity solve.</p>
-          <div class="tags"><span>#TopologyOptimization</span> <span>#PhaseField</span> <span>#ComputationalMechanics</span> <span>#ProjectedGradient</span> <span>#FiniteElementMethod</span></div>
+          <p><b>Key insight:</b> A structure-preserving projected gradient method explicitly certifies energy-decreasing steps while preserving pointwise bounds and an exact volume constraint.</p>
+          <p><b>Engineering relevance:</b> For fixed loads, phase-field compliance optimization can use one global linear elasticity solve per outer iteration without trial-design elasticity solves.</p>
+          <ul><li>Use a mass-lumped finite element projection to construct a feasible descent direction.</li><li>Compute an explicit step certificate from directional compliance bounds, optionally tightened by a sensitivity solve.</li><li>Handle SIMP and other positive nonlinear interpolations through stiffness or complementary-energy bounds.</li></ul>
+          <p><b>Evidence signal:</b> Small finite element experiments verify structural properties, supported by fixed-mesh proofs of energy dissipation, feasibility preservation, and convergence to discrete KKT points.</p>
+          <p><b>Watch item:</b> Numerical evidence is limited to small experiments; large-scale efficiency and the conservatism of step certificates remain to be assessed.</p>
+          <div class="tags"><span>#TopologyOptimization</span> <span>#PhaseField</span> <span>#SolidMechanics</span> <span>#FiniteElements</span> <span>#StructurePreserving</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>FEM Surrogates</span><span>arXiv</span><strong>82</strong></div>
+        <div class="meta"><span>FEM Surrogates</span><span>arXiv</span><strong>77</strong></div>
         <p class="date">2026-12-29</p>
         <h2>Transformer Accelerated Smoothed Particle Hydrodynamics for Friction Extrusion</h2>
         <p class="authors">Shadab A. Shaikh, Lei Li, Xi Tan, Ayoub Soulami</p>
@@ -58,18 +77,18 @@
         <div class="links"><a href="https://arxiv.org/abs/2612.47489v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.47489v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> A convolutional autoencoder–transformer surrogate accelerated friction-extrusion SPH predictions by 17.2–22.9×, with substantially lower errors for temperature and stress than for plastic strain.</p>
-          <p><b>Engineering relevance:</b> Faster thermomechanical predictions could support processing-parameter exploration for friction extrusion of 14YWT oxide-dispersion-strengthened steel.</p>
-          <ul><li>Interpolate Lagrangian SPH particle data onto a fixed Eulerian grid.</li><li>Compress simulation states using a convolutional autoencoder.</li><li>Condition a transformer decoder on feed rate and tool speed to predict autoregressively after 20 solver-generated states.</li></ul>
-          <p><b>Evidence signal:</b> Simulations covered 12 process conditions; on two entirely withheld conditions, mean relative L1 errors were 6.5–7.1% for temperature, 5.7–6.8% for von Mises stress, and 34.5–36.9% for effective plastic strain.</p>
-          <p><b>Watch item:</b> Validation covered only two withheld conditions, and high plastic-strain errors warrant caution for strain-sensitive decisions; speed-ups also compare different hardware configurations.</p>
-          <div class="tags"><span>#AISolidMechanics</span> <span>#SmoothedParticleHydrodynamics</span> <span>#FrictionExtrusion</span> <span>#SurrogateModeling</span> <span>#Transformers</span></div>
+          <p><b>Key insight:</b> A convolutional autoencoder–transformer surrogate predicted friction-extrusion fields with 17.2–22.9× speed-ups over SPH, with substantially lower errors for temperature and stress than for plastic strain.</p>
+          <p><b>Engineering relevance:</b> Faster predictions could enable broader exploration of feed rate and tool rotational speed for friction extrusion of 14YWT steel.</p>
+          <ul><li>Interpolate Lagrangian SPH particle data onto a fixed Eulerian grid.</li><li>Compress field states with a convolutional autoencoder and advance latent states using a transformer conditioned on process parameters.</li><li>Initialize with 20 solver-generated states, then predict subsequent states autoregressively.</li></ul>
+          <p><b>Evidence signal:</b> Across two process conditions withheld from training within a 12-condition study, mean relative L1 errors were 6.5–7.1% for temperature, 5.7–6.8% for von Mises stress, and 34.5–36.9% for effective plastic strain.</p>
+          <p><b>Watch item:</b> High plastic-strain errors warrant caution for strain-sensitive decisions; reported speed-ups also compare a CPU-only surrogate against a GPU-and-CPU SPH solver.</p>
+          <div class="tags"><span>#AISolidMechanics</span> <span>#SmoothedParticleHydrodynamics</span> <span>#FrictionExtrusion</span> <span>#TransformerSurrogate</span> <span>#ManufacturingSimulation</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>FEM Surrogates</span><span>arXiv</span><strong>82</strong></div>
+        <div class="meta"><span>FEM Surrogates</span><span>arXiv</span><strong>77</strong></div>
         <p class="date">2026-12-29</p>
         <h2>CrashBoxNet and CrashBoxSim: A Neural Full-Field Surrogate and an Open Dataset for Progressive Crushing</h2>
         <p class="authors">R. Sala</p>
@@ -77,18 +96,56 @@
         <div class="links"><a href="https://arxiv.org/abs/2612.47239v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.47239v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> CrashBoxSim and CrashBoxNet provide an open benchmark and compact neural baseline for predicting full-field progressive crushing, showing that final-state accuracy alone does not ensure physically consistent trajectories.</p>
-          <p><b>Engineering relevance:</b> The released tools support benchmarking computationally lightweight surrogates for thin-walled aluminum structures under axial impact.</p>
-          <ul><li>Generate displacement, stress, and plastic-strain histories using an OpenRadioss crushing model.</li><li>Predict response histories with a compact transformer using Transolver physics attention.</li><li>Compare a space-time decoder with a readout that prevents plastic strain from decreasing.</li></ul>
-          <p><b>Evidence signal:</b> The dataset covers 193 designs varying wall thickness and impact velocity; simulation settings were selected using some published experiments and compared against held-out tests, while surrogate benchmarks include two additional neural models and a classical reduced-order model.</p>
-          <p><b>Watch item:</b> Performance depends on the evaluation criterion, statistic, and design subset, so assess trajectory consistency alongside final-state field accuracy.</p>
-          <div class="tags"><span>#AISolidMechanics</span> <span>#Crashworthiness</span> <span>#FullFieldSurrogates</span> <span>#OpenRadioss</span> <span>#OpenSimulationData</span></div>
+          <p><b>Key insight:</b> CrashBoxSim and CrashBoxNet pair an open axial-crushing dataset with a compact full-field surrogate, showing that final-state accuracy alone does not ensure physically consistent trajectories.</p>
+          <p><b>Engineering relevance:</b> The open simulation models and benchmarks support development of computationally efficient surrogates for thin-walled crash structures.</p>
+          <ul><li>Generate displacement, stress, and plastic-strain histories using OpenRadioss.</li><li>Train a compact transformer with Transolver physics attention in under two hours on one consumer GPU.</li><li>Compare a space-time decoder with a readout that prevents plastic strain from decreasing.</li></ul>
+          <p><b>Evidence signal:</b> The dataset covers 193 designs varying wall thickness and impact velocity; simulation settings are compared with held-out experiments, and benchmarks include three neural surrogates and a classical reduced-order model.</p>
+          <p><b>Watch item:</b> Evaluate trajectory consistency across designs and metrics rather than relying only on accurate final-state fields.</p>
+          <div class="tags"><span>#AISolidMechanics</span> <span>#Crashworthiness</span> <span>#FullFieldSurrogates</span> <span>#OpenRadioss</span> <span>#OpenData</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>FEM Surrogates</span><span>arXiv</span><strong>78</strong></div>
+        <div class="meta"><span>Fracture and Damage</span><span>arXiv</span><strong>76</strong></div>
+        <p class="date">2026-12-30</p>
+        <h2>Microstructure polarization and the origin of the Bauschinger effect: insights from dislocation dynamics</h2>
+        <p class="authors">Sylvain Queyreau, Benoit Devincre</p>
+        <p class="abstract">Most materials exhibit a hysteresis loop in their stress-strain response when loaded in alternating directions. This phenomenon, known as the Bauschinger effect, is linked to reversible plastic deformation and governs damage accumulation and, ultimately, failure. Here, we use mesoscale dislocation dynamics simulations of fcc metals to identify two previously unreported dislocation mechanisms underlying the tension-compression asymmetry. We first show that no long-range internal stress can be measured in the simulations, which rules out a back-stress origin. Analysis of the dislocation network then reveals that the microstructure is polarized: it can be decomposed into locally convex subloops whose curvature is set by the applied stress. This polarization gives rise to two mechanisms: (i) an asymmetry in the stability of junctions formed by segments whose curvature is set by the applied stress, and (ii) the easy recovery of a significant fraction of stored dislocation segments during backward motion, as subloops progressively change polarization. We further show that the irreversible part of the plastic deformation, which ends the hysteretic behaviour, is associated with collinear annihilation, the only mechanism that opens the microstructure to unexplored regions of the crystal. These results provide a basis for predictive macroscale models of cyclic deformation. They also offer mechanistic insight for interpreting experiments and for designing structural components with longer life under cyclic loading.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.49407v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.49407v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> Dislocation microstructure polarization explains the simulated Bauschinger effect through direction-dependent junction stability and recovery of stored segments, rather than measurable long-range back stress.</p>
+          <p><b>Engineering relevance:</b> These mechanisms could inform predictive cyclic-plasticity models and fatigue-resistant component design.</p>
+          <ul><li>Simulate alternating loading in fcc metals using mesoscale dislocation dynamics.</li><li>Analyze locally convex dislocation subloops and stress-dependent curvature.</li><li>Track junction stability, segment recovery, and collinear annihilation.</li></ul>
+          <p><b>Evidence signal:</b> The simulations reveal no measurable long-range internal stress and associate collinear annihilation with irreversible plastic deformation that ends hysteretic behavior.</p>
+          <p><b>Watch item:</b> The abstract provides no quantitative validation against experiments, so transferability beyond the simulated fcc conditions remains to be established.</p>
+          <div class="tags"><span>#SolidMechanics</span> <span>#BauschingerEffect</span> <span>#DislocationDynamics</span> <span>#CyclicPlasticity</span> <span>#Microstructure</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>FEM Surrogates</span><span>arXiv</span><strong>76</strong></div>
+        <p class="date">2026-12-30</p>
+        <h2>Dynamic Multicontinuum Homogenization for Two-Phase Reactive Flow in Porous Media</h2>
+        <p class="authors">Mohammed Al-Kobaisi, Dmitry Ammosova, Yalchin Efendiev</p>
+        <p class="abstract">In this paper, we derive a multicontinuum macroscopic model for two-phase reactive flow in porous media. We consider a pore-scale model described by the Stokes equations coupled with a convection equation for the phase variable and a convection-diffusion-reaction equation for the chemical species. In such problems, the distribution of fluid phases evolves in time and affects the transport and reaction processes. The main idea of our approach is to use the fine-scale phase variable to define continua associated with different fluid phases. This leads to a dynamic multicontinuum representation of the underlying problem. To derive the macroscopic equations, we apply the recently developed Multicontinuum Generalized Multiscale Finite Element Method (MC-GMsFEM). For this purpose, we construct multiscale basis functions and represent them in terms of average and gradient components. To account for the Henry condition at the interface between the fluid phases, we introduce an auxiliary concentration variable that is continuous across the interface. We formulate the corresponding constrained problems such that the macroscopic concentration variables represent the average concentrations in different fluid phases. Then, we obtain multicontinuum expansions of the fine-scale fields and derive the corresponding macroscopic equations for flow, saturation, and concentration. We present numerical results for a model problem of two-phase reactive flow. The results demonstrate that the proposed multicontinuum model can accurately approximate the corresponding coarse-scale quantities.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.49374v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.49374v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> A dynamic multicontinuum model uses evolving fluid-phase distributions to upscale two-phase reactive flow while retaining phase-specific transport and reaction behavior.</p>
+          <p><b>Engineering relevance:</b> The approach supports coarse-scale simulation of flow and reactive transport in porous media without explicitly resolving every pore.</p>
+          <ul><li>Define time-dependent continua from the fine-scale fluid-phase variable.</li><li>Apply MC-GMsFEM with constrained multiscale basis functions and average–gradient expansions.</li><li>Introduce an interface-continuous auxiliary concentration to enforce Henry partitioning and derive macroscopic flow, saturation, and concentration equations.</li></ul>
+          <p><b>Evidence signal:</b> Numerical results for a model two-phase reactive-flow problem show accurate approximation of coarse-scale quantities, but the abstract provides no quantitative error or speedup metrics.</p>
+          <p><b>Watch item:</b> Practical efficiency depends on the cost of tracking evolving phase distributions and maintaining the associated multiscale representation.</p>
+          <div class="tags"><span>#Multicontinuum</span> <span>#MultiscaleFEM</span> <span>#PorousMedia</span> <span>#TwoPhaseFlow</span> <span>#ReactiveTransport</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>FEM Surrogates</span><span>arXiv</span><strong>73</strong></div>
         <p class="date">2026-12-30</p>
         <h2>Computational Design of Visuotactile Lattices</h2>
         <p class="authors">Zhiyong He, Chun Yuan, Zixuan Lu, Yanjia Huang, Dewen Guo, Chenfanfu Jiang</p>
@@ -96,18 +153,94 @@
         <div class="links"><a href="https://arxiv.org/abs/2612.47772v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.47772v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> A one-piece 3D-printed lattice amplifies small strut strains into camera-trackable junction motions, enabling force sensing without embedded electronics.</p>
-          <p><b>Engineering relevance:</b> Geometry-optimized lattices offer a route to low-cost robotic tactile sensors fabricated with ordinary 3D printers and observed by ordinary cameras.</p>
-          <ul><li>Simulate struts with nonlinear Timoshenko beams and condense solid junctions into superelements retaining ball motion.</li><li>Recover per-ball contact forces from observed motions using Sparse Gauss–Newton.</li><li>Optimize lattice topology for force-recovery accuracy or prescribed motion, and select trackable ball colors.</li></ul>
+          <p><b>Key insight:</b> A one-piece 3D-printed lattice amplifies small strut strains into camera-trackable junction motions, enabling contact-force sensing without embedded electronics.</p>
+          <p><b>Engineering relevance:</b> Geometry-optimized lattices offer a route to low-cost robotic tactile sensors that use ordinary cameras and tolerate local printing errors.</p>
+          <ul><li>Simulate large deformations with nonlinear Timoshenko beams and condensed solid-junction superelements.</li><li>Recover per-ball contact forces from observed motions using Sparse Gauss–Newton.</li><li>Optimize lattice topology for force-recovery accuracy or prescribed motion, and select trackable ball colors.</li></ul>
           <p><b>Evidence signal:</b> The abstract reports agreement with mesh-converged solid FEM, reliable force recovery on simulated and printed lattices, and optimized designs with improved noise robustness or prescribed motions.</p>
-          <p><b>Watch item:</b> Practical accuracy depends on reliable camera tracking and simulation-to-print agreement; the abstract provides no quantitative error or runtime figures.</p>
-          <div class="tags"><span>#VisuotactileSensing</span> <span>#ComputationalMechanics</span> <span>#FiniteElementMethod</span> <span>#TopologyOptimization</span> <span>#RoboticTouch</span></div>
+          <p><b>Watch item:</b> Performance depends on reliable camera tracking; the abstract does not quantify accuracy, runtime, or robustness across fabrication and viewing conditions.</p>
+          <div class="tags"><span>#ComputationalMechanics</span> <span>#TactileSensing</span> <span>#TopologyOptimization</span> <span>#FiniteElementMethod</span> <span>#Robotics</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Constitutive Modeling</span><span>arXiv</span><strong>73</strong></div>
+        <div class="meta"><span>Constitutive Modeling</span><span>arXiv</span><strong>70</strong></div>
+        <p class="date">2026-12-31</p>
+        <h2>Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts</h2>
+        <p class="authors">Haozheng Du, Emily Lu, Hangfeng He</p>
+        <p class="abstract">Agents deployed across organizations face a structured stability-plasticity problem. They must reuse common procedures while keeping policy exceptions local, since a repair that works in one organization can violate the rules of another. We introduce the Scoped Error Repair Graph (SERG), a correction layer that uses two knowledge graphs to adapt an agent without updating its model weights. A workflow graph represents executable steps, transitions, and policy rules. An error-fix graph records typed failures, validated repairs, and their contexts so the agent can assess whether a repair applies to a new task. We also introduce OrgWorld, two enterprise benchmarks (OrgWorld-AdOps and OrgWorld-Ledger) in which synthetic organizations execute common workflows under distinct policies. On both OrgWorld benchmarks, SERG outperforms the stronger of the plain and few-shot baselines by 4.2-15.0 percentage points across three LLM backbones. When local rules override standard procedures on OrgWorld-Ledger, SERG improves compliance over few-shot prompting. SERG also generalizes well to external benchmarks, improving task success on AppWorld Test-Challenge and full-task pass rates on SpreadsheetBench 2. As correction experience accumulates, SERG improves held-out performance across both OrgWorld benchmarks without updating model weights, providing evidence of continual learning.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.51092v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.51092v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> Scoped Error Repair Graph (SERG) enables agents to reuse validated corrections while keeping organization-specific policy exceptions local, without updating model weights.</p>
+          <p><b>Engineering relevance:</b> SERG could support policy-aware engineering workflow automation, but the abstract does not evaluate solid mechanics or constitutive modeling.</p>
+          <ul><li>Represent executable steps, transitions, and policy rules in a workflow graph.</li><li>Store typed failures, validated repairs, and their contexts in an error-fix graph.</li><li>Apply context-appropriate repairs and accumulate correction experience without weight updates.</li></ul>
+          <p><b>Evidence signal:</b> Across two OrgWorld benchmarks and three LLM backbones, SERG improves performance by 4.2–15.0 percentage points over the stronger plain or few-shot baseline, with additional gains reported on AppWorld Test-Challenge and SpreadsheetBench 2.</p>
+          <p><b>Watch item:</b> OrgWorld uses synthetic organizations; deployment would require validating repair scope and policy compatibility in real workflows.</p>
+          <div class="tags"><span>#ContinualLearning</span> <span>#AIAgents</span> <span>#KnowledgeGraphs</span> <span>#PolicyCompliance</span> <span>#WorkflowAutomation</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>Constitutive Modeling</span><span>arXiv</span><strong>70</strong></div>
+        <p class="date">2026-12-31</p>
+        <h2>Dead-load planar stress structural stability in incompressible hyperelasticity: surprising in-plane wrinkling in planar tension</h2>
+        <p class="authors">Jendrik Voss, Dongxin Bai, Afshin Anssari-Benam, Herbert Baaser, Kai Zhang, Patrizio Neff</p>
+        <p class="abstract">Dead-load structural instabilities in incompressible isotropic hyperelasticity separate local constitutive inequalities from equilibrium uniqueness under prescribed reference tractions. Global positive definiteness of the Hessian of the plane-stress reduced energy $g^{\rm red}(x,y)=g(x,y,(xy)^{-1})$ on $(0,\infty)^2$ ensures strict monotonicity and injectivity of the active Biot stress in the three Treloar modes. It excludes uniaxial Considère necking, equibiaxial Treloar--Kearsley bifurcation, and tensile in-plane wrinkling. Global strict convexity of $g^{\rm red}$ is incompatible with $W(F)=W(F^{-1})$. Positive-weight Ogden models with $α_n\ge1$ are strictly convex. Convexity can depend on the coefficients for negative or sublinear exponents. Plane-strain and plane-stress analyses give closed $2\times2$ dispersion relations for incompressible Mooney--Rivlin strips in planar tension. For $c_1=c_2$, short-wave in-plane wrinkling occurs at $λ\approx2.090$ in plane stress and $λ\approx2.093$ in plane strain. Membrane half-space wrinkling with $D^2g^{\rm red}(x,1)\succ0$ requires $t_2^{\rm ps}&gt;t_1^{\rm ps}$ and persists for $0&lt;c_2/c_1\le1/3$. Three-dimensional mixed finite-element calculations verify post-Considère hourglass necking in a quadratic Hencky bar and predominantly in-plane loaded-edge wrinkles at onset in thin Mooney--Rivlin strips. For the incompressible direct exponential hyper-Hooke Carroll model, $C\le2A$ ensures global strict convexity of $g^{\rm red}$. With two linear volumetric bounds it also preserves compressible planar-tension stability for $λ&gt;1$. In the absence of dead-load evidence for symmetry breaking, globally strictly convex reduced energies are preferable.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.49510v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.49510v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> Local constitutive stability does not guarantee dead-load structural stability: incompressible hyperelastic strips can wrinkle in-plane under planar tension.</p>
+          <p><b>Engineering relevance:</b> Globally strictly convex plane-stress reduced energies provide a criterion for avoiding tensile in-plane wrinkling, uniaxial necking, and equibiaxial symmetry-breaking bifurcation.</p>
+          <ul><li>Analyze reduced-energy convexity and active Biot-stress injectivity under prescribed reference tractions.</li><li>Derive plane-stress and plane-strain dispersion relations for Mooney–Rivlin strips.</li><li>Verify instability modes using three-dimensional mixed finite-element calculations.</li></ul>
+          <p><b>Evidence signal:</b> For equal Mooney–Rivlin coefficients, short-wave wrinkling is predicted at stretch λ≈2.090 in plane stress and λ≈2.093 in plane strain; finite-element simulations verify predominantly in-plane loaded-edge wrinkles at onset.</p>
+          <p><b>Watch item:</b> These criteria concern dead-load boundary conditions; local constitutive inequalities alone should not be used to infer structural stability.</p>
+          <div class="tags"><span>#SolidMechanics</span> <span>#Hyperelasticity</span> <span>#StructuralStability</span> <span>#Wrinkling</span> <span>#FiniteElementAnalysis</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>FEM Surrogates</span><span>arXiv</span><strong>68</strong></div>
+        <p class="date">2026-12-31</p>
+        <h2>A Generalized Finite-Element Formulation of Steady-State Power Flow Across Devices, Power Plants, and Recursive Subnetworks</h2>
+        <p class="authors">Tianshi Cheng, Venkata Dinavahi</p>
+        <p class="abstract">Steady-state AC power flow traditionally models controls and operating limits through bus classifications (PQ, PV, Slack) and auxiliary buses. This paper presents a generalized finite-element power-flow (GFEM-PF) formulation that restores the primary modeling unit to physical devices and substructures across both smooth Newton iterations and nonsmooth continuation. Every busbar acts as a passive Kirchhoff Current Law (KCL) junction carrying polar voltage coordinates $x_i = [θ_i, |V_i|]^\top$, while each element---transformers, generating stations, grid-forming (GFM) voltage-source converters (VSCs), battery storage, and recursive subnetworks---encapsulates its internal states, control laws, and inequality limits inside a local semismooth complementarity system. Static condensation exports a consistent terminal tangent to the host network through zero-fill-in diagonal stamps and on-demand coordination borders. For GFM converters sharing island-wide active power, consistent condensation yields the constraint-dependent effective participation sensitivity $w_i^{\mathrm{eff}} = \partial P_i / \partial ρ$ and active--reactive cross-coupling $\partial Q_i / \partial ρ$ directly in the global Jacobian without altering sparsity. Combined with adjacent-face box-complementarity transitions, event-bordered recursive continuation, pure-matrix DC cold-start, and second-order local subgrid equivalents, GFEM-PF is validated from IEEE 39/118/300 and 1,750-bus SimBench 2034 networks up to the 70,000-bus ACTIVSg70k grid (11 iterations, 1.65 s cold start, 3,542 simultaneous reactive limits, zero KKT violations), achieving $&lt;10^{-12}$ global/Kron parity and zero symbolic rebuilds across switching.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.49967v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.49967v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> GFEM-PF models physical devices and recursive subnetworks as self-contained finite elements, unifying steady-state AC power flow, controls, and operating limits.</p>
+          <p><b>Engineering relevance:</b> The formulation supports large power-grid studies with converter controls and simultaneous limit switching while preserving network sparsity.</p>
+          <ul><li>Represent busbars as passive KCL junctions and encapsulate device controls and limits in local semismooth complementarity systems.</li><li>Statically condense internal states into consistent terminal tangents, with coordination borders added on demand.</li><li>Combine limit-transition handling, recursive continuation, DC cold-start, and second-order local subgrid equivalents.</li></ul>
+          <p><b>Evidence signal:</b> The abstract reports validation from IEEE benchmarks to ACTIVSg70k, with 11 iterations, a 1.65 s cold start, 3,542 simultaneous reactive limits, zero KKT violations, and no symbolic rebuilds across switching.</p>
+          <p><b>Watch item:</b> Reported runtime needs hardware and solver context; implementation requires consistent device tangents and robust complementarity-transition handling.</p>
+          <div class="tags"><span>#PowerFlow</span> <span>#FiniteElementMethods</span> <span>#PowerSystems</span> <span>#GridFormingConverters</span> <span>#ComputationalEngineering</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>Fracture and Damage</span><span>arXiv</span><strong>68</strong></div>
+        <p class="date">2026-12-30</p>
+        <h2>A Flux-Constrained Generalized Finite Difference Method for Fractured Reservoir Simulation</h2>
+        <p class="authors">Aaron Tellez, Aymen Laadhari, Hadi Hajibeygi, Mohammed Al-Kobaisi</p>
+        <p class="abstract">Meshless methods based on generalized finite difference formulations (GFDM) offer compelling advantages for reservoir simulation by eliminating global mesh generation and enabling arbitrary point placement. However, standard GFDM implementations fail to enforce local mass conservation. We develop a flux-constrained GFDM (FC-GFDM) that achieves local mass conservation through constrained meshless operators without sacrificing geometric flexibility, and extend it to fractured reservoirs via the embedded discrete fracture modeling (EDFM) framework. For each node, the method defines a local support domain and performs Delaunay triangulation within this region to construct control volumes as dual cells connecting circumcenters or centroids of sharing tetrahedra. This local construction requires no global mesh connectivity, enabling arbitrary point addition or removal without re-meshing. The perpendicular bisector (PEBI) nature of circumcenter-based dual cells provides natural orthogonality for efficient two-point flux approximations. Meshless operators are formulated through constrained Moving Least Squares where stencil coefficients minimize the weighted Taylor residual subject to the prescribed discrete flux balance over the control volume. For matrix-fracture interaction, the method employs EDFM to represent fractures as 2D surfaces embedded within the 3D matrix point distribution. The rotation-invariant nature of meshless operators eliminates directional bias in coupling calculations and significantly simplifies handling of arbitrarily oriented and intersecting fractures. Multi-point schemes addressing non-orthogonal geometries and full-tensor anisotropic permeability are presented. Numerical tests are carefully designed to showcase the conservation property and spatial discretization accuracy across irregular point distributions.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.49360v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.49360v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> Flux-constrained GFDM enforces local mass conservation while retaining flexible point placement for fractured-reservoir simulation.</p>
+          <p><b>Engineering relevance:</b> The method supports flow modeling around arbitrarily oriented and intersecting fractures without requiring global mesh generation or remeshing.</p>
+          <ul><li>Construct local dual control volumes from Delaunay triangulations of node support domains.</li><li>Constrain Moving Least Squares operators to satisfy discrete flux balance.</li><li>Embed fracture surfaces using EDFM, with multi-point schemes for non-orthogonal geometry and tensor permeability.</li></ul>
+          <p><b>Evidence signal:</b> The abstract describes numerical tests targeting conservation and spatial accuracy on irregular point distributions, but reports no quantitative results.</p>
+          <p><b>Watch item:</b> Robust implementation requires careful treatment of local control-volume geometry and flux approximations for non-orthogonal or anisotropic cases.</p>
+          <div class="tags"><span>#MeshlessMethods</span> <span>#MassConservation</span> <span>#FracturedReservoirs</span> <span>#ComputationalMechanics</span> <span>#ReservoirSimulation</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>Constitutive Modeling</span><span>arXiv</span><strong>68</strong></div>
         <p class="date">2026-12-29</p>
         <h2>A Tensorial Data-Driven Approach for Damage-Induced Anisotropy</h2>
         <p class="authors">Amirhossein Amiri-Hezaveh, Aryan Tyagi, Jan N. Fuhg, Adrian Buganza Tepole</p>
@@ -115,18 +248,37 @@
         <div class="links"><a href="https://arxiv.org/abs/2612.46138v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.46138v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> A tensorial data-driven framework captures loading-history-dependent damage anisotropy while building key physical constraints into the constitutive model.</p>
-          <p><b>Engineering relevance:</b> The approach supports simulation of direction-dependent stress softening in elastomers and hydrogels, including nonlocal finite element damage analyses.</p>
-          <ul><li>Represent damage with a second-order integrity tensor acting directly on strain measures.</li><li>Build objectivity and polyconvexity into the energy representation, and enforce non-negative dissipation and irreversibility through the damage-potential structure.</li><li>Learn energy and latent integrity histories first, then train the loading function and damage flow potential separately before joint fine-tuning.</li></ul>
-          <p><b>Evidence signal:</b> Evaluation includes three synthetic datasets, multiaxial cyclic experiments on a double-network hydrogel, and a notched-plate mixed finite element analysis with two nonlocal damage fields.</p>
-          <p><b>Watch item:</b> Generalization beyond the evaluated materials and loading histories remains to be established.</p>
+          <p><b>Key insight:</b> A data-driven integrity-tensor model captures loading-history-dependent damage anisotropy while enforcing key physical constraints by construction.</p>
+          <p><b>Engineering relevance:</b> The framework supports simulation of directional stress softening in elastomers and hydrogels under cyclic, multiaxial loading.</p>
+          <ul><li>Represent damage with a second-order integrity tensor acting directly on strain measures.</li><li>Build objectivity and polyconvexity into the energy, with non-negative dissipation and irreversibility enforced through the damage-potential structure.</li><li>Train energy and latent integrity histories first, then the loading function and flow potential, followed by joint fine-tuning.</li></ul>
+          <p><b>Evidence signal:</b> Evaluation includes three synthetic datasets, multiaxial cyclic experiments on a double-network hydrogel, and mixed finite element analysis of a notched plate with two nonlocal damage fields.</p>
+          <p><b>Watch item:</b> Generalization to materials and loading histories beyond those evaluated remains to be established.</p>
           <div class="tags"><span>#AISolidMechanics</span> <span>#ConstitutiveModeling</span> <span>#DamageAnisotropy</span> <span>#PhysicsConstrainedLearning</span> <span>#FiniteElementAnalysis</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Constitutive Modeling</span><span>arXiv</span><strong>70</strong></div>
+        <div class="meta"><span>FEM Surrogates</span><span>arXiv</span><strong>67</strong></div>
+        <p class="date">2026-12-31</p>
+        <h2>Derived rigid bodies in global-coordinate multibody DAEs: hybrid relative-coordinate embedding and single-sweep analytical RNEA linearization</h2>
+        <p class="authors">Zhiwen Xiao, Zhilu Qi, Jiayi Zhou, Gexue Ren</p>
+        <p class="abstract">Global-coordinate differential-algebraic equation (DAE) solvers couple rigid bodies, structural finite elements, contact, and nonholonomic constraints through local interfaces, yet articulated subassemblies introduce large sets of joint coordinates and multipliers. Eliminating tree joints reduces system dimension but couples each descendant to a moving support, where repeated marker queries and numerical differentiation can absorb the linear-solve savings. This paper develops a derived rigid body (DRB) formulation that embeds relative-coordinate subtrees as standard elements attached to any global marker, including eccentric mounts on deforming six-degree-of-freedom (6-DOF) structural finite-element nodes, across product-of-exponentials pairs, principal-ball-rebased $\mathrm{SO}(3)$ spherical joints, affine couplings, $t_0$ rank-revealing QR loop closures, and six-component subtree reaction recovery. A generation-stamped preorder window isolates perturbed evaluations while providing constant-time nominal marker lookup, and a moving-point spatial composite seven-tuple assembles the exact implicit backward differentiation formula tangent across rigid and eccentric 6-DOF finite-element roots in one $O((d_u+m_0)N_u+m_0^2)$ Newton-Euler sweep. On a spatial deployable truss with two pre-twisted Timoshenko ribs, the DAE contracts from $375$ to $119$ unknowns with root reaction norms recovered to $3.20\times 10^{-5}$ normalized root-mean-square deviation. Preorder lookup accelerates loaded-chain residuals by $15.11\times$, while shallow and deep spanning trees of a closed-loop ladder differ by $13.55\times$ in runtime at identical $257$-equation dimension.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.51133v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.51133v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> Embedding articulated subtrees as derived rigid bodies reduces global-coordinate DAE size while preserving moving-support coupling and recovering subtree reactions.</p>
+          <p><b>Engineering relevance:</b> The formulation supports efficient simulation of articulated mechanisms attached to flexible structures, including eccentric mounts on deforming finite-element nodes.</p>
+          <ul><li>Embed relative-coordinate subtrees as standard elements attached to global markers, with joint coupling and loop-closure support.</li><li>Use generation-stamped preorder caching for constant-time nominal marker lookup and isolated perturbed evaluations.</li><li>Assemble the exact implicit BDF tangent in one analytical recursive Newton–Euler sweep.</li></ul>
+          <p><b>Evidence signal:</b> A deployable-truss test reduced DAE unknowns from 375 to 119 with reaction-norm normalized RMS deviation of 3.20×10⁻⁵; preorder lookup accelerated loaded-chain residuals by 15.11×.</p>
+          <p><b>Watch item:</b> Spanning-tree selection strongly affects performance: shallow and deep trees differed by 13.55× in runtime despite identical 257-equation systems.</p>
+          <div class="tags"><span>#MultibodyDynamics</span> <span>#ComputationalMechanics</span> <span>#FiniteElementMethod</span> <span>#DAESolvers</span> <span>#AnalyticalLinearization</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>Constitutive Modeling</span><span>arXiv</span><strong>65</strong></div>
         <p class="date">2026-12-30</p>
         <h2>Optimal fillings and the $Γ$-limit of light structures</h2>
         <p class="authors">Adolfo Arroyo-Rabasa</p>
@@ -134,18 +286,18 @@
         <div class="links"><a href="https://arxiv.org/abs/2612.48733v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.48733v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> As material volume vanishes, the joint Γ-limit of stress and material is governed by the convex envelope of the stress cost restricted to singular symmetric matrices.</p>
-          <p><b>Engineering relevance:</b> The result provides a rigorous limiting model for lightweight elastic design while preserving exact material-volume and load constraints.</p>
-          <ul><li>Derive the joint stress–material Γ-limit for convex superlinear stress costs on Lipschitz domains.</li><li>Construct connected Lipschitz recovery designs satisfying volume and load constraints exactly.</li><li>Extend Beckmann’s formulation to linear PDE constraints using normal and flat A-chains.</li></ul>
-          <p><b>Evidence signal:</b> The abstract reports analytical proofs of Γ-limits and constraint-preserving recovery constructions, with no numerical benchmarks or experimental validation described.</p>
-          <p><b>Watch item:</b> The theory concerns the vanishing-volume limit; practical finite-volume designs still require numerical implementation and validation.</p>
-          <div class="tags"><span>#SolidMechanics</span> <span>#LightweightStructures</span> <span>#GammaConvergence</span> <span>#StructuralOptimization</span> <span>#VariationalMethods</span></div>
+          <p><b>Key insight:</b> The vanishing-volume limit of light elastic structures is governed by the convex envelope of the stress cost restricted to singular symmetric matrices.</p>
+          <p><b>Engineering relevance:</b> The result provides a rigorous limiting framework for material-efficient elastic design while preserving exact material-volume and load constraints.</p>
+          <ul><li>Derive the joint Γ-limit of stress and material on Lipschitz domains.</li><li>Construct connected Lipschitz recovery designs satisfying both constraints exactly.</li><li>Extend Beckmann’s formulation to constant-rank PDE constraints using normal and flat A-chains.</li></ul>
+          <p><b>Evidence signal:</b> The abstract reports analytical Γ-limit and recovery results resolving prior open questions, rather than numerical benchmarks or experimental validation.</p>
+          <p><b>Watch item:</b> The theory describes a vanishing-volume limit; finite-volume design performance and computational implementation are not established in the abstract.</p>
+          <div class="tags"><span>#SolidMechanics</span> <span>#OptimalDesign</span> <span>#GammaConvergence</span> <span>#LightweightStructures</span> <span>#ConstitutiveModeling</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Fracture and Damage</span><span>arXiv</span><strong>70</strong></div>
+        <div class="meta"><span>Fracture and Damage</span><span>arXiv</span><strong>65</strong></div>
         <p class="date">2026-12-30</p>
         <h2>Morphometric Plasticity of Coupled Porous Continua: From Additive Dissipation to Non-Extensive Localization</h2>
         <p class="authors">Manolis Veveakis</p>
@@ -153,18 +305,18 @@
         <div class="links"><a href="https://arxiv.org/abs/2612.48659v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.48659v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> A dimensionless invariant built from four morphological dissipation modes links near-equilibrium linear behavior to non-extensive damage localization without fitted non-extensivity indices.</p>
-          <p><b>Engineering relevance:</b> The framework could help predict collapse and localization in porous rocks under coupled thermal, hydraulic, mechanical, and chemical loading.</p>
-          <ul><li>Construct coupling invariant Phi from the geometric mean of normalized dissipations associated with four 3D Minkowski functionals.</li><li>Use generalized entropy potentials to recover linear thermodynamics near equilibrium and derive instability boundaries far from equilibrium.</li><li>Embed the formulation in thermo-elasto-viscoplasticity using the Coleman–Noll procedure.</li></ul>
-          <p><b>Evidence signal:</b> The abstract reports analytical percolation and blow-up boundaries and mappings to classical rock-collapse stresses, but provides no experimental or numerical validation metrics.</p>
-          <p><b>Watch item:</b> Practical deployment requires reliable measurement or modeling of all four morphological dissipation modes and validation under realistic coupled loading.</p>
-          <div class="tags"><span>#PorousMedia</span> <span>#DamageMechanics</span> <span>#THMCCoupling</span> <span>#NonExtensiveThermodynamics</span> <span>#ComputationalGeomechanics</span></div>
+          <p><b>Key insight:</b> A dimensionless invariant linking four pore-geometry measures makes the transition from linear dissipation to non-extensive localization depend on evolving morphology rather than fitted non-extensivity constants.</p>
+          <p><b>Engineering relevance:</b> The framework could help predict porous-rock collapse and localization under coupled thermal, hydraulic, mechanical, and chemical loading.</p>
+          <ul><li>Construct the coupling invariant Phi from the geometric mean of normalized dissipations associated with four 3D Minkowski functionals.</li><li>Recover linear Extended Irreversible Thermodynamics as Phi approaches zero and derive instability boundaries using a Kaniadakis potential.</li><li>Embed the formulation in thermo-elasto-viscoplasticity through the Coleman–Noll procedure.</li></ul>
+          <p><b>Evidence signal:</b> The abstract reports analytical instability boundaries and connections to classical porous-rock crushing and collapse stresses, but provides no experimental or numerical validation results.</p>
+          <p><b>Watch item:</b> Practical deployment requires reliable measurement or evolution laws for all four morphology-linked dissipation modes and validation of the predicted thresholds.</p>
+          <div class="tags"><span>#SolidMechanics</span> <span>#PorousMaterials</span> <span>#DamageLocalization</span> <span>#THMC</span> <span>#NonExtensiveThermodynamics</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Constitutive Modeling</span><span>arXiv</span><strong>69</strong></div>
+        <div class="meta"><span>Constitutive Modeling</span><span>arXiv</span><strong>64</strong></div>
         <p class="date">2026-12-30</p>
         <h2>Origin of modulus reduction and Bauschinger effect in dual-phase steels</h2>
         <p class="authors">Junhe Lian, Minh Hoang Tran, Rongfei Juan, Simon Vitzthum</p>
@@ -172,18 +324,18 @@
         <div class="links"><a href="https://arxiv.org/abs/2612.48174v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.48174v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Microstructure-induced internal stresses explain the Bauschinger effect, while early reverse yielding of ferrite driven by stress scatter mainly explains modulus reduction.</p>
-          <p><b>Engineering relevance:</b> Capturing these mechanisms can improve springback prediction for dual-phase steel forming.</p>
-          <ul><li>Use full-field crystal plasticity without back stress or damage.</li><li>Calibrate only against in situ diffraction during monotonic loading.</li><li>Analyze phase interactions through force balance and strain compatibility.</li></ul>
+          <p><b>Key insight:</b> Microstructure-induced internal stresses explain the Bauschinger effect, while stress scatter enables early reverse yielding of ferrite that mainly drives apparent modulus reduction.</p>
+          <p><b>Engineering relevance:</b> Capturing these mechanisms can improve constitutive modeling for springback prediction in dual-phase steel forming.</p>
+          <ul><li>Use full-field crystal plasticity without back stress or damage.</li><li>Calibrate only against in situ diffraction under monotonic loading.</li><li>Apply force-balance and strain-compatibility lever rules to interpret phase interactions.</li></ul>
           <p><b>Evidence signal:</b> The calibrated model closely predicts unloading and reverse loading, except for the first unloading.</p>
-          <p><b>Watch item:</b> The first-unloading discrepancy remains a limitation for applications requiring accurate initial unloading response.</p>
-          <div class="tags"><span>#DualPhaseSteel</span> <span>#CrystalPlasticity</span> <span>#Springback</span> <span>#BauschingerEffect</span> <span>#ComputationalMechanics</span></div>
+          <p><b>Watch item:</b> The first-unloading discrepancy warrants validation before relying on the model across forming histories.</p>
+          <div class="tags"><span>#DualPhaseSteel</span> <span>#CrystalPlasticity</span> <span>#BauschingerEffect</span> <span>#Springback</span> <span>#ConstitutiveModeling</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>FEM Surrogates</span><span>arXiv</span><strong>69</strong></div>
+        <div class="meta"><span>FEM Surrogates</span><span>arXiv</span><strong>64</strong></div>
         <p class="date">2026-12-30</p>
         <h2>DeepONet-based robust topology optimization under uncertainty</h2>
         <p class="authors">Jing Li, Olga Mula, Helin Gong, Shengfeng Zhu</p>
@@ -192,17 +344,17 @@
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
           <p><b>Key insight:</b> DeepONet-RTO replaces repeated displacement solves with an online-trained neural operator to accelerate topology optimization under uncertainty.</p>
-          <p><b>Engineering relevance:</b> The approach supports structural designs that balance average compliance with sensitivity to uncertain loads and material properties.</p>
-          <ul><li>Represent the design with a Fourier phase-field network.</li><li>Train DeepONet online without labelled data by minimizing potential energy, predicting displacements across random realizations.</li><li>Use analytic spatial derivatives and predicted displacements to update the design for a weighted mean-and-standard-deviation compliance objective.</li></ul>
-          <p><b>Evidence signal:</b> Across six 2D and 3D benchmarks, designs were close to GPU-parallel FEM-RTO results in most cases, with considerable speedups for large sample sizes and in 3D.</p>
-          <p><b>Watch item:</b> A constant compliance bias leaves standard deviation unchanged, but variation in surrogate error relative to the compliance spread can compromise its accuracy.</p>
-          <div class="tags"><span>#DeepONet</span> <span>#RobustTopologyOptimization</span> <span>#SolidMechanics</span> <span>#PhysicsInformedLearning</span> <span>#UncertaintyQuantification</span></div>
+          <p><b>Engineering relevance:</b> The approach supports structural designs that balance low mean compliance with reduced sensitivity to uncertain loads and material properties.</p>
+          <ul><li>Represent the design with a Fourier phase-field network.</li><li>Train DeepONet online without labelled data by minimizing potential energy, using a shared Fourier-feature spatial basis with analytic derivatives.</li><li>Use predicted displacements to compute sensitivities and update the design for a weighted mean–standard-deviation compliance objective.</li></ul>
+          <p><b>Evidence signal:</b> Across six 2D and 3D benchmarks, designs were close to GPU-parallel FEM-RTO results in most cases, with substantial speed advantages for large sample counts and 3D problems.</p>
+          <p><b>Watch item:</b> Standard-deviation accuracy depends on surrogate-error fluctuations relative to the compliance spread; a constant compliance bias cancels from this term but not from the mean.</p>
+          <div class="tags"><span>#DeepONet</span> <span>#TopologyOptimization</span> <span>#SolidMechanics</span> <span>#UncertaintyQuantification</span> <span>#ScientificMachineLearning</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Constitutive Modeling</span><span>arXiv</span><strong>68</strong></div>
+        <div class="meta"><span>Constitutive Modeling</span><span>arXiv</span><strong>63</strong></div>
         <p class="date">2026-12-30</p>
         <h2>Mixed finite element discretizations and BDDC preconditioners for the extracellular--membrane--intracellular model</h2>
         <p class="authors">Hanyu Chu, Miroslav Kuchta, Luca Franco Pavarino, Stefano Zampini</p>
@@ -210,18 +362,18 @@
         <div class="links"><a href="https://arxiv.org/abs/2612.48445v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.48445v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> A compatible two-field mixed formulation reproduces the three-field EMI bulk solution, while a constraint-preserving BDDC preconditioner enables robust large-scale solves.</p>
-          <p><b>Engineering relevance:</b> The approach supports scalable simulations of electrical conduction across intracellular, membrane, and extracellular regions in cellular tissue.</p>
-          <ul><li>Compare two two-field formulations with a three-field formulation retaining membrane potential as a Lagrange multiplier.</li><li>Discretize current density with lowest-order Raviart–Thomas elements and bulk potentials with piecewise constants.</li><li>Use balance- and membrane-constraint-preserving BDDC averaging, with adaptive coarse spaces and a three-level extension.</li></ul>
-          <p><b>Evidence signal:</b> Two- and three-dimensional tests show first-order spatial convergence for the three-field scheme and solver robustness across time steps of 10⁻⁶–0.05 and conductivity contrasts exceeding 10⁶, with weak scaling tested up to 16,384 MPI processes.</p>
-          <p><b>Watch item:</b> Formulation choice matters: the previous-potential-jump scheme shows growing errors as time steps shrink at fixed mesh size, while two-/three-field equivalence requires compatible initial flux.</p>
+          <p><b>Key insight:</b> A compatible two-field mixed EMI scheme reproduces the bulk fields of a three-field formulation, while constraint-preserving BDDC enables robust parallel solution.</p>
+          <p><b>Engineering relevance:</b> The approach supports scalable simulations of electrical conduction across intracellular, membrane, and extracellular regions with large conductivity contrasts.</p>
+          <ul><li>Compare three mixed formulations using lowest-order Raviart–Thomas currents and piecewise-constant bulk potentials.</li><li>Establish two-field/three-field bulk equivalence for compatible initial flux and demonstrate first-order spatial convergence of the three-field scheme.</li><li>Construct current-balance- and membrane-constraint-preserving BDDC with adaptive coarse spaces and a three-level variant.</li></ul>
+          <p><b>Evidence signal:</b> Two- and three-dimensional tests cover time steps from 10⁻⁶ to 0.05 and conductivity contrasts exceeding 10⁶; weak-scaling experiments reach 16,384 MPI processes.</p>
+          <p><b>Watch item:</b> The previous-potential-jump scheme deteriorates as time steps shrink at fixed mesh size; the BDDC bound requires stated regularity and trace-compatibility assumptions.</p>
           <div class="tags"><span>#EMIModel</span> <span>#MixedFiniteElements</span> <span>#BDDC</span> <span>#DomainDecomposition</span> <span>#HighPerformanceComputing</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Constitutive Modeling</span><span>arXiv</span><strong>68</strong></div>
+        <div class="meta"><span>Constitutive Modeling</span><span>arXiv</span><strong>63</strong></div>
         <p class="date">2026-12-29</p>
         <h2>Solver-Free Adaptive Mesh Generation via Solution-Aware Sizing</h2>
         <p class="authors">Luping Li, Xing Su, Zhongming Jin, Xian-Sheng Hua</p>
@@ -229,18 +381,18 @@
         <div class="links"><a href="https://arxiv.org/abs/2612.45899v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.45899v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> MAAS learns refinement-point locations and local element sizes to generate solution-aware adaptive meshes without an online PDE solve.</p>
-          <p><b>Engineering relevance:</b> The approach can accelerate finite element mesh preparation while improving resolution in regions important to stress and heat-flux accuracy.</p>
-          <ul><li>Predict sizing-point positions and local element sizes from CAD geometry and boundary conditions in one pass.</li><li>Jointly train positions and sizes through sizing-field reconstruction, with a learned physical response guiding size prediction.</li><li>Use a standard mesh generator to build the adaptive mesh from the predicted sizing field.</li></ul>
-          <p><b>Evidence signal:</b> Across six 3D elasticity and heat-conduction benchmarks, MAAS reports 14.75% lower estimated discretization error at matched element counts and 66.1% less total mesh generation time than the strongest learned baseline.</p>
-          <p><b>Watch item:</b> Generalization is reported for unseen geometry–boundary-condition combinations, but reliability beyond the evaluated benchmark settings remains unestablished.</p>
-          <div class="tags"><span>#AdaptiveMeshing</span> <span>#SolidMechanics</span> <span>#FiniteElementAnalysis</span> <span>#ScientificMachineLearning</span> <span>#ComputationalEngineering</span></div>
+          <p><b>Key insight:</b> MAAS predicts solution-aware mesh sizing in one pass, concentrating refinement without an online PDE solve.</p>
+          <p><b>Engineering relevance:</b> For 3D elasticity and heat conduction, MAAS can accelerate adaptive meshing while improving accuracy at matched element counts.</p>
+          <ul><li>Predict sizing-point locations and local element sizes from CAD geometry and boundary conditions.</li><li>Jointly train point positions and sizes through sizing-field reconstruction, using a learned physical response to guide size prediction.</li><li>Pass the predicted sizing field to a standard mesh generator.</li></ul>
+          <p><b>Evidence signal:</b> Across six 3D benchmarks, MAAS reports 14.75% lower estimated discretization error at matched element counts and 66.1% less total mesh generation time than the strongest learned baseline.</p>
+          <p><b>Watch item:</b> Generalization beyond the evaluated geometries, boundary conditions, and physics requires validation before engineering deployment.</p>
+          <div class="tags"><span>#AdaptiveMeshing</span> <span>#FiniteElementAnalysis</span> <span>#AISolidMechanics</span> <span>#ScientificMachineLearning</span> <span>#ComputationalEngineering</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>FEM Surrogates</span><span>arXiv</span><strong>68</strong></div>
+        <div class="meta"><span>FEM Surrogates</span><span>arXiv</span><strong>63</strong></div>
         <p class="date">2026-12-27</p>
         <h2>The enriched spectral discrete element method: a variational framework for deformable particle systems</h2>
         <p class="authors">Y. T. Feng</p>
@@ -248,164 +400,12 @@
         <div class="links"><a href="https://arxiv.org/abs/2612.43844v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.43844v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> eS-DEM extends rigid-particle DEM with compact deformation modes and local contact enrichment, coupling contacts through each particle’s compliance.</p>
-          <p><b>Engineering relevance:</b> The framework captures deformation-driven changes in particle settlement, contact interactions and packing stress that rigid-particle models can miss.</p>
-          <ul><li>Combine global deformation and local contact enrichment, subtracting their shared response to avoid double counting.</li><li>Derive rigid motion and deformational degrees of freedom from virtual work or a frictionless energy formulation.</li><li>Use spherical harmonics to represent particle shape, elastic fields and contact pressures.</li></ul>
-          <p><b>Evidence signal:</b> Enrichment predicts sphere settlement of 5.9% of diameter versus 6.1% with FEM; grain contact forces agree within 0.5% of BEM, while 10,000-particle packings show 40–45% higher axial stress than Hertz predictions at 20% compression.</p>
-          <p><b>Watch item:</b> The formulation assumes elastic, frictionless particles, and accurate contact forces do not guarantee accurate interaction stiffnesses: one tested mode set underestimated them by 60–72%.</p>
-          <div class="tags"><span>#ComputationalMechanics</span> <span>#DiscreteElementMethod</span> <span>#DeformableParticles</span> <span>#SpectralMethods</span> <span>#ContactMechanics</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>FEM Surrogates</span><span>arXiv</span><strong>66</strong></div>
-        <p class="date">2026-12-30</p>
-        <h2>Robust $H(\mathrm{div})$-Conforming Splitting Schemes for the Incompressible Navier--Stokes Equations</h2>
-        <p class="authors">Natalia Nebulishvili, Dominik T. Still, Katharina Kormann, Martin Kronbichler, Wolfgang A. Wall, Richard Schussnig</p>
-        <p class="abstract">This work establishes a higher-order $H(\mathrm{div})$-conforming consistent splitting method for the incompressible Navier--Stokes equations. The formulation combines Raviart--Thomas finite elements for the velocity with a discontinuous pressure approximation, and decouples the Navier--Stokes system. The resulting scheme allows for consecutive solution of the momentum and pressure updates, avoiding a saddle-point system with a minimal number of steps, features consistent boundary conditions, and offers efficient linearization variants. Compared to projection schemes, no splitting error is observed, allowing for arbitrarily high-order time integration. The $H(\mathrm{div})$-conforming approach shows good energy conservation properties, and yields less degrees of freedom than related $L^2$-conforming method of comparable order using the same number of cells. Numerical experiments with an analytical solution demonstrate the expected spatial convergence rates and temporal convergence up to third order, decreasing divergence errors under time-step refinement, and robustness under mesh deformation. Benchmark problems, such as the 3D Taylor--Green vortex and the Orr--Sommerfeld stability problem, are utilized to further assess the method for transitional flows and the evolution of small perturbations.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.47581v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.47581v1" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> A higher-order H(div)-conforming splitting scheme decouples incompressible Navier–Stokes momentum and pressure updates, with no observed splitting error.</p>
-          <p><b>Engineering relevance:</b> The method supports accurate incompressible-flow simulation while avoiding a coupled saddle-point solve and using fewer degrees of freedom than a comparable L²-conforming approach.</p>
-          <ul><li>Pair Raviart–Thomas velocity elements with a discontinuous pressure approximation.</li><li>Solve momentum and pressure updates consecutively with consistent boundary conditions.</li><li>Use high-order time integration and efficient linearization variants.</li></ul>
-          <p><b>Evidence signal:</b> Analytical-solution tests show expected spatial convergence, temporal convergence through third order, decreasing divergence errors under time-step refinement, and mesh-deformation robustness; Taylor–Green vortex and Orr–Sommerfeld benchmarks further assess transitional-flow behavior.</p>
-          <p><b>Watch item:</b> Although the formulation supports arbitrarily high temporal order, the abstract reports numerical convergence only through third order.</p>
-          <div class="tags"><span>#ComputationalFluidDynamics</span> <span>#FiniteElementMethods</span> <span>#IncompressibleFlow</span> <span>#HighOrderMethods</span> <span>#NavierStokes</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>Fracture and Damage</span><span>arXiv</span><strong>66</strong></div>
-        <p class="date">2026-12-28</p>
-        <h2>Proximal Galerkin for Poroelastic Phase-Field Fracture</h2>
-        <p class="authors">Sanghyun Lee, Brendan Keith, Thomas Wick</p>
-        <p class="abstract">We develop a proximal Galerkin method for fluid-driven fracture in a poroelastic medium, in which the phase field is subject to two constraints: it must remain in $[0,1]$, and it must be non-increasing in time, the latter expressing the irreversibility of fracture. A latent variable transforms the bound-constrained phase-field problem into a sequence of smooth saddle-point problems whose iterates are feasible by construction and whose limit does not depend on any additional parameter. The method is placed inside a fixed-stress coupling of flow and mechanics, in which the pressure and the displacement enter the phase-field problem through a single crack-driving coefficient. As the fracture is pressurized, this coefficient grows by orders of magnitude and, through the pressure coupling, may change sign, so that the reduced system loses definiteness. The proximal iteration is designed for these two properties: the inner residual is measured in units of the phase-field update, so that its stopping test does not weaken as the proximity parameter grows; the proximity parameter is continued across the fixed-stress iterations; and the latent variable is seeded, and each proximal subproblem started, so that a node held at a bound can leave it. On adaptively refined meshes, the degrees of freedom constrained by hanging nodes are excluded from the latent system. Two examples in two dimensions, a single fracture and joining and branching fractures, compare the method with a primal--dual active-set reference. The two solvers compute the same fractures, but the proximal Galerkin iterates remain in the admissible set at every iteration, also on the adaptively refined meshes, whereas the active-set iterates become admissible only at convergence. The number of proximal iterations is independent of the mesh size and unchanged for a quadratic phase field.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.44372v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.44372v1" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> A latent-variable proximal Galerkin method keeps phase-field fracture iterates within [0,1] and enforces fracture irreversibility at every iteration.</p>
-          <p><b>Engineering relevance:</b> The approach supports constraint-consistent simulation of fluid-driven fracture in poroelastic media, including on adaptively refined meshes.</p>
-          <ul><li>Transform phase-field constraints into smooth saddle-point subproblems using a latent variable.</li><li>Embed the solver in fixed-stress flow–mechanics coupling with proximity-parameter continuation.</li><li>Scale stopping tests by phase-field updates and initialize latent variables to allow release from bounds.</li></ul>
-          <p><b>Evidence signal:</b> Two 2D examples matched primal–dual active-set fracture predictions while maintaining admissible iterates; proximal iteration counts were mesh-independent and unchanged for a quadratic phase field.</p>
-          <p><b>Watch item:</b> Implementation must handle sign-changing crack-driving coefficients and exclude hanging-node-constrained degrees of freedom from the latent system.</p>
-          <div class="tags"><span>#ComputationalMechanics</span> <span>#PhaseFieldFracture</span> <span>#Poroelasticity</span> <span>#ProximalGalerkin</span> <span>#AdaptiveMeshing</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>Fracture and Damage</span><span>arXiv</span><strong>65</strong></div>
-        <p class="date">2026-12-29</p>
-        <h2>A unified theory of variational damage models: parameter space, duality, probabilistic representation and energy filtering</h2>
-        <p class="authors">Huilong Ren, Xiaoying Zhuang, Timon Rabczuk</p>
-        <p class="abstract">In the variational damage model (VDM) the energy functional contains the damage variable but not its gradient. The damage variable can therefore be eliminated at the material point, and the displacement remains the sole primary field. This paper establishes a unified theory of such models. Degradation and crack functions constructed from incomplete Beta functions yield a four-parameter family with an elementary damage evolution law. Two exponents determine whether damage evolves continuously, evolves with a jump, or leads to brittle failure, and every member with continuous damage evolution exhibits a single stress peak. The class of all VDMs is then characterised: the effective energy densities are in one-to-one correspondence with probability laws of unit mean. This correspondence implies a duality between stored energy and damage resistance, sharp bounds on the damage threshold and the tensile strength, and the identification of a model from a measured softening curve. The local model is ill posed owing to strain softening. A self-adjoint filter that acts on the energy density inside the functional provides the regularisation and preserves the variational structure and all results at the material point. Minimisers exist in each time step, finite element minimisers converge, and a single calibration of the length parameters holds for all models and leads to the Griffith energy in the limit of vanishing filter radius. Straight, curved and twisting cracks are compared with phase-field computations, sharp-crack analyses and experiments.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.46901v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.46901v1" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> A unified variational damage theory links local damage laws to unit-mean probability distributions and regularises strain softening through energy filtering.</p>
-          <p><b>Engineering relevance:</b> Eliminating damage locally leaves displacement as the sole primary field, while a shared length-scale calibration connects the model family to Griffith fracture energy.</p>
-          <ul><li>Construct a four-parameter family using incomplete Beta functions to describe continuous, jump-like or brittle damage evolution.</li><li>Characterise models through probability laws, energy–resistance duality and identification from measured softening curves.</li><li>Apply a self-adjoint energy-density filter that preserves variational structure and material-point results.</li></ul>
-          <p><b>Evidence signal:</b> The abstract reports proofs of incremental minimiser existence and finite-element minimiser convergence, plus comparisons of straight, curved and twisting cracks with phase-field computations, sharp-crack analyses and experiments.</p>
-          <p><b>Watch item:</b> The unfiltered local model is ill posed under strain softening; implementation must preserve the self-adjoint filter and its variational consistency.</p>
-          <div class="tags"><span>#ComputationalMechanics</span> <span>#VariationalDamage</span> <span>#FractureMechanics</span> <span>#EnergyFiltering</span> <span>#FiniteElementMethod</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>FEM Surrogates</span><span>arXiv</span><strong>64</strong></div>
-        <p class="date">2026-12-30</p>
-        <h2>HX preconditioners for symmetric-matrix-valued problems in $H(\operatorname{div})$ with applications to planar elasticity</h2>
-        <p class="authors">Addison Cartmell, Jay Gopalakrishnan, Will Pazner</p>
-        <p class="abstract">We describe and analyze a Hiptmair-Xu preconditioner for symmetric-matrix-valued problems in $H(\operatorname{div})$. The preconditioner uses symmetric-matrix-valued $H^1$-conforming and scalar $H^2$-conforming finite element spaces as auxiliary spaces. The construction is applicable to a wide range of elements, requiring only four mild assumptions that are satisfied by many elements in the literature, among them the Johnson-Mercier, Arnold-Douglas-Gupta, Arnold-Winther, Hu-Zhang, and Huang-Zhang-Zhou-Zhu elements. We use properties of the discrete elasticity complex to prove robustness of the preconditioner with respect to mesh size and mass-weighting parameter. A practical algorithm can be constructed by using multigrid approximations for the auxiliary space solvers. Numerical experiments corroborate the theoretical results. We demonstrate the effectiveness of the preconditioner on a linear elasticity problem in the Hellinger-Reissner formulation in the nearly incompressible regime.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.47767v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.47767v1" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> A Hiptmair–Xu auxiliary-space preconditioner for symmetric-matrix-valued H(div) problems is provably robust with respect to mesh size and the mass-weighting parameter.</p>
-          <p><b>Engineering relevance:</b> The method supports efficient finite element solution of planar elasticity, including nearly incompressible problems in the Hellinger–Reissner formulation.</p>
-          <ul><li>Use symmetric-matrix-valued H¹ and scalar H² conforming finite element auxiliary spaces.</li><li>Establish robustness through the discrete elasticity complex under four assumptions on the elements.</li><li>Approximate auxiliary-space solvers with multigrid for practical implementation.</li></ul>
-          <p><b>Evidence signal:</b> Numerical experiments corroborate the theoretical results and demonstrate effectiveness for nearly incompressible linear elasticity; the abstract provides no quantitative benchmarks.</p>
-          <p><b>Watch item:</b> Implementation requires suitable H¹ and H² auxiliary spaces and effective multigrid solvers, with the chosen elements satisfying the four assumptions.</p>
-          <div class="tags"><span>#ComputationalMechanics</span> <span>#FiniteElementMethods</span> <span>#Preconditioning</span> <span>#Multigrid</span> <span>#NearlyIncompressibleElasticity</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>Constitutive Modeling</span><span>arXiv</span><strong>62</strong></div>
-        <p class="date">2026-12-30</p>
-        <h2>StreamDNA: Zero-Retrain Scaling, Activity-Normalized Plasticity, and Event-Driven Metabolic Digital Phylogeny from a 1-KB Two-Cell Genome</h2>
-        <p class="authors">Yaonan Qu</p>
-        <p class="abstract">Can an evolved local learning rule transfer to larger networks and unfamiliar bodies without retraining? We study five generations of StreamDNA using three evolutionary seeds per arm. Widening a frozen 2,560-byte rule from 64 to 2,048 units per hidden layer raises vision accuracy from 74.5% to 100.0% and distractor memory from 58.3% to 93.1%. Dual eligibility traces support 15-step one-shot attribution even after removing a motor gate and a consolidation multiplier (62.5 +/- 23.3%, mean +/- sample SD). We then evolve a vertex and an edge rule across six simulated 2D environments. With activity-normalized currents and updates and one dendritic scalar, adding hidden neurons still reduces mean final-stage fitness under extensive metabolic costs (v9.3). With pool-normalized event costs and revised sensors (v9.4), expanding from 48 to 64 slots and from zero to eight initially active hidden neurons improves fitness by 8.17 points on a paired 64-world prefix (1.22 without the messenger). A local CPU replay yields 5.72 points. The contrast is sensitive to numerical environment and does not isolate the effect of energy pricing. In MuJoCo, all six champions retain a ball throughout 768 hand episodes, matching a static cradle. After disabling one leg&#x27;s actuators, two champions benefit from continued plasticity. All six quadruped mean scores fall below static standing. Deep-crevice extraction and cooperative shell fracture remain unsolved.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.47639v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.47639v1" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Frozen local learning rules can benefit from larger networks without retraining, but gains depend on task, activity normalization, and metabolic cost design.</p>
-          <p><b>Engineering relevance:</b> Local plasticity offers a potential route to adaptive embodied controllers, though the reported simulations do not establish robust mechanical manipulation or locomotion.</p>
-          <ul><li>Evolve compact local learning rules over five generations using three evolutionary seeds per arm.</li><li>Widen frozen networks and test dual eligibility traces for delayed one-shot attribution.</li><li>Evaluate vertex–edge rules in six 2D environments and champions in MuJoCo manipulation and locomotion tasks.</li></ul>
-          <p><b>Evidence signal:</b> Widening from 64 to 2,048 units per hidden layer raised vision accuracy from 74.5% to 100.0% and distractor memory from 58.3% to 93.1%, while all six quadruped champions scored below static standing.</p>
-          <p><b>Watch item:</b> Embodied scaling gains were sensitive to the numerical environment and did not isolate energy-pricing effects; deep-crevice extraction and cooperative shell fracture remained unsolved.</p>
-          <div class="tags"><span>#LocalPlasticity</span> <span>#EvolutionaryLearning</span> <span>#EmbodiedAI</span> <span>#AdaptiveControl</span> <span>#ComputationalMechanics</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>Constitutive Modeling</span><span>arXiv</span><strong>62</strong></div>
-        <p class="date">2026-12-29</p>
-        <h2>A Systematic Study of Long-Context Streaming Audiovisual Memory Representations for Embodied Agents</h2>
-        <p class="authors">Haochen Zhang, Sachit Mahajan, Omid Alizadeh, Richard Kim, Yonatan Bisk, Luca Carlone</p>
-        <p class="abstract">Long-term embodied agents operation requires a persistent memory they can update in real time and query for reasoning. Scaling this memory to a deployed system however, remains challenging due to finite storage, increasing multimodal context, and latency constraints. Thus we ask, what makes a useful memory representation for embodied agents? Recent work has proposed many ways to represent memory, yet their evaluations are primarily focused on one or two metrics, and often in a full-context non-streaming manner, making it difficult to compare. Instead, we implement a systematic evaluation protocol across existing representation paradigms by defining a set of necessary key performance indicators and corresponding probes. We organize existing streaming audiovisual memory methods into a taxonomy of implicit, raw, structured, and hybrid paradigms, and select representative state-of-the-art methods per category. Then, we measure memory fidelity in terms of accuracy, retention, reinforcement, and plasticity, as well as efficiency-related indicators such as storage, read and write latency. Applying this evaluation protocol, we find clear tradeoffs between fidelity and efficiency across different representations and identify gaps in the state of the art. Finally, we target the best holistic method to identify its memory retention bottlenecks and design an extension which improves retention while maintaining efficient operation.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.47401v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.47401v1" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Streaming audiovisual memory for embodied agents involves tradeoffs between fidelity and efficiency, with no single representation established as best across all indicators.</p>
-          <p><b>Engineering relevance:</b> The study informs memory design for continuously operating embodied agents, rather than solid mechanics or constitutive modeling.</p>
-          <ul><li>Classify memory representations as implicit, raw, structured, or hybrid.</li><li>Evaluate representative methods using streaming probes for fidelity, storage, and read/write latency.</li><li>Identify retention bottlenecks in the best holistic method and extend it to improve retention.</li></ul>
-          <p><b>Evidence signal:</b> The abstract reports systematic evaluation of accuracy, retention, reinforcement, plasticity, storage, and latency, but provides no dataset details or numerical results.</p>
-          <p><b>Watch item:</b> Deployment suitability requires checking quantitative results and hardware-specific latency and storage costs.</p>
-          <div class="tags"><span>#EmbodiedAI</span> <span>#StreamingMemory</span> <span>#MultimodalLearning</span> <span>#MemoryEvaluation</span> <span>#EfficientAI</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>Constitutive Modeling</span><span>arXiv</span><strong>61</strong></div>
-        <p class="date">2026-12-28</p>
-        <h2>Unifying seismic measurements reveals computational plasticity in a large language model</h2>
-        <p class="authors">Zicheng Gai, Jiahao Zhao, Jingyi Wang, Jiale Tang, Nan Xu, Daniel Dajun Zeng</p>
-        <p class="abstract">A central goal of scientific machine learning is to translate complex observations into quantitative descriptions of the physical world. Here we pursue this goal in seismology with SeisAct, a single model that unifies diverse seismic measurements. SeisAct combines high-resolution waveform features with contextual representations learned by a pretrained large language model. Across seven core measurements on five datasets, SeisAct achieves state-of-the-art performance overall, ranking first or second on 14 of 17 metrics and on 15 with token-guided correction. Its frozen representations further enable generalization beyond the original supervision. Surprisingly, increasing backbone size from 0.6 to 4 billion parameters yields no consistent improvement in measurement accuracy. This finding motivates mechanistic experiments that reveal pronounced computational plasticity, whereby models sustain similar accuracy despite substantial changes in component importance with initialization, network topology and training history. SeisAct responds rapidly to natural-language requests, enabling the integration of learned scientific perception with general-purpose reasoning. Together, these findings suggest a division of labor in scientific machine learning between Science System 1 models that make verifiable measurements directly from observations and Science System 2 models that select and interpret them.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.44155v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.44155v1" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> SeisAct unifies seismic measurements using waveform features and a pretrained language model, maintaining similar accuracy despite substantial shifts in internal component importance.</p>
-          <p><b>Engineering relevance:</b> The approach could support seismic monitoring by connecting quantitative waveform measurements with natural-language requests and interpretation.</p>
-          <ul><li>Combine high-resolution waveform features with pretrained language-model representations.</li><li>Train one model for seven core seismic measurements and test frozen representations beyond the original supervision.</li><li>Probe computational plasticity across initialization, network topology and training history.</li></ul>
-          <p><b>Evidence signal:</b> Across five datasets, SeisAct ranks first or second on 14 of 17 metrics, rising to 15 with token-guided correction; scaling from 0.6 to 4 billion parameters yields no consistent accuracy improvement.</p>
-          <p><b>Watch item:</b> The abstract evaluates seismic measurement, not solid-mechanics constitutive modeling; transfer to constitutive prediction remains unestablished.</p>
-          <div class="tags"><span>#ScientificMachineLearning</span> <span>#Seismology</span> <span>#SeismicMonitoring</span> <span>#LargeLanguageModels</span> <span>#ComputationalPlasticity</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>Constitutive Modeling</span><span>arXiv</span><strong>61</strong></div>
-        <p class="date">2026-12-27</p>
-        <h2>Quantitative Kinetics of Six Simultaneous Plastic Strain-Induced Phase Transformations between Ge-I, II, and III under High Pressures</h2>
-        <p class="authors">Mrinmay Sahu, Sorb Yesudhas, Valery I. Levitas, Achyut Dhar, Dean Smith, Changyong Park</p>
-        <p class="abstract">Surprising results were obtained for plastic strain-induced PTs in Ge under compression and torsion of Ge-I at 1 RPH in a Rotational Diamond Anvil Cell. Ge-II appeared at applied pressure of 1.5 GPa, instead of 10.6 GPa under hydrostatic loading. Pressure in Ge-II is 9.1 GPa, i.e., 7.6 GPa higher than 1.5 GPa, which confirms nucleation at a strong stress concentrator at the tip of dislocation pileup. Ge-III appeared at torsion at 4.7 GPa as a reverse PT from Ge-II in the region of tensile stresses at the tip of dislocation pileup, with pressure 3.3 GPa lower than in Ge-II. Ge-III reached steady volume fraction $c_3$=0.13-16 at 5.1-6.8 GPa, and sharply grew to $c_3$=0.77 at torsion above 7.2 GPa. Developed mechanism-based kinetic equations for 6 direct-reverse PTs between 3 Ge phases perfectly describe experiments and give a deep insight into the rich &quot;life&quot; hidden from net measurements. Pressure axis is divided into 6 intervals by the PT pressures $p_ε^{i\to j}$ for initiation of strain-induced PT from phase i to j, and all rates of individual PT i-&gt;j are found. For $p_ε^{1\to2}=1.17&lt;p_{av}&lt;p_ε^{3\to2}=3.32$ GPa, direct-reverse Ge-I&lt;-&gt;II and cyclic Ge-I-&gt;II-&gt;III-&gt;I PTs are revealed, resulting in $c_2$=0.01 and experimentally undetectable $c_3$. For $p_ε^{3\to2}&lt;p_{av}&lt;p_ε^{3\to1}=4.92$ GPa, Ge-III-&gt;II adds, reaching $c_2=c_3=0.03$. Above 4.92 GPa, Ge-III-&gt;I PT stops, leading to $c_3$=0.13-16. Above $p_ε^{1\to3}=6.60$ GPa, Ge-I-&gt;III PT starts, bringing $c_3$=0.72-0.77 for 7.5-8.4 GPa, and above 10.6 GPa, PT to Ge-II is completed. Multiple hidden PTs lead to significant transformation-induced plasticity. Strain-controlled kinetic model predicts how to manipulate loading path for desired final phases and is a quantitative basis for developing economic defect-induced synthesis of nanostructured materials, ductile regimes of machining, and friction.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.43220v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.43220v1" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Plastic strain enables low-pressure transformations among three germanium phases, while a six-path kinetic model reveals simultaneous forward, reverse, and cyclic transformations hidden in net phase measurements.</p>
-          <p><b>Engineering relevance:</b> The model could guide loading paths for defect-assisted material synthesis, ductile machining, and friction processes by controlling final phase fractions.</p>
-          <ul><li>Compress and twist Ge-I in a rotational diamond anvil cell at 1 revolution per hour.</li><li>Develop mechanism-based, strain-controlled kinetics for all six directed transformations among Ge-I, Ge-II, and Ge-III.</li><li>Use pressure-dependent initiation thresholds to resolve individual transformation rates.</li></ul>
-          <p><b>Evidence signal:</b> The abstract reports close agreement with experiments: Ge-II appears at 1.5 GPa applied pressure versus 10.6 GPa under hydrostatic loading, and the Ge-III volume fraction rises to about 0.77 above 7.2 GPa during torsion.</p>
-          <p><b>Watch item:</b> Hidden transformation rates are model-inferred; the abstract provides no uncertainty estimates or independent validation across other loading rates and geometries.</p>
-          <div class="tags"><span>#SolidMechanics</span> <span>#PhaseTransformations</span> <span>#ConstitutiveModeling</span> <span>#HighPressureMaterials</span> <span>#Plasticity</span></div>
+          <p><b>Key insight:</b> eS-DEM extends rigid-particle DEM with compact deformation modes and local contact enrichment, coupling contacts through each particle’s elastic compliance.</p>
+          <p><b>Engineering relevance:</b> The framework offers a reduced-order route to modelling deformable granular systems where rigid-particle contact laws can miss substantial stiffness and stress changes.</p>
+          <ul><li>Combine global particle deformation with local contact enrichment, subtracting their shared response to avoid double counting.</li><li>Use spherical harmonics to represent shape, generate elastic fields and expand contact pressure.</li><li>Derive rigid-motion and deformation equations consistently from virtual work or a frictionless energy formulation.</li></ul>
+          <p><b>Evidence signal:</b> Tests report sphere settlement of 5.9% of diameter versus 6.1% with finite elements, grain contact forces within 0.5% of a boundary-element reference, and packing stresses 40–45% above Hertz predictions at 20% compression.</p>
+          <p><b>Watch item:</b> The formulation is limited to elastic, frictionless contact, and accurate contact forces do not guarantee accurate interaction stiffnesses: one tested mode set underestimated them by 60–72%.</p>
+          <div class="tags"><span>#SolidMechanics</span> <span>#DiscreteElementMethod</span> <span>#ReducedOrderModeling</span> <span>#GranularMaterials</span> <span>#ComputationalMechanics</span></div>
         </section>
       </article>
     </section>

@@ -1,0 +1,84 @@
+{
+  "repo_title": "AI Solid Mechanics",
+  "period": "month",
+  "label": "2026-12",
+  "author": "William Sun with help from OpenAI",
+  "paper_count": 221,
+  "analysis": {
+    "author": "William Sun with help from OpenAI",
+    "period": "2026-12",
+    "executive_summary": "The supplied December 2026 papers portray AI solid mechanics moving toward physically constrained constitutive learning, larger simulation surrogates, and closer integration with numerical engineering workflows. Prominent directions include discovering history-dependent material states from microstructure, embedding thermodynamic restrictions directly into learned models, and predicting complex manufacturing and crash responses despite changing geometry and contact. Differentiable finite element model updating connects indirect measurements to material identification, while learned meshing, neural subdomain solvers, and engineering-agent benchmarks broaden AI's role beyond response prediction. Conventional advances in solvers, contact, homogenization, and fracture remain important foundations rather than AI contributions themselves. These conclusions are based solely on the provided metadata and frequently truncated abstracts; broad generalization, speedup, and reliability claims cannot be independently established from this material.",
+    "major_themes": [
+      "Physical admissibility by construction: constitutive architectures and data-driven formulations explicitly address dissipation, objectivity, polyconvexity, and angular-momentum balance.",
+      "Microstructure-to-response learning: graph representations connect granular contacts and polymer connectivity to internal variables and constitutive behavior.",
+      "Surrogates for evolving geometry: manufacturing and crash models tackle remeshing, large deformation, progressive folding, and contact through fixed-grid or learned latent representations.",
+      "Differentiable inverse mechanics: coupled finite element model updating identifies material potentials and damage-dependent properties from structural forces or electrical resistance.",
+      "AI within the numerical pipeline: learned mesh adaptation and local solver approximations complement advances in matrix-free methods, multigrid, and preconditioning.",
+      "Reliability beyond prediction error: uncertainty quantification, structural novelty, simulation-setup bias, and retraining economics receive explicit attention.",
+      "Broader automation and scale: vehicle-level models, multiphysics foundation-model proposals, and engineering-agent benchmarks expand the scope of AI-assisted simulation."
+    ],
+    "notable_papers": [
+      {
+        "title": "Crashtral: A Foundation Model for Full-Vehicle Crash Simulation",
+        "why_it_matters": "Targets frontal full-vehicle crash prediction across vehicles and variations in geometry, materials, and thickness. The reported dataset of 55,000 simulations, including 40,000 for pretraining, represents a substantial scaling effort, although the supplied abstract does not provide enough evaluation detail to assess the claimed generalization."
+      },
+      {
+        "title": "Discovering conditioned inelastic neural materials by finite element model updating: Designing hydrogels with desired mechanical functions",
+        "why_it_matters": "Embeds composition-conditioned input-convex neural energy and dissipation potentials into finite element model updating with adjoint gradients. It addresses the practically important problem of identifying history-dependent materials from structural forces rather than directly observed material stresses."
+      },
+      {
+        "title": "Discovering internal states for multi-scale constitutive modelling of granular materials",
+        "why_it_matters": "GraCoLE combines contact-graph neural networks, symbolic regression, and continuum thermodynamics to discover internal variables, evolution laws, and explicit free-energy functions. Separating constitutive discovery from calibration offers a route toward microstructure-informed models usable with macroscopic measurements."
+      },
+      {
+        "title": "Topology-Aware Neural Graph Operator (TANGO): Learning the topology-mechanics map of disordered polymer networks",
+        "why_it_matters": "Maps polymer connectivity and strain to stress response, covering elasticity, strain hardening, and fracture with predictive uncertainty. Its attention to structural novelty makes applicability limits part of the modeling problem."
+      },
+      {
+        "title": "Operator Thermomechanical Dissipation: A Continuous-Time Thermodynamically Closed Constitutive Neural Operator with Tetrahedral Directional Memory",
+        "why_it_matters": "Proposes a continuous-time recurrent constitutive operator whose computational structure is designed to guarantee nonnegative dissipation. Querying and restarting fixed weights on different time grids addresses a key limitation of fixed-step learned material updates; numerical robustness still requires detailed assessment."
+      },
+      {
+        "title": "Statistical model distillation for discovery of inelastic constitutive models with quantified uncertainty",
+        "why_it_matters": "Infers joint material-parameter distributions using Gaussian-process response information, normalizing flows, and Wasserstein matching. This shifts constitutive identification beyond a single best-fit parameter set toward uncertainty-aware predictions."
+      },
+      {
+        "title": "What Parameter and Boundary-Operator Revisions Cost a Physics-Informed Surrogate: Break-Even Reuse in Composite Cure-Cycle Optimization",
+        "why_it_matters": "Examines retraining and amortization when physics or boundary conditions change. It frames practical acceleration in terms of total workflow cost rather than inference speed alone; the cited speedups of up to 500 times describe prior surrogate claims, not an established result of this study in the supplied excerpt."
+      },
+      {
+        "title": "CrashBoxNet and CrashBoxSim: A Neural Full-Field Surrogate and an Open Dataset for Progressive Crushing",
+        "why_it_matters": "Introduces an open simulation model and full-field crushing dataset covering 193 designs, together with a lightweight surrogate baseline. Accessible benchmarks for folding, contact, and plasticity can support more reproducible comparisons than proprietary vehicle-scale datasets alone."
+      },
+      {
+        "title": "GeoFEM-Bench: benchmarkingAI agents on geotechnical finite element analysis",
+        "why_it_matters": "Defines 54 software-independent engineering tasks with references ranging from closed-form solutions to field measurements and scoring based on engineering tolerances. It evaluates whether agents deliver meaningful analysis outputs, rather than merely executable code; the truncated abstract does not establish agent performance."
+      },
+      {
+        "title": "Solver-Free Adaptive Mesh Generation via Solution-Aware Sizing",
+        "why_it_matters": "MAAS learns sizing-point positions and local element sizes from geometry and boundary conditions, then uses a standard mesh generator without an online PDE solve. It illustrates how AI can accelerate simulation preparation rather than replace the mechanics solver."
+      }
+    ],
+    "field_progress": [
+      "The collection shows a methodological shift from fitting stress responses toward learning constrained energies, dissipation potentials, and internal-state dynamics. These constructions address physical restrictions more directly than unconstrained regression, without by themselves establishing predictive accuracy.",
+      "Material identification increasingly combines microstructural information with indirect structural observations. Graph-based discovery and differentiable finite element updating provide complementary routes across scales.",
+      "Surrogate development is extending to harder transient mechanics problems, including forging with remeshing, friction extrusion, progressive crushing, and vehicle-level impact. Representation choices are central to handling changing domains and topology.",
+      "Evaluation is broadening to include uncertainty, out-of-distribution structure, retraining costs, open datasets, and engineering tolerances. The tungsten simulation-bias study additionally highlights that training targets can contain systematic numerical artifacts.",
+      "AI acceleration is becoming a pipeline-level activity encompassing meshing, local solves, inverse analysis, and agent-operated engineering workflows. Concurrent classical numerical advances provide stronger baselines and supporting infrastructure."
+    ],
+    "open_questions": [
+      "Do constitutive models with built-in admissibility remain accurate and numerically stable under unseen multiaxial loading, long histories, damage localization, and changes in time-step size?",
+      "How uniquely can latent internal states and material potentials be identified from global forces or resistance histories, and which additional experiments best reduce ambiguity?",
+      "Can large crash and manufacturing surrogates generalize to genuinely new geometries, contact events, material families, and failure mechanisms rather than nearby design variations?",
+      "How should uncertainty account jointly for sparse observations, simulation-setup bias, model discrepancy, and microstructural novelty?",
+      "When retraining, data generation, verification, and integration are included, which surrogate and hybrid workflows outperform optimized conventional solvers?",
+      "What verification protocols are sufficient for learned meshes, neural preconditioners, and engineering agents to preserve solution accuracy, convergence, and trustworthy reporting?"
+    ],
+    "outlook": "The most promising direction is a hybrid ecosystem in which constrained learned materials, specialized surrogates, and automated preprocessing operate alongside verified numerical solvers. Near-term priorities should be independent benchmarks, out-of-distribution loading tests, uncertainty calibration, and end-to-end cost accounting. Large foundation-model proposals warrant attention, but scale alone does not establish engineering reliability. A finalized literature review should also verify full texts and bibliographic records, distinguish non-AI numerical contributions from AI advances, and resolve the identical supplied abstracts attached to the connectivity-aware thermal-design and unified TPMS homogenization titles before treating them as independent evidence.",
+    "model": "gpt-6.1-sol",
+    "service_tier": "ultrafast",
+    "generator": "openai"
+  },
+  "markdown_file": "2026-12.md",
+  "generated_at": "2027-01-02T07:16:58"
+}
